@@ -1,25 +1,32 @@
-"""Export to ONNX, apply Static INT8 Quantization (zero-leakage calibration),
-benchmark CPU efficiency, and generate Track B predictions.
-"""
+"""Export FP32 MobileNetV3-Large to ONNX and quantize to Static INT8 (QDQ, Per-Channel) for CPU."""
 
 from __future__ import annotations
 
 import argparse
 import csv
+import inspect
 import json
 import os
 import time
 import tracemalloc
-from typing import Dict, List, Tuple
+from typing import Dict, Iterator, List, Tuple
 
 import numpy as np
 import onnx
 import onnxruntime as ort
-from onnxruntime.quantization import CalibrationDataReader, QuantFormat, QuantType, quantize_static
+from onnxruntime.quantization import (
+    CalibrationDataReader,
+    CalibrationMethod,
+    QuantFormat,
+    QuantType,
+    quantize_static,
+)
+from onnxruntime.quantization.shape_inference import quant_pre_process
 from PIL import Image
 from sklearn.metrics import f1_score
 import torch
 import torch.nn as nn
+from torch.utils.data import DataLoader
 from torchvision import transforms
 
 from dataset import (
@@ -29,93 +36,86 @@ from dataset import (
     DeepWeedsDataset,
     apply_field_distortions,
 )
-from model import load_checkpoint
+import model as model_lib
 
 
-# --------------------------------------------------------------------------- #
-# 1. ONNX Export Wrapper (Includes Softmax for direct probability outputs)
-# --------------------------------------------------------------------------- #
 class ExportWrapper(nn.Module):
-    def __init__(self, base_model: nn.Module) -> None:
+    """Wraps classifier logits with Softmax probabilities for deployment."""
+
+    def __init__(self, net: nn.Module) -> None:
         super().__init__()
-        self.base = base_model
-        self.softmax = nn.Softmax(dim=1)
+        self.net = net
 
     def forward(self, x: torch.Tensor) -> torch.Tensor:
-        return self.softmax(self.base(x))
+        return torch.softmax(self.net(x), dim=1)
 
 
 def export_fp32_onnx(weights_path: str, onnx_fp32_path: str, img_size: int = 256) -> None:
-    base_model = load_checkpoint(weights_path, device="cpu", num_classes=len(CLASS_NAMES))
-    wrapped = ExportWrapper(base_model).eval()
-
+    net = model_lib.load_checkpoint(weights_path, device="cpu", num_classes=len(CLASS_NAMES))
+    wrapper = ExportWrapper(net).eval()
     dummy_input = torch.randn(1, 3, img_size, img_size, dtype=torch.float32)
-    torch.onnx.export(
-        wrapped,
-        dummy_input,
-        onnx_fp32_path,
-        export_params=True,
-        opset_version=17,
-        do_constant_folding=True,
-        input_names=["input"],
-        output_names=["probs"],
-        dynamic_axes={"input": {0: "batch_size"}, "probs": {0: "batch_size"}},
-    )
-    onnx.checker.check_model(onnx.load(onnx_fp32_path))
+
+    export_kwargs = {
+        "export_params": True,
+        "opset_version": 17,
+        "do_constant_folding": True,
+        "input_names": ["input"],
+        "output_names": ["probs"],
+        "dynamic_axes": {"input": {0: "batch"}, "probs": {0: "batch"}},
+    }
+    if "dynamo" in inspect.signature(torch.onnx.export).parameters:
+        export_kwargs["dynamo"] = False
+
+    torch.onnx.export(wrapper, dummy_input, onnx_fp32_path, **export_kwargs)
+    onnx_model = onnx.load(onnx_fp32_path)
+    onnx.checker.check_model(onnx_model)
     print(f"[1/4] Exported FP32 ONNX -> {onnx_fp32_path}")
 
 
-# --------------------------------------------------------------------------- #
-# 2. Zero-Leakage Static Calibration Data Reader (Train split ONLY)
-# --------------------------------------------------------------------------- #
 class TrainOnlyCalibrationReader(CalibrationDataReader):
-    """Feeds a balanced mix of clean and field-distorted images strictly from
-    train_subset{k}.csv so validation/test statistics never leak into INT8 scales.
-    """
+    """Strict zero-leakage calibration reader drawing exclusively from training split."""
 
     def __init__(
         self,
         images_dir: str,
         train_csv: str,
-        input_name: str = "input",
-        num_samples: int = 400,
+        calib_samples: int = 400,
         img_size: int = 256,
         seed: int = 42,
     ) -> None:
-        self.input_name = input_name
-        self.images_dir = images_dir
+        samples: List[str] = []
+        with open(train_csv, "r", newline="") as f:
+            for row in csv.DictReader(f):
+                samples.append(os.path.join(images_dir, row["Filename"].strip()))
+
+        rng = np.random.default_rng(seed)
+        chosen_idx = rng.choice(len(samples), size=min(calib_samples, len(samples)), replace=False)
+        self.chosen_paths = [samples[int(i)] for i in chosen_idx]
+        self.rng = np.random.default_rng(seed + 1)
+
         self.resize = transforms.Resize((img_size, img_size))
         self.to_tensor = transforms.Compose([
             transforms.ToTensor(),
             transforms.Normalize(mean=IMAGENET_MEAN, std=IMAGENET_STD),
         ])
+        self._iter: Iterator[Dict[str, np.ndarray]] | None = None
 
-        with open(train_csv, "r", newline="") as f:
-            rows = list(csv.DictReader(f))
-
-        rng = np.random.default_rng(seed)
-        chosen_idx = rng.choice(len(rows), size=min(num_samples, len(rows)), replace=False)
-        self.filenames = [rows[i]["Filename"].strip() for i in chosen_idx]
-        self._iter = iter(enumerate(self.filenames))
+    def _generate(self) -> Iterator[Dict[str, np.ndarray]]:
+        for path in self.chosen_paths:
+            with Image.open(path) as im:
+                img = self.resize(im.convert("RGB"))
+            if self.rng.random() < 0.5:
+                img = apply_field_distortions(img, severity="random")
+            arr = self.to_tensor(img).unsqueeze(0).numpy().astype(np.float32)
+            yield {"input": arr}
 
     def get_next(self) -> Dict[str, np.ndarray] | None:
-        item = next(self._iter, None)
-        if item is None:
-            return None
-        idx, fname = item
-        path = os.path.join(self.images_dir, fname)
-        with Image.open(path) as im:
-            img = self.resize(im.convert("RGB"))
-
-        # 50% clean, 50% distorted so activation ranges cover both domains
-        if idx % 2 == 1:
-            img = apply_field_distortions(img, severity="random")
-
-        tensor = self.to_tensor(img).unsqueeze(0).numpy().astype(np.float32)
-        return {self.input_name: tensor}
+        if self._iter is None:
+            self._iter = self._generate()
+        return next(self._iter, None)
 
     def rewind(self) -> None:
-        self._iter = iter(enumerate(self.filenames))
+        self._iter = self._generate()
 
 
 def quantize_to_static_int8(
@@ -126,28 +126,34 @@ def quantize_to_static_int8(
     calib_samples: int = 400,
     img_size: int = 256,
 ) -> None:
+    prep_path = onnx_fp32_path.replace(".onnx", "_prep.onnx")
+    try:
+        quant_pre_process(onnx_fp32_path, prep_path, skip_symbolic_shape=False)
+    except Exception:
+        quant_pre_process(onnx_fp32_path, prep_path, skip_symbolic_shape=True)
+
     reader = TrainOnlyCalibrationReader(
         images_dir=images_dir,
         train_csv=train_csv,
-        input_name="input",
-        num_samples=calib_samples,
+        calib_samples=calib_samples,
         img_size=img_size,
     )
     quantize_static(
-        model_input=onnx_fp32_path,
+        model_input=prep_path,
         model_output=onnx_int8_path,
         calibration_data_reader=reader,
         quant_format=QuantFormat.QDQ,
         activation_type=QuantType.QUInt8,
         weight_type=QuantType.QInt8,
         per_channel=True,
+        calibrate_method=CalibrationMethod.MinMax,
+        op_types_to_quantize=["Conv"],
     )
+    onnx_model = onnx.load(onnx_int8_path)
+    onnx.checker.check_model(onnx_model)
     print(f"[2/4] Quantized Static INT8 ONNX -> {onnx_int8_path}")
 
 
-# --------------------------------------------------------------------------- #
-# 3. CPU Inference Session, Accuracy Validation & Benchmark
-# --------------------------------------------------------------------------- #
 def create_cpu_session(onnx_path: str, num_threads: int = 4) -> ort.InferenceSession:
     opts = ort.SessionOptions()
     opts.intra_op_num_threads = num_threads
@@ -157,114 +163,138 @@ def create_cpu_session(onnx_path: str, num_threads: int = 4) -> ort.InferenceSes
 
 
 def evaluate_onnx(
-    session: ort.InferenceSession,
+    sess: ort.InferenceSession,
     images_dir: str,
     csv_path: str,
-    mode: str,
+    mode: str = "clean",
     img_size: int = 256,
-) -> Tuple[float, List[Tuple[str, int, np.ndarray]]]:
-    ds = DeepWeedsDataset(images_dir=images_dir, csv_path=csv_path, mode=mode, img_size=img_size)
-    y_true: List[int] = []
-    y_pred: List[int] = []
-    records: List[Tuple[str, int, np.ndarray]] = []
+) -> Tuple[float, List[Dict[str, object]]]:
+    ds = DeepWeedsDataset(images_dir, csv_path, mode=mode, img_size=img_size)
+    loader = DataLoader(ds, batch_size=32, shuffle=False, num_workers=2)
+    input_name = sess.get_inputs()[0].name
 
-    for idx in range(len(ds)):
-        tensor, label = ds[idx]
-        fname = os.path.basename(ds.samples[idx][0])
-        inp = tensor.unsqueeze(0).numpy().astype(np.float32)
-        probs = session.run(["probs"], {"input": inp})[0][0]
-        pred = int(np.argmax(probs))
-        y_true.append(label)
-        y_pred.append(pred)
-        records.append((fname, pred, probs))
+    y_true: List[np.ndarray] = []
+    y_pred: List[np.ndarray] = []
+    records: List[Dict[str, object]] = []
+    idx_offset = 0
 
-    macro_f1 = 100.0 * float(f1_score(y_true, y_pred, average="macro", zero_division=0))
+    for images, targets in loader:
+        probs = sess.run(None, {input_name: images.numpy().astype(np.float32)})[0]
+        preds = np.argmax(probs, axis=1)
+        confs = np.max(probs, axis=1)
+        t_np = targets.numpy()
+
+        y_true.append(t_np)
+        y_pred.append(preds)
+
+        for i in range(len(t_np)):
+            fname = os.path.basename(ds.samples[idx_offset + i][0])
+            p_idx = int(preds[i])
+            t_idx = int(t_np[i])
+            records.append({
+                "filename": fname,
+                "true_label": t_idx,
+                "true_class": CLASS_NAMES[t_idx],
+                "pred_label": p_idx,
+                "pred_class": CLASS_NAMES[p_idx],
+                "confidence": round(float(confs[i]), 5),
+            })
+        idx_offset += len(t_np)
+
+    macro_f1 = 100.0 * float(
+        f1_score(np.concatenate(y_true), np.concatenate(y_pred), average="macro", zero_division=0)
+    )
     return macro_f1, records
+
+
+def save_predictions_csv(records: List[Dict[str, object]], out_csv: str) -> None:
+    with open(out_csv, "w", newline="") as f:
+        writer = csv.DictWriter(
+            f,
+            fieldnames=["filename", "true_label", "true_class", "pred_label", "pred_class", "confidence"],
+        )
+        writer.writeheader()
+        writer.writerows(records)
 
 
 def benchmark_cpu(
     onnx_path: str,
-    img_size: int = 256,
-    warmup_runs: int = 50,
-    timed_runs: int = 500,
     num_threads: int = 4,
+    img_size: int = 256,
+    warmup: int = 20,
+    runs: int = 100,
 ) -> Dict[str, float]:
+    size_mb = round(os.path.getsize(onnx_path) / (1024.0 * 1024.0), 3)
     tracemalloc.start()
-    session = create_cpu_session(onnx_path, num_threads=num_threads)
-    dummy = np.random.randn(1, 3, img_size, img_size).astype(np.float32)
+    sess = create_cpu_session(onnx_path, num_threads=num_threads)
+    input_name = sess.get_inputs()[0].name
+    x = np.random.randn(1, 3, img_size, img_size).astype(np.float32)
 
-    for _ in range(warmup_runs):
-        session.run(["probs"], {"input": dummy})
+    for _ in range(warmup):
+        sess.run(None, {input_name: x})
 
     latencies_ms: List[float] = []
-    for _ in range(timed_runs):
+    for _ in range(runs):
         t0 = time.perf_counter()
-        session.run(["probs"], {"input": dummy})
+        sess.run(None, {input_name: x})
         latencies_ms.append((time.perf_counter() - t0) * 1000.0)
 
     _, peak_bytes = tracemalloc.get_traced_memory()
     tracemalloc.stop()
 
-    size_mb = os.path.getsize(onnx_path) / (1024.0 * 1024.0)
+    arr = np.array(latencies_ms, dtype=np.float64)
     return {
-        "model_size_mb": round(size_mb, 3),
-        "median_latency_ms": round(float(np.median(latencies_ms)), 3),
-        "p95_latency_ms": round(float(np.percentile(latencies_ms, 95)), 3),
-        "mean_latency_ms": round(float(np.mean(latencies_ms)), 3),
-        "peak_python_ram_mb": round(peak_bytes / (1024.0 * 1024.0), 3),
+        "model_size_mb": size_mb,
+        "median_latency_ms": round(float(np.median(arr)), 3),
+        "p95_latency_ms": round(float(np.percentile(arr, 95)), 3),
+        "mean_latency_ms": round(float(np.mean(arr)), 3),
+        "peak_python_ram_mb": round(float(peak_bytes) / (1024.0 * 1024.0), 3),
     }
 
 
-def save_predictions_csv(records: List[Tuple[str, int, np.ndarray]], out_csv: str) -> None:
-    header = ["Filename", "Predicted_Label", "Predicted_Class"] + [f"Prob_{c}" for c in CLASS_NAMES]
-    with open(out_csv, "w", newline="") as f:
-        writer = csv.writer(f)
-        writer.writerow(header)
-        for fname, pred, probs in records:
-            writer.writerow([fname, pred, CLASS_NAMES[pred]] + [f"{p:.6f}" for p in probs])
-
-
-# --------------------------------------------------------------------------- #
-# 4. CLI Entrypoint
-# --------------------------------------------------------------------------- #
 def parse_args() -> argparse.Namespace:
-    p = argparse.ArgumentParser(description="Export, Static-INT8 Quantize & Benchmark Track B Model.")
-    p.add_argument("--weights", default="runs/track_b_v1/best_model.pth")
+    p = argparse.ArgumentParser(description="Static INT8 ONNX export and CPU evaluation for Track B.")
+    p.add_argument("--weights", required=True)
     p.add_argument("--images-dir", default="../DeepWeeds/images")
     p.add_argument("--labels-dir", default="../DeepWeeds/labels")
     p.add_argument("--subset", type=int, default=0)
-    p.add_argument("--output-dir", default="runs/track_b_v1")
+    p.add_argument("--output-dir", default="runs/exp3_distillation")
     p.add_argument("--calib-samples", type=int, default=400)
+    p.add_argument("--img-size", type=int, default=256)
     p.add_argument("--num-threads", type=int, default=4)
-    p.add_argument("--skip-export", action="store_true",
-                   help="Use existing model_int8_static.onnx to run local CPU benchmark only.")
     return p.parse_args()
 
 
 def main() -> None:
     args = parse_args()
     os.makedirs(args.output_dir, exist_ok=True)
-
-    fp32_path = os.path.join(args.output_dir, "model_fp32.onnx")
-    int8_path = os.path.join(args.output_dir, "model_int8_static.onnx")
     train_csv = os.path.join(args.labels_dir, f"train_subset{args.subset}.csv")
     test_csv = os.path.join(args.labels_dir, f"test_subset{args.subset}.csv")
 
-    if not args.skip_export:
-        export_fp32_onnx(args.weights, fp32_path)
-        quantize_to_static_int8(fp32_path, int8_path, args.images_dir, train_csv, args.calib_samples)
+    fp32_path = os.path.join(args.output_dir, "model_fp32.onnx")
+    int8_path = os.path.join(args.output_dir, "model_int8_static.onnx")
+
+    export_fp32_onnx(args.weights, fp32_path, img_size=args.img_size)
+    quantize_to_static_int8(
+        onnx_fp32_path=fp32_path,
+        onnx_int8_path=int8_path,
+        images_dir=args.images_dir,
+        train_csv=train_csv,
+        calib_samples=args.calib_samples,
+        img_size=args.img_size,
+    )
 
     print("[3/4] Evaluating Static INT8 ONNX on held-out test split...")
     sess = create_cpu_session(int8_path, num_threads=args.num_threads)
-    clean_f1, clean_records = evaluate_onnx(sess, args.images_dir, test_csv, mode="clean")
-    corr_f1, _ = evaluate_onnx(sess, args.images_dir, test_csv, mode="corrupted")
+    clean_f1, clean_records = evaluate_onnx(sess, args.images_dir, test_csv, mode="clean", img_size=args.img_size)
+    corr_f1, _ = evaluate_onnx(sess, args.images_dir, test_csv, mode="corrupted", img_size=args.img_size)
     robust_f1 = 0.5 * (clean_f1 + corr_f1)
 
-    pred_csv = os.path.join(args.output_dir, "predictions_track_b.csv")
-    save_predictions_csv(clean_records, pred_csv)
+    preds_path = os.path.join(args.output_dir, "predictions_track_b.csv")
+    save_predictions_csv(clean_records, preds_path)
 
     print("[4/4] Running CPU efficiency benchmark (Batch=1)...")
-    bench = benchmark_cpu(int8_path, num_threads=args.num_threads)
+    bench = benchmark_cpu(int8_path, num_threads=args.num_threads, img_size=args.img_size)
 
     report = {
         "onnx_model": int8_path,
@@ -279,7 +309,7 @@ def main() -> None:
 
     print("\n=== TRACK B FINAL REPORT ===")
     print(json.dumps(report, indent=2))
-    print(f"Saved predictions -> {pred_csv}")
+    print(f"Saved predictions -> {preds_path}")
 
 
 if __name__ == "__main__":
