@@ -244,3 +244,22 @@ def main() -> None:
     metrics: Dict[str, object] = {
         "best_epoch": best_epoch,
         "best_val_robust_macro_f1": round(best_robust_f1, 3),
+        "test_clean_macro_f1": round(test_clean_f1, 3),
+        "test_corrupted_macro_f1": round(test_corr_f1, 3),
+        "test_robust_macro_f1": round(test_robust_f1, 3),
+        "args": vars(args),
+        "history": history,
+    }
+    metrics_path = os.path.join(args.output_dir, "metrics.json")
+    with open(metrics_path, "w") as f:
+        json.dump(metrics, f, indent=2)
+
+    print("\n=== FINAL TEST (FP32 Best Checkpoint) ===")
+    print(f"Test Clean Macro F1     : {test_clean_f1:.2f}%")
+    print(f"Test Corrupted Macro F1 : {test_corr_f1:.2f}%")
+    print(f"Test Robust Macro F1    : {test_robust_f1:.2f}%")
+    print(f"Saved metrics -> {metrics_path}")
+
+
+if __name__ == "__main__":
+    main()
