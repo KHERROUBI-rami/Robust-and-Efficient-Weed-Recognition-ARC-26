@@ -78,7 +78,7 @@ class TrainOnlyCalibrationReader(CalibrationDataReader):
         self,
         images_dir: str,
         train_csv: str,
-        calib_samples: int = 400,
+        calib_samples: int = 120,
         img_size: int = 256,
         seed: int = 42,
     ) -> None:
@@ -100,12 +100,15 @@ class TrainOnlyCalibrationReader(CalibrationDataReader):
         self._iter: Iterator[Dict[str, np.ndarray]] | None = None
 
     def _generate(self) -> Iterator[Dict[str, np.ndarray]]:
-        for path in self.chosen_paths:
+        total = len(self.chosen_paths)
+        for idx, path in enumerate(self.chosen_paths, 1):
             with Image.open(path) as im:
                 img = self.resize(im.convert("RGB"))
             if self.rng.random() < 0.5:
                 img = apply_field_distortions(img, severity="random")
             arr = self.to_tensor(img).unsqueeze(0).numpy().astype(np.float32)
+            if idx % 20 == 0 or idx == total:
+                print(f"  [Calibration] {idx}/{total} samples processed...", flush=True)
             yield {"input": arr}
 
     def get_next(self) -> Dict[str, np.ndarray] | None:
@@ -134,7 +137,7 @@ def quantize_to_static_int8(
     onnx_int8_path: str,
     images_dir: str,
     train_csv: str,
-    calib_samples: int = 400,
+    calib_samples: int = 120,
     img_size: int = 256,
 ) -> None:
     exclude_nodes = get_sensitive_nodes_to_exclude(onnx_fp32_path)
@@ -267,7 +270,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--labels-dir", default="../DeepWeeds/labels")
     p.add_argument("--subset", type=int, default=0)
     p.add_argument("--output-dir", default="runs/exp3_distillation")
-    p.add_argument("--calib-samples", type=int, default=400)
+    p.add_argument("--calib-samples", type=int, default=120)
     p.add_argument("--img-size", type=int, default=256)
     p.add_argument("--num-threads", type=int, default=4)
     p.add_argument("--verify-fp32", action="store_true", help="Evaluate FP32 ONNX before quantization.")
