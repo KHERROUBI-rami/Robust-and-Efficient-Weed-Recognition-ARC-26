@@ -21,7 +21,6 @@ from onnxruntime.quantization import (
     QuantType,
     quantize_static,
 )
-from onnxruntime.quantization.shape_inference import quant_pre_process
 from PIL import Image
 from sklearn.metrics import f1_score
 import torch
@@ -118,6 +117,18 @@ class TrainOnlyCalibrationReader(CalibrationDataReader):
         self._iter = self._generate()
 
 
+def get_sensitive_nodes_to_exclude(onnx_path: str) -> List[str]:
+    """Exclude Squeeze-and-Excitation (fc1/fc2) and final classification head (classifier.3)."""
+    model_proto = onnx.load(onnx_path)
+    exclude: List[str] = []
+    for node in model_proto.graph.node:
+        identifiers = [node.name.lower()] + [inp.lower() for inp in node.input]
+        if any(("fc1" in item or "fc2" in item or "classifier.3" in item) for item in identifiers):
+            if node.name:
+                exclude.append(node.name)
+    return sorted(set(exclude))
+
+
 def quantize_to_static_int8(
     onnx_fp32_path: str,
     onnx_int8_path: str,
@@ -126,12 +137,7 @@ def quantize_to_static_int8(
     calib_samples: int = 400,
     img_size: int = 256,
 ) -> None:
-    prep_path = onnx_fp32_path.replace(".onnx", "_prep.onnx")
-    try:
-        quant_pre_process(onnx_fp32_path, prep_path, skip_symbolic_shape=False)
-    except Exception:
-        quant_pre_process(onnx_fp32_path, prep_path, skip_symbolic_shape=True)
-
+    exclude_nodes = get_sensitive_nodes_to_exclude(onnx_fp32_path)
     reader = TrainOnlyCalibrationReader(
         images_dir=images_dir,
         train_csv=train_csv,
@@ -139,19 +145,21 @@ def quantize_to_static_int8(
         img_size=img_size,
     )
     quantize_static(
-        model_input=prep_path,
+        model_input=onnx_fp32_path,
         model_output=onnx_int8_path,
         calibration_data_reader=reader,
         quant_format=QuantFormat.QDQ,
         activation_type=QuantType.QUInt8,
         weight_type=QuantType.QInt8,
         per_channel=True,
-        calibrate_method=CalibrationMethod.MinMax,
-        op_types_to_quantize=["Conv"],
+        calibrate_method=CalibrationMethod.Percentile,
+        op_types_to_quantize=["Conv", "Gemm"],
+        nodes_to_exclude=exclude_nodes,
+        extra_options={"Percentile": 99.99},
     )
     onnx_model = onnx.load(onnx_int8_path)
     onnx.checker.check_model(onnx_model)
-    print(f"[2/4] Quantized Static INT8 ONNX -> {onnx_int8_path}")
+    print(f"[2/4] Quantized Static INT8 ONNX -> {onnx_int8_path} (excluded {len(exclude_nodes)} sensitive nodes)")
 
 
 def create_cpu_session(onnx_path: str, num_threads: int = 4) -> ort.InferenceSession:
@@ -262,6 +270,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--calib-samples", type=int, default=400)
     p.add_argument("--img-size", type=int, default=256)
     p.add_argument("--num-threads", type=int, default=4)
+    p.add_argument("--verify-fp32", action="store_true", help="Evaluate FP32 ONNX before quantization.")
     return p.parse_args()
 
 
@@ -275,6 +284,17 @@ def main() -> None:
     int8_path = os.path.join(args.output_dir, "model_int8_static.onnx")
 
     export_fp32_onnx(args.weights, fp32_path, img_size=args.img_size)
+
+    if args.verify_fp32:
+        fp32_sess = create_cpu_session(fp32_path, num_threads=args.num_threads)
+        fp32_clean, _ = evaluate_onnx(fp32_sess, args.images_dir, test_csv, mode="clean", img_size=args.img_size)
+        fp32_corr, _ = evaluate_onnx(fp32_sess, args.images_dir, test_csv, mode="corrupted", img_size=args.img_size)
+        fp32_rob = 0.5 * (fp32_clean + fp32_corr)
+        print(
+            f"[Check FP32 ONNX] Clean F1: {fp32_clean:.2f}% | "
+            f"Corrupted F1: {fp32_corr:.2f}% | Robust F1: {fp32_rob:.2f}%"
+        )
+
     quantize_to_static_int8(
         onnx_fp32_path=fp32_path,
         onnx_int8_path=int8_path,
