@@ -139,6 +139,7 @@ def quantize_to_static_int8(
     train_csv: str,
     calib_samples: int = 120,
     img_size: int = 256,
+    percentile: float = 99.99,
 ) -> None:
     exclude_nodes = get_sensitive_nodes_to_exclude(onnx_fp32_path)
     reader = TrainOnlyCalibrationReader(
@@ -158,14 +159,14 @@ def quantize_to_static_int8(
         calibrate_method=CalibrationMethod.Percentile,
         op_types_to_quantize=["Conv", "Gemm"],
         nodes_to_exclude=exclude_nodes,
-        extra_options={"Percentile": 99.99},
+        extra_options={"Percentile": percentile},
     )
     onnx_model = onnx.load(onnx_int8_path)
     onnx.checker.check_model(onnx_model)
     print(f"[2/4] Quantized Static INT8 ONNX -> {onnx_int8_path} (excluded {len(exclude_nodes)} sensitive nodes)")
 
 
-def create_cpu_session(onnx_path: str, num_threads: int = 4) -> ort.InferenceSession:
+def create_cpu_session(onnx_path: str, num_threads: int = 2) -> ort.InferenceSession:
     opts = ort.SessionOptions()
     opts.intra_op_num_threads = num_threads
     opts.inter_op_num_threads = 1
@@ -230,7 +231,7 @@ def save_predictions_csv(records: List[Dict[str, object]], out_csv: str) -> None
 
 def benchmark_cpu(
     onnx_path: str,
-    num_threads: int = 4,
+    num_threads: int = 2,
     img_size: int = 256,
     warmup: int = 20,
     runs: int = 100,
@@ -272,7 +273,8 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--output-dir", default="runs/exp3_distillation")
     p.add_argument("--calib-samples", type=int, default=120)
     p.add_argument("--img-size", type=int, default=256)
-    p.add_argument("--num-threads", type=int, default=4)
+    p.add_argument("--num-threads", type=int, default=2)
+    p.add_argument("--percentile", type=float, default=99.99)
     p.add_argument("--verify-fp32", action="store_true", help="Evaluate FP32 ONNX before quantization.")
     return p.parse_args()
 
@@ -305,6 +307,7 @@ def main() -> None:
         train_csv=train_csv,
         calib_samples=args.calib_samples,
         img_size=args.img_size,
+        percentile=args.percentile,
     )
 
     print("[3/4] Evaluating Static INT8 ONNX on held-out test split...")
