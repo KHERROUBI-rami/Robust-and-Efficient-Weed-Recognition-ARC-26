@@ -1,4 +1,4 @@
-"""DeepWeeds RGB dataset utilities with domain-safe geometric & distortion augmentations."""
+"""DeepWeeds RGB dataset utilities with domain-safe geometric & compound distortion augmentations."""
 
 from __future__ import annotations
 
@@ -31,32 +31,51 @@ IMAGENET_STD = (0.229, 0.224, 0.225)
 
 def apply_field_distortions(img: Image.Image, severity: str = "random") -> Image.Image:
     """Apply brightness/contrast shifts and sensor/transmission distortions (no hue/color shifts)."""
-    rng = np.random.default_rng() if severity == "random" else np.random.default_rng(42)
+    if severity == "fixed":
+        rng = np.random.default_rng(42)
+        img = ImageEnhance.Brightness(img).enhance(0.75)
+        img = ImageEnhance.Contrast(img).enhance(0.80)
+        img = img.filter(ImageFilter.GaussianBlur(radius=1.5))
+        buf = io.BytesIO()
+        img.save(buf, format="JPEG", quality=35)
+        buf.seek(0)
+        img = Image.open(buf).convert("RGB")
+        arr = np.asarray(img, dtype=np.float32)
+        arr = np.clip(arr + rng.normal(0.0, 12.0, arr.shape), 0, 255).astype(np.uint8)
+        return Image.fromarray(arr)
+
+    rng = np.random.default_rng()
+    # 55% compound stacked distortions (simulating severe field degradation), 45% moderate
+    compound = bool(rng.random() < 0.55)
+    p_bc = 0.85 if compound else 0.55
+    p_blur = 0.85 if compound else 0.35
+    p_jpeg = 0.85 if compound else 0.45
+    p_noise = 0.85 if compound else 0.35
 
     # 1. Brightness & Contrast only (preserves natural plant hue)
-    if severity == "fixed" or rng.random() < 0.6:
-        b_factor = 0.75 if severity == "fixed" else float(rng.uniform(0.70, 1.30))
-        c_factor = 0.80 if severity == "fixed" else float(rng.uniform(0.75, 1.25))
+    if rng.random() < p_bc:
+        b_factor = float(rng.uniform(0.65, 1.35))
+        c_factor = float(rng.uniform(0.70, 1.30))
         img = ImageEnhance.Brightness(img).enhance(b_factor)
         img = ImageEnhance.Contrast(img).enhance(c_factor)
 
     # 2. Motion / Defocus Blur distortion
-    if severity == "fixed" or rng.random() < 0.4:
-        radius = 1.5 if severity == "fixed" else float(rng.uniform(0.5, 2.0))
+    if rng.random() < p_blur:
+        radius = float(rng.uniform(0.5, 2.2))
         img = img.filter(ImageFilter.GaussianBlur(radius=radius))
 
     # 3. JPEG Compression distortion
-    if severity == "fixed" or rng.random() < 0.5:
-        quality = 35 if severity == "fixed" else int(rng.integers(25, 75))
+    if rng.random() < p_jpeg:
+        quality = int(rng.integers(22, 65))
         buf = io.BytesIO()
         img.save(buf, format="JPEG", quality=quality)
         buf.seek(0)
         img = Image.open(buf).convert("RGB")
 
     # 4. Sensor Gaussian Noise distortion
-    if severity == "fixed" or rng.random() < 0.4:
+    if rng.random() < p_noise:
         arr = np.asarray(img, dtype=np.float32)
-        sigma = 12.0 if severity == "fixed" else float(rng.uniform(4.0, 15.0))
+        sigma = float(rng.uniform(5.0, 17.0))
         arr = np.clip(arr + rng.normal(0.0, sigma, arr.shape), 0, 255).astype(np.uint8)
         img = Image.fromarray(arr)
 
@@ -84,9 +103,8 @@ class DeepWeedsDataset(Dataset):
                 label = int(row["Label"])
                 self.samples.append((img_path, label))
 
-        # Geometric augmentations: Random Crop + Full Rotation + Flips
         self.geo_tf = transforms.Compose([
-            transforms.RandomResizedCrop(img_size, scale=(0.80, 1.0), ratio=(0.9, 1.1)),
+            transforms.RandomResizedCrop(img_size, scale=(0.75, 1.0), ratio=(0.9, 1.1)),
             transforms.RandomRotation(degrees=180),
             transforms.RandomHorizontalFlip(p=0.5),
             transforms.RandomVerticalFlip(p=0.5),
@@ -97,7 +115,6 @@ class DeepWeedsDataset(Dataset):
             transforms.ToTensor(),
             transforms.Normalize(mean=IMAGENET_MEAN, std=IMAGENET_STD),
         ])
-        # Cutout (RandomErasing) to simulate occlusion by neighboring flora
         self.cutout = transforms.RandomErasing(p=0.35, scale=(0.02, 0.12), ratio=(0.3, 3.3), value=0.0)
 
     def compute_class_weights(self, num_classes: int = 9) -> torch.Tensor:
@@ -115,7 +132,7 @@ class DeepWeedsDataset(Dataset):
 
         if self.mode == "train":
             img = self.geo_tf(img)
-            if np.random.random() < 0.7:
+            if np.random.random() < 0.80:
                 img = apply_field_distortions(img, severity="random")
             tensor = self.to_tensor(img)
             tensor = self.cutout(tensor)
