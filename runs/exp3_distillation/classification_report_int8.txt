@@ -1,0 +1,34 @@
+=== Classification Report (CLEAN - Static INT8) ===
+                precision    recall  f1-score   support
+
+  Chinee apple     0.9519    0.8761    0.9124       226
+       Lantana     0.9707    0.9343    0.9522       213
+   Parkinsonia     0.9716    0.9903    0.9809       207
+    Parthenium     1.0000    0.9561    0.9776       205
+Prickly acacia     0.9321    0.9671    0.9493       213
+   Rubber vine     0.9417    0.9604    0.9510       202
+     Siam weed     0.9457    0.9721    0.9587       215
+    Snake weed     0.8884    0.9363    0.9117       204
+      Negative     0.9742    0.9753    0.9748      1822
+
+      accuracy                         0.9624      3507
+     macro avg     0.9529    0.9520    0.9521      3507
+  weighted avg     0.9628    0.9624    0.9623      3507
+
+=== Classification Report (CORRUPTED - Static INT8) ===
+                precision    recall  f1-score   support
+
+  Chinee apple     0.8044    0.8009    0.8027       226
+       Lantana     0.8515    0.9155    0.8824       213
+   Parkinsonia     0.9135    0.9179    0.9157       207
+    Parthenium     0.7932    0.9171    0.8507       205
+Prickly acacia     0.8511    0.9390    0.8929       213
+   Rubber vine     0.9381    0.9010    0.9192       202
+     Siam weed     0.8865    0.9442    0.9144       215
+    Snake weed     0.8203    0.8725    0.8456       204
+      Negative     0.9619    0.9149    0.9378      1822
+
+      accuracy                         0.9079      3507
+     macro avg     0.8689    0.9025    0.8846      3507
+  weighted avg     0.9114    0.9079    0.9087      3507
+

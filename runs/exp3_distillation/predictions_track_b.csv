@@ -1,0 +1,3508 @@
+filename,true_label,true_class,pred_label,pred_class,confidence
+20160928-140747-0.jpg,0,Chinee apple,0,Chinee apple,0.7084
+20160928-141437-0.jpg,0,Chinee apple,0,Chinee apple,0.46304
+20160928-142110-0.jpg,0,Chinee apple,0,Chinee apple,0.83479
+20161207-110730-0.jpg,0,Chinee apple,0,Chinee apple,0.46723
+20161207-110753-0.jpg,0,Chinee apple,0,Chinee apple,0.74583
+20161207-110837-0.jpg,0,Chinee apple,0,Chinee apple,0.94684
+20161207-111122-0.jpg,0,Chinee apple,0,Chinee apple,0.96545
+20161207-111246-0.jpg,0,Chinee apple,8,Negative,0.61819
+20161207-111352-0.jpg,0,Chinee apple,0,Chinee apple,0.94513
+20161207-111440-0.jpg,0,Chinee apple,0,Chinee apple,0.94574
+20161207-111508-0.jpg,0,Chinee apple,5,Rubber vine,0.40681
+20161207-111539-0.jpg,0,Chinee apple,0,Chinee apple,0.9649
+20161207-111718-0.jpg,0,Chinee apple,0,Chinee apple,0.94359
+20161207-112158-0.jpg,0,Chinee apple,0,Chinee apple,0.94708
+20161207-112245-0.jpg,0,Chinee apple,0,Chinee apple,0.92906
+20161207-112431-0.jpg,8,Negative,8,Negative,0.66354
+20161207-143344-0.jpg,7,Snake weed,8,Negative,0.74644
+20161207-145017-0.jpg,0,Chinee apple,0,Chinee apple,0.9732
+20170126-095106-0.jpg,1,Lantana,7,Snake weed,0.76263
+20170126-095233-0.jpg,1,Lantana,1,Lantana,0.8885
+20170126-095308-0.jpg,1,Lantana,1,Lantana,0.96342
+20170126-095322-0.jpg,1,Lantana,1,Lantana,0.91316
+20170126-095404-0.jpg,1,Lantana,1,Lantana,0.39421
+20170126-095653-0.jpg,1,Lantana,1,Lantana,0.94407
+20170126-095755-0.jpg,1,Lantana,1,Lantana,0.96747
+20170126-095912-0.jpg,1,Lantana,1,Lantana,0.96562
+20170126-095925-0.jpg,1,Lantana,1,Lantana,0.96472
+20170126-095932-0.jpg,1,Lantana,1,Lantana,0.96291
+20170126-100037-0.jpg,1,Lantana,1,Lantana,0.9599
+20170126-100242-0.jpg,1,Lantana,1,Lantana,0.94282
+20170126-100451-0.jpg,1,Lantana,1,Lantana,0.77603
+20170126-100459-0.jpg,1,Lantana,1,Lantana,0.9596
+20170127-101000-0.jpg,1,Lantana,1,Lantana,0.96723
+20170127-101008-0.jpg,1,Lantana,1,Lantana,0.97913
+20170127-101404-0.jpg,1,Lantana,1,Lantana,0.96065
+20170127-101415-0.jpg,1,Lantana,1,Lantana,0.97562
+20170127-101650-0.jpg,1,Lantana,1,Lantana,0.96637
+20170127-101830-0.jpg,1,Lantana,1,Lantana,0.76438
+20170127-102005-0.jpg,1,Lantana,1,Lantana,0.89927
+20170127-102051-0.jpg,1,Lantana,1,Lantana,0.95928
+20170127-102214-0.jpg,1,Lantana,1,Lantana,0.96072
+20170127-102237-0.jpg,1,Lantana,1,Lantana,0.42553
+20170127-102604-0.jpg,1,Lantana,8,Negative,0.74437
+20170127-102904-0.jpg,1,Lantana,1,Lantana,0.94664
+20170127-102931-0.jpg,1,Lantana,1,Lantana,0.9677
+20170127-103003-0.jpg,1,Lantana,1,Lantana,0.94825
+20170127-103011-0.jpg,1,Lantana,1,Lantana,0.96386
+20170127-103248-0.jpg,1,Lantana,1,Lantana,0.94275
+20170128-101959-0.jpg,8,Negative,8,Negative,0.71984
+20170128-102043-0.jpg,8,Negative,8,Negative,0.73238
+20170128-102117-0.jpg,8,Negative,8,Negative,0.70495
+20170128-102233-0.jpg,8,Negative,8,Negative,0.7262
+20170128-102307-0.jpg,8,Negative,8,Negative,0.58964
+20170128-102336-0.jpg,8,Negative,8,Negative,0.72166
+20170128-102438-0.jpg,8,Negative,8,Negative,0.71481
+20170128-102535-0.jpg,8,Negative,8,Negative,0.75296
+20170128-102632-0.jpg,8,Negative,8,Negative,0.62285
+20170128-102804-0.jpg,8,Negative,8,Negative,0.75596
+20170128-102843-0.jpg,8,Negative,8,Negative,0.64569
+20170128-103131-0.jpg,8,Negative,8,Negative,0.69855
+20170128-103209-0.jpg,8,Negative,8,Negative,0.69524
+20170128-103224-0.jpg,8,Negative,8,Negative,0.75512
+20170128-103357-0.jpg,8,Negative,1,Lantana,0.45724
+20170128-103425-0.jpg,8,Negative,8,Negative,0.53125
+20170128-103446-0.jpg,8,Negative,8,Negative,0.65196
+20170128-103606-0.jpg,8,Negative,8,Negative,0.41541
+20170128-103700-0.jpg,8,Negative,8,Negative,0.67677
+20170129-102138-0.jpg,8,Negative,8,Negative,0.75849
+20170129-102150-0.jpg,8,Negative,8,Negative,0.69216
+20170129-102239-0.jpg,8,Negative,8,Negative,0.70934
+20170129-102922-0.jpg,8,Negative,8,Negative,0.70371
+20170129-102930-0.jpg,8,Negative,8,Negative,0.71368
+20170129-103106-0.jpg,8,Negative,8,Negative,0.76646
+20170129-103137-0.jpg,8,Negative,8,Negative,0.74874
+20170129-103231-0.jpg,8,Negative,8,Negative,0.75592
+20170129-103353-0.jpg,8,Negative,8,Negative,0.72189
+20170129-103735-0.jpg,8,Negative,8,Negative,0.70774
+20170129-103811-0.jpg,8,Negative,8,Negative,0.71212
+20170129-103831-0.jpg,8,Negative,8,Negative,0.68035
+20170129-104113-0.jpg,8,Negative,8,Negative,0.70805
+20170130-102233-0.jpg,1,Lantana,8,Negative,0.65966
+20170130-102315-0.jpg,1,Lantana,1,Lantana,0.54515
+20170130-102324-0.jpg,1,Lantana,1,Lantana,0.98487
+20170130-102331-0.jpg,1,Lantana,1,Lantana,0.96417
+20170130-102350-0.jpg,1,Lantana,1,Lantana,0.90847
+20170130-102402-0.jpg,1,Lantana,1,Lantana,0.87266
+20170130-102444-0.jpg,1,Lantana,1,Lantana,0.33655
+20170130-102448-0.jpg,1,Lantana,8,Negative,0.61023
+20170130-102525-0.jpg,1,Lantana,1,Lantana,0.61598
+20170130-102647-0.jpg,1,Lantana,8,Negative,0.50689
+20170130-102736-0.jpg,1,Lantana,8,Negative,0.48672
+20170130-102953-0.jpg,1,Lantana,1,Lantana,0.41982
+20170207-141501-0.jpg,7,Snake weed,7,Snake weed,0.96476
+20170207-141520-0.jpg,7,Snake weed,7,Snake weed,0.66577
+20170207-141804-0.jpg,7,Snake weed,7,Snake weed,0.9541
+20170207-141902-0.jpg,7,Snake weed,7,Snake weed,0.95767
+20170207-142023-0.jpg,7,Snake weed,7,Snake weed,0.95587
+20170207-142123-0.jpg,7,Snake weed,7,Snake weed,0.97185
+20170207-142740-0.jpg,7,Snake weed,7,Snake weed,0.95431
+20170207-142827-0.jpg,7,Snake weed,7,Snake weed,0.94189
+20170207-142840-0.jpg,7,Snake weed,7,Snake weed,0.94697
+20170207-153439-0.jpg,0,Chinee apple,7,Snake weed,0.69766
+20170207-153455-0.jpg,0,Chinee apple,7,Snake weed,0.64805
+20170207-154046-0.jpg,0,Chinee apple,7,Snake weed,0.60389
+20170207-154209-0.jpg,0,Chinee apple,0,Chinee apple,0.96056
+20170207-155423-0.jpg,0,Chinee apple,0,Chinee apple,0.74144
+20170210-130536-0.jpg,7,Snake weed,7,Snake weed,0.96205
+20170210-130854-0.jpg,7,Snake weed,7,Snake weed,0.96268
+20170210-131016-0.jpg,7,Snake weed,7,Snake weed,0.93993
+20170210-131113-0.jpg,7,Snake weed,7,Snake weed,0.95524
+20170210-131130-0.jpg,7,Snake weed,7,Snake weed,0.95208
+20170210-131312-0.jpg,7,Snake weed,7,Snake weed,0.96198
+20170210-131343-0.jpg,7,Snake weed,7,Snake weed,0.94928
+20170210-131431-0.jpg,7,Snake weed,7,Snake weed,0.96317
+20170210-131528-0.jpg,7,Snake weed,7,Snake weed,0.96971
+20170210-131552-0.jpg,7,Snake weed,7,Snake weed,0.95544
+20170210-131638-0.jpg,7,Snake weed,7,Snake weed,0.93464
+20170210-131711-0.jpg,0,Chinee apple,0,Chinee apple,0.91931
+20170210-131908-0.jpg,7,Snake weed,7,Snake weed,0.95792
+20170210-132033-0.jpg,0,Chinee apple,7,Snake weed,0.53166
+20170210-132249-0.jpg,0,Chinee apple,0,Chinee apple,0.9708
+20170210-132455-0.jpg,0,Chinee apple,0,Chinee apple,0.86225
+20170210-132545-0.jpg,0,Chinee apple,0,Chinee apple,0.9631
+20170210-132736-0.jpg,0,Chinee apple,0,Chinee apple,0.91567
+20170210-133205-0.jpg,0,Chinee apple,0,Chinee apple,0.95288
+20170210-133707-0.jpg,0,Chinee apple,0,Chinee apple,0.96334
+20170210-133731-0.jpg,0,Chinee apple,0,Chinee apple,0.81106
+20170210-133739-0.jpg,0,Chinee apple,1,Lantana,0.73559
+20170210-133923-0.jpg,0,Chinee apple,0,Chinee apple,0.96162
+20170210-141430-0.jpg,7,Snake weed,7,Snake weed,0.76041
+20170210-141621-0.jpg,7,Snake weed,7,Snake weed,0.95498
+20170210-141858-0.jpg,7,Snake weed,7,Snake weed,0.85022
+20170210-142258-0.jpg,7,Snake weed,7,Snake weed,0.95519
+20170210-142318-0.jpg,7,Snake weed,7,Snake weed,0.9615
+20170210-142409-0.jpg,7,Snake weed,7,Snake weed,0.96256
+20170210-142444-0.jpg,7,Snake weed,7,Snake weed,0.96435
+20170210-142523-0.jpg,7,Snake weed,7,Snake weed,0.95036
+20170210-142607-0.jpg,7,Snake weed,7,Snake weed,0.95608
+20170210-142627-0.jpg,7,Snake weed,7,Snake weed,0.94339
+20170210-142721-0.jpg,7,Snake weed,7,Snake weed,0.95878
+20170210-145509-0.jpg,0,Chinee apple,0,Chinee apple,0.96251
+20170210-145705-0.jpg,0,Chinee apple,0,Chinee apple,0.96087
+20170210-145719-0.jpg,0,Chinee apple,0,Chinee apple,0.95119
+20170210-145824-0.jpg,0,Chinee apple,7,Snake weed,0.87374
+20170210-150120-0.jpg,0,Chinee apple,0,Chinee apple,0.90185
+20170210-150605-0.jpg,0,Chinee apple,0,Chinee apple,0.71717
+20170210-150618-0.jpg,0,Chinee apple,0,Chinee apple,0.89792
+20170217-095208-0.jpg,7,Snake weed,7,Snake weed,0.95416
+20170217-095216-0.jpg,7,Snake weed,7,Snake weed,0.95942
+20170217-095330-0.jpg,7,Snake weed,7,Snake weed,0.9565
+20170217-095357-0.jpg,7,Snake weed,7,Snake weed,0.94861
+20170217-095626-0.jpg,7,Snake weed,7,Snake weed,0.95934
+20170217-095739-0.jpg,7,Snake weed,7,Snake weed,0.96005
+20170217-095850-0.jpg,7,Snake weed,7,Snake weed,0.97082
+20170217-100939-0.jpg,7,Snake weed,7,Snake weed,0.96352
+20170217-101020-0.jpg,7,Snake weed,7,Snake weed,0.96743
+20170217-102010-0.jpg,0,Chinee apple,0,Chinee apple,0.96596
+20170217-102437-0.jpg,0,Chinee apple,0,Chinee apple,0.95428
+20170217-102857-0.jpg,0,Chinee apple,0,Chinee apple,0.96055
+20170217-102914-0.jpg,0,Chinee apple,0,Chinee apple,0.96626
+20170217-102923-0.jpg,0,Chinee apple,0,Chinee apple,0.96779
+20170217-103649-0.jpg,0,Chinee apple,0,Chinee apple,0.97452
+20170217-103810-0.jpg,0,Chinee apple,5,Rubber vine,0.47251
+20170217-103940-0.jpg,0,Chinee apple,0,Chinee apple,0.97236
+20170217-104234-0.jpg,0,Chinee apple,0,Chinee apple,0.83545
+20170217-111024-0.jpg,0,Chinee apple,0,Chinee apple,0.95464
+20170217-112348-0.jpg,0,Chinee apple,0,Chinee apple,0.96023
+20170217-113008-0.jpg,0,Chinee apple,0,Chinee apple,0.92254
+20170217-113200-0.jpg,7,Snake weed,7,Snake weed,0.95539
+20170217-113245-0.jpg,0,Chinee apple,0,Chinee apple,0.92545
+20170217-113546-0.jpg,0,Chinee apple,0,Chinee apple,0.94713
+20170217-113636-0.jpg,0,Chinee apple,0,Chinee apple,0.54675
+20170217-113716-0.jpg,7,Snake weed,7,Snake weed,0.94999
+20170217-114451-0.jpg,7,Snake weed,7,Snake weed,0.96857
+20170217-114455-0.jpg,0,Chinee apple,0,Chinee apple,0.95214
+20170217-114509-0.jpg,7,Snake weed,7,Snake weed,0.96544
+20170217-114526-0.jpg,7,Snake weed,7,Snake weed,0.96443
+20170217-114724-0.jpg,7,Snake weed,7,Snake weed,0.95196
+20170217-115125-0.jpg,7,Snake weed,7,Snake weed,0.95771
+20170217-115315-0.jpg,0,Chinee apple,0,Chinee apple,0.96307
+20170217-115332-0.jpg,0,Chinee apple,0,Chinee apple,0.95831
+20170217-120123-0.jpg,0,Chinee apple,0,Chinee apple,0.91949
+20170217-120307-0.jpg,0,Chinee apple,0,Chinee apple,0.97057
+20170217-120325-0.jpg,7,Snake weed,7,Snake weed,0.95202
+20170217-120401-0.jpg,7,Snake weed,7,Snake weed,0.9638
+20170217-120434-0.jpg,7,Snake weed,7,Snake weed,0.96703
+20170217-120606-0.jpg,7,Snake weed,7,Snake weed,0.95295
+20170217-121035-0.jpg,0,Chinee apple,0,Chinee apple,0.96644
+20170217-121807-0.jpg,0,Chinee apple,0,Chinee apple,0.94136
+20170217-122257-0.jpg,0,Chinee apple,0,Chinee apple,0.97107
+20170217-143546-0.jpg,7,Snake weed,7,Snake weed,0.97041
+20170217-143757-0.jpg,7,Snake weed,7,Snake weed,0.94274
+20170217-143939-0.jpg,7,Snake weed,7,Snake weed,0.95455
+20170217-144043-0.jpg,7,Snake weed,7,Snake weed,0.95347
+20170217-144154-0.jpg,7,Snake weed,7,Snake weed,0.9614
+20170217-144329-0.jpg,7,Snake weed,7,Snake weed,0.95619
+20170217-144455-0.jpg,7,Snake weed,7,Snake weed,0.97433
+20170217-144656-0.jpg,7,Snake weed,7,Snake weed,0.95775
+20170217-144722-0.jpg,7,Snake weed,7,Snake weed,0.95141
+20170217-144838-0.jpg,7,Snake weed,7,Snake weed,0.81176
+20170217-145008-0.jpg,7,Snake weed,7,Snake weed,0.96237
+20170217-145329-0.jpg,7,Snake weed,7,Snake weed,0.95515
+20170217-145531-0.jpg,0,Chinee apple,0,Chinee apple,0.96552
+20170217-145646-0.jpg,0,Chinee apple,0,Chinee apple,0.90214
+20170217-150100-0.jpg,0,Chinee apple,0,Chinee apple,0.94212
+20170217-150219-0.jpg,0,Chinee apple,0,Chinee apple,0.96889
+20170217-150454-0.jpg,0,Chinee apple,0,Chinee apple,0.97527
+20170217-152211-0.jpg,0,Chinee apple,0,Chinee apple,0.96042
+20170217-152541-0.jpg,0,Chinee apple,0,Chinee apple,0.96675
+20170304-124121-0.jpg,0,Chinee apple,0,Chinee apple,0.91676
+20170304-124139-0.jpg,0,Chinee apple,0,Chinee apple,0.96076
+20170304-124630-0.jpg,0,Chinee apple,0,Chinee apple,0.90482
+20170304-124720-0.jpg,0,Chinee apple,0,Chinee apple,0.69391
+20170304-124728-0.jpg,0,Chinee apple,0,Chinee apple,0.89332
+20170304-124944-0.jpg,0,Chinee apple,0,Chinee apple,0.96392
+20170304-125032-0.jpg,0,Chinee apple,0,Chinee apple,0.968
+20170304-125101-0.jpg,0,Chinee apple,0,Chinee apple,0.97136
+20170304-125110-0.jpg,0,Chinee apple,7,Snake weed,0.55938
+20170304-125226-0.jpg,0,Chinee apple,0,Chinee apple,0.96849
+20170304-125249-0.jpg,0,Chinee apple,0,Chinee apple,0.97062
+20170304-125325-0.jpg,0,Chinee apple,5,Rubber vine,0.46558
+20170304-125343-0.jpg,0,Chinee apple,0,Chinee apple,0.88557
+20170304-125436-0.jpg,0,Chinee apple,0,Chinee apple,0.96551
+20170304-130214-0.jpg,7,Snake weed,7,Snake weed,0.67509
+20170304-130844-0.jpg,7,Snake weed,7,Snake weed,0.9614
+20170304-130929-0.jpg,7,Snake weed,7,Snake weed,0.95531
+20170304-131410-0.jpg,7,Snake weed,7,Snake weed,0.8923
+20170304-131712-0.jpg,7,Snake weed,7,Snake weed,0.93864
+20170304-131755-0.jpg,7,Snake weed,7,Snake weed,0.92686
+20170304-131822-0.jpg,7,Snake weed,7,Snake weed,0.93651
+20170304-131904-0.jpg,7,Snake weed,7,Snake weed,0.93291
+20170304-132038-0.jpg,7,Snake weed,7,Snake weed,0.95432
+20170304-132151-0.jpg,7,Snake weed,7,Snake weed,0.92771
+20170304-132230-0.jpg,7,Snake weed,7,Snake weed,0.92285
+20170304-132357-0.jpg,7,Snake weed,7,Snake weed,0.50892
+20170304-132439-0.jpg,7,Snake weed,7,Snake weed,0.94633
+20170304-132619-0.jpg,7,Snake weed,5,Rubber vine,0.32082
+20170304-132652-0.jpg,7,Snake weed,7,Snake weed,0.96968
+20170315-085127-0.jpg,8,Negative,5,Rubber vine,0.44247
+20170315-085317-0.jpg,8,Negative,8,Negative,0.73296
+20170315-085401-0.jpg,8,Negative,8,Negative,0.72968
+20170315-085835-0.jpg,8,Negative,8,Negative,0.73654
+20170315-085848-0.jpg,8,Negative,8,Negative,0.72063
+20170315-085923-0.jpg,8,Negative,8,Negative,0.74753
+20170315-090155-0.jpg,8,Negative,8,Negative,0.70802
+20170315-090434-0.jpg,8,Negative,8,Negative,0.66211
+20170315-090543-0.jpg,8,Negative,8,Negative,0.72659
+20170315-090552-0.jpg,8,Negative,8,Negative,0.72142
+20170315-090713-0.jpg,8,Negative,8,Negative,0.68855
+20170404-153649-0.jpg,7,Snake weed,7,Snake weed,0.95663
+20170404-153716-0.jpg,7,Snake weed,7,Snake weed,0.96259
+20170404-153744-0.jpg,7,Snake weed,7,Snake weed,0.96235
+20170404-153837-0.jpg,7,Snake weed,7,Snake weed,0.94246
+20170404-153902-0.jpg,7,Snake weed,7,Snake weed,0.9586
+20170404-153924-0.jpg,7,Snake weed,7,Snake weed,0.95618
+20170404-153946-0.jpg,7,Snake weed,7,Snake weed,0.95399
+20170404-153959-0.jpg,7,Snake weed,7,Snake weed,0.83063
+20170405-154714-0.jpg,0,Chinee apple,0,Chinee apple,0.96219
+20170405-154756-0.jpg,0,Chinee apple,0,Chinee apple,0.75535
+20170405-154952-0.jpg,0,Chinee apple,0,Chinee apple,0.50203
+20170405-155206-0.jpg,0,Chinee apple,0,Chinee apple,0.97323
+20170405-155257-0.jpg,0,Chinee apple,0,Chinee apple,0.95973
+20170405-155438-0.jpg,0,Chinee apple,0,Chinee apple,0.62203
+20170405-155840-0.jpg,0,Chinee apple,0,Chinee apple,0.86352
+20170405-155903-0.jpg,0,Chinee apple,0,Chinee apple,0.95929
+20170405-155929-0.jpg,0,Chinee apple,0,Chinee apple,0.95996
+20170405-160203-0.jpg,0,Chinee apple,0,Chinee apple,0.9324
+20170405-160241-0.jpg,0,Chinee apple,0,Chinee apple,0.96875
+20170405-160251-0.jpg,0,Chinee apple,7,Snake weed,0.48096
+20170405-160310-0.jpg,8,Negative,0,Chinee apple,0.80901
+20170410-124256-0.jpg,0,Chinee apple,0,Chinee apple,0.95962
+20170410-124301-0.jpg,0,Chinee apple,7,Snake weed,0.69563
+20170410-124336-0.jpg,0,Chinee apple,7,Snake weed,0.96367
+20170410-124543-0.jpg,0,Chinee apple,0,Chinee apple,0.96693
+20170410-124556-0.jpg,0,Chinee apple,0,Chinee apple,0.96446
+20170410-124729-0.jpg,0,Chinee apple,7,Snake weed,0.57546
+20170410-124947-0.jpg,0,Chinee apple,0,Chinee apple,0.94276
+20170410-153340-0.jpg,7,Snake weed,7,Snake weed,0.95973
+20170410-153429-0.jpg,7,Snake weed,7,Snake weed,0.95355
+20170410-153813-0.jpg,7,Snake weed,7,Snake weed,0.96326
+20170410-153913-0.jpg,0,Chinee apple,0,Chinee apple,0.94088
+20170410-154041-0.jpg,7,Snake weed,7,Snake weed,0.9521
+20170410-154213-0.jpg,0,Chinee apple,0,Chinee apple,0.91064
+20170410-155859-0.jpg,7,Snake weed,7,Snake weed,0.93134
+20170410-155936-0.jpg,7,Snake weed,7,Snake weed,0.93861
+20170501-142224-0.jpg,1,Lantana,1,Lantana,0.95524
+20170501-142343-0.jpg,1,Lantana,1,Lantana,0.9279
+20170501-142429-0.jpg,1,Lantana,1,Lantana,0.95715
+20170501-142730-0.jpg,1,Lantana,1,Lantana,0.9629
+20170501-142803-0.jpg,1,Lantana,1,Lantana,0.96218
+20170501-142811-0.jpg,1,Lantana,1,Lantana,0.96736
+20170501-142839-0.jpg,1,Lantana,1,Lantana,0.90332
+20170501-143014-0.jpg,1,Lantana,1,Lantana,0.96191
+20170501-143127-0.jpg,1,Lantana,1,Lantana,0.91192
+20170501-143256-0.jpg,1,Lantana,1,Lantana,0.96904
+20170501-143703-0.jpg,1,Lantana,1,Lantana,0.96369
+20170501-143728-0.jpg,1,Lantana,1,Lantana,0.96216
+20170501-144249-0.jpg,1,Lantana,1,Lantana,0.95791
+20170501-144335-0.jpg,1,Lantana,1,Lantana,0.89435
+20170501-144442-0.jpg,1,Lantana,1,Lantana,0.96718
+20170501-144548-0.jpg,8,Negative,8,Negative,0.72571
+20170501-144820-0.jpg,8,Negative,1,Lantana,0.36964
+20170501-144927-0.jpg,8,Negative,8,Negative,0.75536
+20170501-145033-0.jpg,8,Negative,8,Negative,0.70904
+20170501-145358-0.jpg,8,Negative,8,Negative,0.65633
+20170501-145436-0.jpg,8,Negative,8,Negative,0.40253
+20170501-145501-0.jpg,8,Negative,8,Negative,0.69069
+20170501-145533-0.jpg,8,Negative,0,Chinee apple,0.4358
+20170501-145612-0.jpg,8,Negative,8,Negative,0.70258
+20170501-145819-0.jpg,8,Negative,8,Negative,0.7632
+20170521-153419-0.jpg,1,Lantana,7,Snake weed,0.6925
+20170521-153505-0.jpg,1,Lantana,7,Snake weed,0.95736
+20170522-093642-0.jpg,1,Lantana,1,Lantana,0.56172
+20170522-123520-0.jpg,1,Lantana,1,Lantana,0.34217
+20170610-121827-0.jpg,1,Lantana,1,Lantana,0.79934
+20170610-122104-0.jpg,1,Lantana,1,Lantana,0.74266
+20170610-122128-0.jpg,1,Lantana,1,Lantana,0.48931
+20170610-122203-0.jpg,1,Lantana,1,Lantana,0.8745
+20170610-122424-0.jpg,1,Lantana,1,Lantana,0.88055
+20170610-122621-0.jpg,1,Lantana,1,Lantana,0.92668
+20170610-122657-0.jpg,1,Lantana,1,Lantana,0.4818
+20170610-122844-0.jpg,1,Lantana,1,Lantana,0.96638
+20170610-122854-0.jpg,1,Lantana,1,Lantana,0.86788
+20170610-123326-0.jpg,1,Lantana,8,Negative,0.51308
+20170610-123517-0.jpg,1,Lantana,1,Lantana,0.97464
+20170610-123756-0.jpg,1,Lantana,8,Negative,0.48187
+20170610-124003-0.jpg,1,Lantana,1,Lantana,0.88781
+20170610-124209-0.jpg,1,Lantana,1,Lantana,0.66503
+20170627-103439-0.jpg,0,Chinee apple,0,Chinee apple,0.95057
+20170627-103800-0.jpg,0,Chinee apple,0,Chinee apple,0.94988
+20170627-103912-0.jpg,0,Chinee apple,0,Chinee apple,0.9582
+20170627-104139-0.jpg,0,Chinee apple,0,Chinee apple,0.96449
+20170627-104522-0.jpg,7,Snake weed,7,Snake weed,0.95901
+20170627-104818-0.jpg,7,Snake weed,7,Snake weed,0.95263
+20170627-105129-0.jpg,7,Snake weed,7,Snake weed,0.92198
+20170627-105314-0.jpg,0,Chinee apple,8,Negative,0.23278
+20170630-150531-0.jpg,7,Snake weed,7,Snake weed,0.93724
+20170630-151031-0.jpg,7,Snake weed,7,Snake weed,0.94853
+20170630-151649-0.jpg,7,Snake weed,7,Snake weed,0.96321
+20170630-151804-0.jpg,7,Snake weed,7,Snake weed,0.96344
+20170630-152017-0.jpg,7,Snake weed,7,Snake weed,0.95995
+20170630-152127-0.jpg,7,Snake weed,7,Snake weed,0.97786
+20170630-152150-0.jpg,7,Snake weed,7,Snake weed,0.95893
+20170630-152500-0.jpg,7,Snake weed,7,Snake weed,0.96367
+20170630-152604-0.jpg,7,Snake weed,7,Snake weed,0.97528
+20170630-153511-0.jpg,8,Negative,8,Negative,0.73717
+20170630-153631-0.jpg,7,Snake weed,7,Snake weed,0.96705
+20170630-153907-0.jpg,8,Negative,8,Negative,0.73804
+20170630-154345-0.jpg,7,Snake weed,7,Snake weed,0.94441
+20170630-154406-0.jpg,7,Snake weed,7,Snake weed,0.95082
+20170630-155109-0.jpg,7,Snake weed,8,Negative,0.70693
+20170630-155129-0.jpg,7,Snake weed,8,Negative,0.75364
+20170630-155212-0.jpg,7,Snake weed,7,Snake weed,0.94421
+20170630-155415-0.jpg,7,Snake weed,7,Snake weed,0.93869
+20170630-155544-0.jpg,7,Snake weed,7,Snake weed,0.93393
+20170630-155948-0.jpg,7,Snake weed,7,Snake weed,0.96893
+20170630-160224-0.jpg,7,Snake weed,7,Snake weed,0.96953
+20170630-160239-0.jpg,7,Snake weed,7,Snake weed,0.967
+20170630-160252-0.jpg,7,Snake weed,7,Snake weed,0.85695
+20170704-151330-0.jpg,7,Snake weed,7,Snake weed,0.95666
+20170704-151510-0.jpg,0,Chinee apple,0,Chinee apple,0.72251
+20170704-152032-0.jpg,0,Chinee apple,8,Negative,0.66592
+20170704-153451-0.jpg,0,Chinee apple,0,Chinee apple,0.90418
+20170704-153719-0.jpg,0,Chinee apple,0,Chinee apple,0.5299
+20170704-153756-0.jpg,7,Snake weed,8,Negative,0.39368
+20170704-153838-0.jpg,7,Snake weed,8,Negative,0.44447
+20170704-154257-0.jpg,7,Snake weed,7,Snake weed,0.58664
+20170704-154449-0.jpg,7,Snake weed,8,Negative,0.70662
+20170704-154603-0.jpg,0,Chinee apple,7,Snake weed,0.42604
+20170704-155143-0.jpg,7,Snake weed,7,Snake weed,0.67265
+20170704-155526-0.jpg,7,Snake weed,7,Snake weed,0.8656
+20170705-160734-0.jpg,7,Snake weed,7,Snake weed,0.87135
+20170705-160802-0.jpg,7,Snake weed,7,Snake weed,0.8117
+20170705-161037-0.jpg,7,Snake weed,7,Snake weed,0.89299
+20170705-161257-0.jpg,7,Snake weed,7,Snake weed,0.86275
+20170705-161808-0.jpg,7,Snake weed,7,Snake weed,0.94508
+20170705-161916-0.jpg,7,Snake weed,7,Snake weed,0.55707
+20170705-162004-0.jpg,7,Snake weed,7,Snake weed,0.48705
+20170705-162307-0.jpg,7,Snake weed,7,Snake weed,0.92474
+20170705-162401-0.jpg,7,Snake weed,7,Snake weed,0.57379
+20170705-162506-0.jpg,7,Snake weed,7,Snake weed,0.91871
+20170705-162907-0.jpg,0,Chinee apple,7,Snake weed,0.87105
+20170705-163451-0.jpg,7,Snake weed,7,Snake weed,0.94871
+20170705-164137-0.jpg,7,Snake weed,7,Snake weed,0.70315
+20170705-164213-0.jpg,7,Snake weed,7,Snake weed,0.89469
+20170705-164828-0.jpg,7,Snake weed,7,Snake weed,0.9357
+20170705-164946-0.jpg,7,Snake weed,7,Snake weed,0.94176
+20170705-165054-0.jpg,7,Snake weed,7,Snake weed,0.90643
+20170705-165107-0.jpg,7,Snake weed,7,Snake weed,0.92158
+20170705-165136-0.jpg,7,Snake weed,7,Snake weed,0.64644
+20170705-165958-0.jpg,7,Snake weed,7,Snake weed,0.9402
+20170705-170053-0.jpg,7,Snake weed,7,Snake weed,0.94236
+20170705-170314-0.jpg,0,Chinee apple,4,Prickly acacia,0.94532
+20170706-105716-0.jpg,7,Snake weed,7,Snake weed,0.8814
+20170706-110048-0.jpg,7,Snake weed,7,Snake weed,0.46339
+20170706-110411-0.jpg,7,Snake weed,7,Snake weed,0.94231
+20170706-111355-0.jpg,7,Snake weed,7,Snake weed,0.68483
+20170706-112058-0.jpg,7,Snake weed,7,Snake weed,0.96373
+20170706-112528-0.jpg,7,Snake weed,7,Snake weed,0.93845
+20170706-113058-0.jpg,7,Snake weed,7,Snake weed,0.96966
+20170706-113305-0.jpg,7,Snake weed,8,Negative,0.66675
+20170706-113440-0.jpg,7,Snake weed,7,Snake weed,0.95433
+20170707-110403-0.jpg,7,Snake weed,7,Snake weed,0.97305
+20170707-111523-0.jpg,7,Snake weed,4,Prickly acacia,0.43277
+20170707-111904-0.jpg,0,Chinee apple,7,Snake weed,0.33594
+20170707-113101-0.jpg,7,Snake weed,8,Negative,0.49189
+20170707-113143-0.jpg,7,Snake weed,8,Negative,0.30983
+20170707-113201-0.jpg,7,Snake weed,7,Snake weed,0.93799
+20170707-113317-0.jpg,0,Chinee apple,0,Chinee apple,0.98261
+20170707-113921-0.jpg,0,Chinee apple,0,Chinee apple,0.662
+20170707-114844-0.jpg,0,Chinee apple,0,Chinee apple,0.82547
+20170711-113028-0.jpg,0,Chinee apple,0,Chinee apple,0.92817
+20170711-113055-0.jpg,0,Chinee apple,0,Chinee apple,0.45983
+20170711-113229-0.jpg,0,Chinee apple,0,Chinee apple,0.97782
+20170711-113440-0.jpg,7,Snake weed,7,Snake weed,0.35627
+20170711-115741-0.jpg,0,Chinee apple,0,Chinee apple,0.96829
+20170711-115907-0.jpg,0,Chinee apple,0,Chinee apple,0.95853
+20170711-120643-0.jpg,0,Chinee apple,0,Chinee apple,0.91167
+20170711-120923-0.jpg,0,Chinee apple,0,Chinee apple,0.94335
+20170711-121335-0.jpg,0,Chinee apple,8,Negative,0.6894
+20170711-121448-0.jpg,0,Chinee apple,0,Chinee apple,0.9515
+20170714-110509-3.jpg,1,Lantana,1,Lantana,0.95789
+20170714-110520-3.jpg,1,Lantana,1,Lantana,0.96876
+20170714-110600-3.jpg,1,Lantana,1,Lantana,0.95976
+20170714-110618-3.jpg,1,Lantana,1,Lantana,0.96341
+20170714-110651-3.jpg,1,Lantana,1,Lantana,0.96368
+20170714-110741-1.jpg,1,Lantana,1,Lantana,0.63847
+20170714-110804-3.jpg,1,Lantana,1,Lantana,0.96448
+20170714-110825-1.jpg,1,Lantana,8,Negative,0.65089
+20170714-110855-2.jpg,1,Lantana,1,Lantana,0.95964
+20170714-110952-3.jpg,1,Lantana,1,Lantana,0.95769
+20170714-111045-1.jpg,1,Lantana,1,Lantana,0.97612
+20170714-111117-1.jpg,1,Lantana,1,Lantana,0.94992
+20170714-111132-2.jpg,1,Lantana,1,Lantana,0.9254
+20170714-111256-2.jpg,1,Lantana,1,Lantana,0.95104
+20170714-111315-1.jpg,1,Lantana,1,Lantana,0.96119
+20170714-111434-2.jpg,1,Lantana,1,Lantana,0.93967
+20170714-111501-2.jpg,1,Lantana,1,Lantana,0.96069
+20170714-111546-1.jpg,1,Lantana,1,Lantana,0.96226
+20170714-112144-3.jpg,1,Lantana,1,Lantana,0.96941
+20170714-112445-2.jpg,1,Lantana,1,Lantana,0.95007
+20170714-112512-2.jpg,1,Lantana,1,Lantana,0.95716
+20170714-112604-2.jpg,1,Lantana,1,Lantana,0.94641
+20170714-112620-2.jpg,1,Lantana,1,Lantana,0.95782
+20170714-113205-2.jpg,1,Lantana,6,Siam weed,0.55609
+20170714-113316-2.jpg,1,Lantana,1,Lantana,0.92179
+20170714-113340-2.jpg,1,Lantana,1,Lantana,0.90222
+20170714-113609-3.jpg,1,Lantana,1,Lantana,0.40914
+20170714-113807-2.jpg,1,Lantana,1,Lantana,0.96707
+20170714-113852-2.jpg,1,Lantana,1,Lantana,0.68675
+20170714-113918-2.jpg,1,Lantana,1,Lantana,0.93857
+20170714-114326-2.jpg,1,Lantana,1,Lantana,0.93078
+20170714-114421-2.jpg,1,Lantana,1,Lantana,0.94681
+20170714-114527-2.jpg,1,Lantana,1,Lantana,0.96123
+20170714-114719-3.jpg,1,Lantana,1,Lantana,0.95561
+20170714-114743-3.jpg,1,Lantana,1,Lantana,0.95852
+20170714-115130-2.jpg,1,Lantana,1,Lantana,0.83263
+20170714-115243-2.jpg,1,Lantana,1,Lantana,0.94929
+20170714-115519-2.jpg,1,Lantana,1,Lantana,0.95791
+20170714-115729-3.jpg,1,Lantana,1,Lantana,0.96128
+20170714-115904-1.jpg,1,Lantana,1,Lantana,0.96173
+20170714-115907-3.jpg,1,Lantana,1,Lantana,0.95315
+20170714-115933-1.jpg,1,Lantana,1,Lantana,0.89488
+20170714-120132-2.jpg,1,Lantana,1,Lantana,0.95853
+20170714-120146-3.jpg,1,Lantana,1,Lantana,0.9692
+20170714-120228-3.jpg,1,Lantana,1,Lantana,0.95565
+20170714-120502-3.jpg,1,Lantana,1,Lantana,0.94589
+20170714-120930-3.jpg,1,Lantana,1,Lantana,0.96325
+20170714-121008-3.jpg,1,Lantana,1,Lantana,0.96406
+20170714-121303-2.jpg,1,Lantana,1,Lantana,0.96187
+20170714-121542-3.jpg,1,Lantana,1,Lantana,0.96325
+20170714-121934-2.jpg,1,Lantana,1,Lantana,0.96545
+20170714-122115-2.jpg,1,Lantana,1,Lantana,0.97179
+20170714-122340-2.jpg,1,Lantana,1,Lantana,0.97123
+20170714-122534-2.jpg,1,Lantana,1,Lantana,0.96913
+20170714-122658-3.jpg,1,Lantana,1,Lantana,0.96405
+20170714-122801-3.jpg,1,Lantana,1,Lantana,0.96037
+20170714-130008-1.jpg,1,Lantana,1,Lantana,0.95674
+20170714-130716-1.jpg,1,Lantana,1,Lantana,0.94707
+20170714-131200-1.jpg,1,Lantana,1,Lantana,0.95439
+20170714-132633-1.jpg,1,Lantana,1,Lantana,0.97158
+20170714-133626-1.jpg,1,Lantana,1,Lantana,0.96882
+20170714-133951-1.jpg,1,Lantana,1,Lantana,0.97167
+20170714-134014-1.jpg,1,Lantana,1,Lantana,0.95766
+20170714-134219-1.jpg,1,Lantana,1,Lantana,0.95763
+20170714-135108-2.jpg,1,Lantana,1,Lantana,0.96703
+20170714-135146-3.jpg,1,Lantana,1,Lantana,0.95411
+20170714-135211-3.jpg,1,Lantana,1,Lantana,0.9627
+20170714-135605-3.jpg,1,Lantana,1,Lantana,0.94473
+20170714-140006-2.jpg,1,Lantana,1,Lantana,0.94358
+20170714-140012-1.jpg,1,Lantana,1,Lantana,0.97229
+20170714-140131-1.jpg,1,Lantana,1,Lantana,0.94197
+20170714-140157-3.jpg,1,Lantana,1,Lantana,0.82432
+20170714-140321-2.jpg,1,Lantana,1,Lantana,0.96307
+20170714-140523-2.jpg,1,Lantana,1,Lantana,0.76997
+20170714-140539-2.jpg,1,Lantana,1,Lantana,0.51928
+20170714-140623-1.jpg,1,Lantana,1,Lantana,0.95012
+20170714-141257-3.jpg,1,Lantana,1,Lantana,0.96837
+20170714-141300-2.jpg,1,Lantana,1,Lantana,0.96635
+20170714-141640-3.jpg,1,Lantana,1,Lantana,0.95904
+20170714-141938-3.jpg,1,Lantana,1,Lantana,0.97082
+20170714-142225-3.jpg,1,Lantana,1,Lantana,0.94115
+20170714-142422-2.jpg,1,Lantana,1,Lantana,0.96213
+20170714-142424-3.jpg,1,Lantana,1,Lantana,0.95965
+20170714-142445-3.jpg,1,Lantana,1,Lantana,0.94214
+20170714-142641-3.jpg,1,Lantana,1,Lantana,0.94352
+20170714-143122-2.jpg,1,Lantana,1,Lantana,0.80112
+20170714-143138-1.jpg,1,Lantana,1,Lantana,0.6046
+20170714-143314-1.jpg,1,Lantana,1,Lantana,0.96034
+20170714-143353-1.jpg,1,Lantana,1,Lantana,0.965
+20170714-143440-3.jpg,1,Lantana,1,Lantana,0.95961
+20170714-143549-1.jpg,1,Lantana,1,Lantana,0.89294
+20170714-143702-2.jpg,1,Lantana,6,Siam weed,0.80014
+20170714-143747-1.jpg,1,Lantana,1,Lantana,0.96356
+20170714-144010-2.jpg,1,Lantana,1,Lantana,0.93331
+20170714-144408-2.jpg,1,Lantana,1,Lantana,0.95934
+20170714-150201-1.jpg,1,Lantana,1,Lantana,0.92667
+20170714-150233-1.jpg,1,Lantana,1,Lantana,0.93207
+20170714-150335-1.jpg,1,Lantana,1,Lantana,0.95798
+20170714-150357-1.jpg,1,Lantana,1,Lantana,0.96664
+20170714-165934-1.jpg,1,Lantana,1,Lantana,0.963
+20170714-165953-1.jpg,1,Lantana,1,Lantana,0.53848
+20170714-170023-1.jpg,1,Lantana,1,Lantana,0.9625
+20170714-170049-1.jpg,1,Lantana,1,Lantana,0.94828
+20170714-170312-1.jpg,1,Lantana,1,Lantana,0.94361
+20170714-170519-1.jpg,1,Lantana,1,Lantana,0.96372
+20170714-170622-1.jpg,1,Lantana,1,Lantana,0.96956
+20170714-175912-1.jpg,1,Lantana,1,Lantana,0.94667
+20170714-190038-1.jpg,1,Lantana,1,Lantana,0.96632
+20170714-190053-1.jpg,1,Lantana,1,Lantana,0.96425
+20170714-190315-1.jpg,1,Lantana,1,Lantana,0.95009
+20170715-100942-1.jpg,1,Lantana,1,Lantana,0.97071
+20170715-102940-1.jpg,1,Lantana,1,Lantana,0.93741
+20170715-110117-1.jpg,1,Lantana,1,Lantana,0.95275
+20170715-111253-1.jpg,1,Lantana,1,Lantana,0.97062
+20170715-113722-1.jpg,1,Lantana,1,Lantana,0.96796
+20170715-114729-1.jpg,1,Lantana,1,Lantana,0.96815
+20170715-120055-1.jpg,1,Lantana,1,Lantana,0.92613
+20170715-120750-1.jpg,1,Lantana,1,Lantana,0.95173
+20170715-122816-1.jpg,1,Lantana,1,Lantana,0.95176
+20170715-124714-1.jpg,1,Lantana,1,Lantana,0.96095
+20170715-124738-1.jpg,1,Lantana,1,Lantana,0.95708
+20170715-131418-1.jpg,1,Lantana,1,Lantana,0.96281
+20170715-133445-1.jpg,1,Lantana,1,Lantana,0.95989
+20170715-143826-1.jpg,1,Lantana,1,Lantana,0.96324
+20170715-143923-1.jpg,1,Lantana,1,Lantana,0.96047
+20170715-144023-1.jpg,1,Lantana,1,Lantana,0.95467
+20170715-144604-1.jpg,1,Lantana,1,Lantana,0.96156
+20170715-152140-1.jpg,1,Lantana,1,Lantana,0.96499
+20170715-161538-1.jpg,1,Lantana,1,Lantana,0.9636
+20170715-161925-1.jpg,1,Lantana,1,Lantana,0.94369
+20170715-162301-1.jpg,1,Lantana,1,Lantana,0.96336
+20170715-162547-1.jpg,1,Lantana,1,Lantana,0.95831
+20170715-162718-1.jpg,1,Lantana,1,Lantana,0.95628
+20170715-170425-1.jpg,1,Lantana,1,Lantana,0.95902
+20170715-170432-1.jpg,1,Lantana,1,Lantana,0.95722
+20170715-174155-1.jpg,1,Lantana,1,Lantana,0.95929
+20170715-174216-1.jpg,1,Lantana,1,Lantana,0.96457
+20170718-094237-2.jpg,0,Chinee apple,0,Chinee apple,0.97196
+20170718-094823-2.jpg,0,Chinee apple,0,Chinee apple,0.96803
+20170718-095143-2.jpg,0,Chinee apple,0,Chinee apple,0.92171
+20170718-100028-2.jpg,0,Chinee apple,0,Chinee apple,0.92726
+20170718-100046-2.jpg,0,Chinee apple,0,Chinee apple,0.96299
+20170718-100509-2.jpg,0,Chinee apple,8,Negative,0.33827
+20170718-100551-2.jpg,0,Chinee apple,0,Chinee apple,0.43908
+20170718-101135-2.jpg,0,Chinee apple,8,Negative,0.67401
+20170718-101313-2.jpg,0,Chinee apple,7,Snake weed,0.30346
+20170718-101417-2.jpg,0,Chinee apple,0,Chinee apple,0.96633
+20170718-101439-2.jpg,0,Chinee apple,0,Chinee apple,0.79192
+20170718-101446-2.jpg,0,Chinee apple,0,Chinee apple,0.92678
+20170718-101616-2.jpg,0,Chinee apple,0,Chinee apple,0.95802
+20170718-101628-2.jpg,7,Snake weed,7,Snake weed,0.954
+20170718-101744-2.jpg,0,Chinee apple,0,Chinee apple,0.78946
+20170718-101808-2.jpg,0,Chinee apple,0,Chinee apple,0.92023
+20170718-101848-2.jpg,0,Chinee apple,0,Chinee apple,0.52748
+20170718-102043-2.jpg,7,Snake weed,7,Snake weed,0.9782
+20170718-102127-2.jpg,7,Snake weed,7,Snake weed,0.97187
+20170718-102144-2.jpg,7,Snake weed,7,Snake weed,0.96361
+20170718-102251-2.jpg,7,Snake weed,7,Snake weed,0.95806
+20170718-102347-2.jpg,7,Snake weed,7,Snake weed,0.96714
+20170718-102545-2.jpg,7,Snake weed,7,Snake weed,0.98309
+20170718-102555-2.jpg,7,Snake weed,7,Snake weed,0.97195
+20170718-131812-2.jpg,7,Snake weed,7,Snake weed,0.87723
+20170718-131826-2.jpg,7,Snake weed,7,Snake weed,0.97293
+20170718-131839-2.jpg,0,Chinee apple,8,Negative,0.46342
+20170718-131902-2.jpg,7,Snake weed,7,Snake weed,0.95035
+20170718-132125-2.jpg,7,Snake weed,7,Snake weed,0.97465
+20170718-132237-2.jpg,7,Snake weed,7,Snake weed,0.96346
+20170718-132309-2.jpg,7,Snake weed,7,Snake weed,0.97582
+20170718-132313-2.jpg,7,Snake weed,7,Snake weed,0.97346
+20170718-132334-2.jpg,7,Snake weed,7,Snake weed,0.95737
+20170718-132405-2.jpg,7,Snake weed,7,Snake weed,0.97156
+20170718-132704-2.jpg,7,Snake weed,7,Snake weed,0.9697
+20170718-132718-2.jpg,7,Snake weed,7,Snake weed,0.95816
+20170718-132748-2.jpg,7,Snake weed,7,Snake weed,0.98066
+20170718-132839-2.jpg,7,Snake weed,7,Snake weed,0.79806
+20170718-133027-2.jpg,7,Snake weed,7,Snake weed,0.97877
+20170718-133254-2.jpg,7,Snake weed,7,Snake weed,0.44372
+20170718-133305-2.jpg,7,Snake weed,7,Snake weed,0.94588
+20170718-133407-2.jpg,7,Snake weed,7,Snake weed,0.95994
+20170718-133419-2.jpg,7,Snake weed,7,Snake weed,0.86991
+20170718-133537-2.jpg,0,Chinee apple,8,Negative,0.5325
+20170718-133734-2.jpg,7,Snake weed,7,Snake weed,0.96163
+20170718-133742-2.jpg,7,Snake weed,7,Snake weed,0.96761
+20170718-133830-2.jpg,7,Snake weed,7,Snake weed,0.9727
+20170721-114822-1.jpg,0,Chinee apple,0,Chinee apple,0.93844
+20170727-111533-3.jpg,4,Prickly acacia,4,Prickly acacia,0.75495
+20170727-111920-1.jpg,4,Prickly acacia,4,Prickly acacia,0.95448
+20170727-111953-1.jpg,4,Prickly acacia,4,Prickly acacia,0.92321
+20170727-112019-3.jpg,4,Prickly acacia,4,Prickly acacia,0.94531
+20170727-112226-3.jpg,4,Prickly acacia,4,Prickly acacia,0.763
+20170727-112933-3.jpg,4,Prickly acacia,4,Prickly acacia,0.94534
+20170727-113127-1.jpg,4,Prickly acacia,4,Prickly acacia,0.95072
+20170727-113228-3.jpg,4,Prickly acacia,4,Prickly acacia,0.94694
+20170727-113243-1.jpg,4,Prickly acacia,4,Prickly acacia,0.94609
+20170727-113251-3.jpg,4,Prickly acacia,4,Prickly acacia,0.93746
+20170727-113341-1.jpg,4,Prickly acacia,2,Parkinsonia,0.76723
+20170727-113709-1.jpg,4,Prickly acacia,4,Prickly acacia,0.95194
+20170727-113915-3.jpg,4,Prickly acacia,4,Prickly acacia,0.90377
+20170727-113933-1.jpg,4,Prickly acacia,4,Prickly acacia,0.9669
+20170727-114747-3.jpg,4,Prickly acacia,4,Prickly acacia,0.96816
+20170727-114819-3.jpg,4,Prickly acacia,4,Prickly acacia,0.96276
+20170727-115911-3.jpg,4,Prickly acacia,4,Prickly acacia,0.964
+20170727-120008-3.jpg,4,Prickly acacia,4,Prickly acacia,0.92548
+20170727-120834-3.jpg,4,Prickly acacia,4,Prickly acacia,0.94201
+20170727-121854-3.jpg,4,Prickly acacia,4,Prickly acacia,0.94986
+20170727-124737-3.jpg,4,Prickly acacia,4,Prickly acacia,0.95952
+20170727-124937-3.jpg,4,Prickly acacia,4,Prickly acacia,0.94999
+20170727-125357-1.jpg,4,Prickly acacia,4,Prickly acacia,0.95565
+20170727-125452-1.jpg,4,Prickly acacia,4,Prickly acacia,0.82911
+20170727-125931-1.jpg,4,Prickly acacia,4,Prickly acacia,0.96356
+20170727-130315-1.jpg,4,Prickly acacia,4,Prickly acacia,0.95857
+20170727-130445-1.jpg,4,Prickly acacia,4,Prickly acacia,0.78204
+20170727-134601-1.jpg,4,Prickly acacia,4,Prickly acacia,0.95789
+20170727-134721-1.jpg,4,Prickly acacia,4,Prickly acacia,0.92853
+20170727-135548-1.jpg,4,Prickly acacia,4,Prickly acacia,0.94185
+20170727-140315-1.jpg,4,Prickly acacia,4,Prickly acacia,0.96651
+20170727-140408-1.jpg,4,Prickly acacia,4,Prickly acacia,0.94501
+20170727-140437-1.jpg,4,Prickly acacia,4,Prickly acacia,0.96443
+20170727-140450-1.jpg,4,Prickly acacia,4,Prickly acacia,0.96517
+20170727-140518-1.jpg,4,Prickly acacia,4,Prickly acacia,0.97589
+20170727-142920-1.jpg,4,Prickly acacia,4,Prickly acacia,0.94388
+20170727-143021-1.jpg,4,Prickly acacia,4,Prickly acacia,0.84365
+20170727-143034-1.jpg,4,Prickly acacia,4,Prickly acacia,0.94592
+20170727-143410-1.jpg,4,Prickly acacia,4,Prickly acacia,0.96154
+20170727-143556-3.jpg,4,Prickly acacia,4,Prickly acacia,0.95895
+20170727-143656-1.jpg,4,Prickly acacia,4,Prickly acacia,0.95179
+20170727-143957-1.jpg,4,Prickly acacia,4,Prickly acacia,0.9541
+20170727-144038-1.jpg,4,Prickly acacia,4,Prickly acacia,0.97607
+20170727-144243-1.jpg,4,Prickly acacia,4,Prickly acacia,0.97189
+20170727-144321-1.jpg,4,Prickly acacia,4,Prickly acacia,0.93094
+20170727-144335-1.jpg,4,Prickly acacia,4,Prickly acacia,0.9531
+20170727-144542-1.jpg,4,Prickly acacia,4,Prickly acacia,0.97074
+20170727-144650-1.jpg,4,Prickly acacia,4,Prickly acacia,0.95868
+20170727-144751-1.jpg,4,Prickly acacia,4,Prickly acacia,0.70409
+20170727-145342-3.jpg,4,Prickly acacia,4,Prickly acacia,0.94702
+20170727-145620-3.jpg,4,Prickly acacia,4,Prickly acacia,0.86133
+20170727-145939-3.jpg,4,Prickly acacia,4,Prickly acacia,0.83822
+20170727-150126-3.jpg,4,Prickly acacia,8,Negative,0.42179
+20170727-151236-3.jpg,4,Prickly acacia,4,Prickly acacia,0.95133
+20170727-151447-1.jpg,4,Prickly acacia,4,Prickly acacia,0.95009
+20170727-151835-1.jpg,4,Prickly acacia,4,Prickly acacia,0.95725
+20170727-151903-1.jpg,4,Prickly acacia,4,Prickly acacia,0.93784
+20170727-152421-3.jpg,4,Prickly acacia,4,Prickly acacia,0.95084
+20170727-152712-1.jpg,8,Negative,4,Prickly acacia,0.83321
+20170727-152802-1.jpg,4,Prickly acacia,4,Prickly acacia,0.9545
+20170727-152854-3.jpg,4,Prickly acacia,4,Prickly acacia,0.95981
+20170727-153037-3.jpg,4,Prickly acacia,4,Prickly acacia,0.96049
+20170727-154345-1.jpg,4,Prickly acacia,4,Prickly acacia,0.92021
+20170727-154701-1.jpg,4,Prickly acacia,4,Prickly acacia,0.85512
+20170727-154716-1.jpg,4,Prickly acacia,4,Prickly acacia,0.92459
+20170727-154759-1.jpg,4,Prickly acacia,4,Prickly acacia,0.88352
+20170727-154853-1.jpg,4,Prickly acacia,4,Prickly acacia,0.91023
+20170727-155302-1.jpg,4,Prickly acacia,4,Prickly acacia,0.96474
+20170727-155407-1.jpg,4,Prickly acacia,4,Prickly acacia,0.96133
+20170727-155439-1.jpg,4,Prickly acacia,4,Prickly acacia,0.84206
+20170727-155712-1.jpg,4,Prickly acacia,4,Prickly acacia,0.96028
+20170727-162148-1.jpg,4,Prickly acacia,4,Prickly acacia,0.94479
+20170727-162309-1.jpg,4,Prickly acacia,4,Prickly acacia,0.94226
+20170727-162326-1.jpg,4,Prickly acacia,4,Prickly acacia,0.94843
+20170727-162512-1.jpg,4,Prickly acacia,4,Prickly acacia,0.95676
+20170727-162807-1.jpg,4,Prickly acacia,4,Prickly acacia,0.94872
+20170727-162936-2.jpg,4,Prickly acacia,4,Prickly acacia,0.96534
+20170727-163038-1.jpg,4,Prickly acacia,4,Prickly acacia,0.93261
+20170727-163124-1.jpg,4,Prickly acacia,4,Prickly acacia,0.94673
+20170727-163217-1.jpg,4,Prickly acacia,4,Prickly acacia,0.95041
+20170727-163932-3.jpg,4,Prickly acacia,4,Prickly acacia,0.94211
+20170727-164100-3.jpg,4,Prickly acacia,4,Prickly acacia,0.96559
+20170727-164126-1.jpg,4,Prickly acacia,4,Prickly acacia,0.95977
+20170727-164539-1.jpg,4,Prickly acacia,4,Prickly acacia,0.96671
+20170727-164606-3.jpg,4,Prickly acacia,4,Prickly acacia,0.96005
+20170727-165128-1.jpg,4,Prickly acacia,4,Prickly acacia,0.94459
+20170727-165148-1.jpg,4,Prickly acacia,4,Prickly acacia,0.94336
+20170727-165320-1.jpg,4,Prickly acacia,4,Prickly acacia,0.94729
+20170727-165353-1.jpg,4,Prickly acacia,4,Prickly acacia,0.93269
+20170727-165420-1.jpg,4,Prickly acacia,4,Prickly acacia,0.9531
+20170727-165715-1.jpg,4,Prickly acacia,4,Prickly acacia,0.95638
+20170727-165826-1.jpg,4,Prickly acacia,4,Prickly acacia,0.96245
+20170727-165942-3.jpg,4,Prickly acacia,4,Prickly acacia,0.9421
+20170727-170035-1.jpg,4,Prickly acacia,4,Prickly acacia,0.97098
+20170727-170217-1.jpg,4,Prickly acacia,4,Prickly acacia,0.93608
+20170727-170606-1.jpg,4,Prickly acacia,4,Prickly acacia,0.9678
+20170727-170702-1.jpg,4,Prickly acacia,4,Prickly acacia,0.96796
+20170727-170909-1.jpg,4,Prickly acacia,4,Prickly acacia,0.89649
+20170727-170947-1.jpg,4,Prickly acacia,4,Prickly acacia,0.96092
+20170727-171042-1.jpg,4,Prickly acacia,4,Prickly acacia,0.97631
+20170727-171052-3.jpg,4,Prickly acacia,4,Prickly acacia,0.92443
+20170727-171203-1.jpg,4,Prickly acacia,4,Prickly acacia,0.95775
+20170727-171322-1.jpg,4,Prickly acacia,4,Prickly acacia,0.95574
+20170727-171430-1.jpg,4,Prickly acacia,4,Prickly acacia,0.96946
+20170727-171559-1.jpg,4,Prickly acacia,4,Prickly acacia,0.95847
+20170727-171653-3.jpg,4,Prickly acacia,4,Prickly acacia,0.96716
+20170727-171857-1.jpg,4,Prickly acacia,4,Prickly acacia,0.96418
+20170727-171924-1.jpg,4,Prickly acacia,4,Prickly acacia,0.96417
+20170727-172031-1.jpg,4,Prickly acacia,4,Prickly acacia,0.95917
+20170728-115256-1.jpg,4,Prickly acacia,4,Prickly acacia,0.94828
+20170728-120134-2.jpg,4,Prickly acacia,4,Prickly acacia,0.96127
+20170728-120147-2.jpg,4,Prickly acacia,4,Prickly acacia,0.9612
+20170728-120324-2.jpg,4,Prickly acacia,4,Prickly acacia,0.9501
+20170728-120435-2.jpg,4,Prickly acacia,4,Prickly acacia,0.93008
+20170728-120548-2.jpg,4,Prickly acacia,4,Prickly acacia,0.9441
+20170728-120919-2.jpg,4,Prickly acacia,4,Prickly acacia,0.94293
+20170728-121259-3.jpg,4,Prickly acacia,4,Prickly acacia,0.96064
+20170728-121334-2.jpg,4,Prickly acacia,4,Prickly acacia,0.95052
+20170728-121353-2.jpg,4,Prickly acacia,4,Prickly acacia,0.98935
+20170728-121648-2.jpg,4,Prickly acacia,4,Prickly acacia,0.95762
+20170728-121857-2.jpg,4,Prickly acacia,4,Prickly acacia,0.95098
+20170728-121913-2.jpg,4,Prickly acacia,4,Prickly acacia,0.95956
+20170728-121913-3.jpg,4,Prickly acacia,4,Prickly acacia,0.96674
+20170728-122027-2.jpg,4,Prickly acacia,4,Prickly acacia,0.95234
+20170728-122338-2.jpg,4,Prickly acacia,4,Prickly acacia,0.96202
+20170728-122512-2.jpg,4,Prickly acacia,4,Prickly acacia,0.92132
+20170728-122617-2.jpg,4,Prickly acacia,4,Prickly acacia,0.93126
+20170728-122757-2.jpg,4,Prickly acacia,4,Prickly acacia,0.94906
+20170728-123215-3.jpg,4,Prickly acacia,4,Prickly acacia,0.97303
+20170728-123405-3.jpg,4,Prickly acacia,4,Prickly acacia,0.96163
+20170728-124020-2.jpg,4,Prickly acacia,4,Prickly acacia,0.95756
+20170728-124431-3.jpg,4,Prickly acacia,4,Prickly acacia,0.96218
+20170728-124451-2.jpg,4,Prickly acacia,4,Prickly acacia,0.95118
+20170728-124749-2.jpg,4,Prickly acacia,4,Prickly acacia,0.92782
+20170728-124932-2.jpg,4,Prickly acacia,4,Prickly acacia,0.93795
+20170728-125031-2.jpg,4,Prickly acacia,4,Prickly acacia,0.95361
+20170728-125143-2.jpg,4,Prickly acacia,4,Prickly acacia,0.95185
+20170728-125356-2.jpg,4,Prickly acacia,4,Prickly acacia,0.95771
+20170728-125619-3.jpg,4,Prickly acacia,4,Prickly acacia,0.94146
+20170728-125632-2.jpg,4,Prickly acacia,4,Prickly acacia,0.96221
+20170728-125810-3.jpg,4,Prickly acacia,4,Prickly acacia,0.97278
+20170728-145733-1.jpg,4,Prickly acacia,4,Prickly acacia,0.96695
+20170728-150105-1.jpg,4,Prickly acacia,4,Prickly acacia,0.91065
+20170728-150132-1.jpg,4,Prickly acacia,4,Prickly acacia,0.95167
+20170728-150148-1.jpg,4,Prickly acacia,4,Prickly acacia,0.96244
+20170728-150426-3.jpg,8,Negative,8,Negative,0.73211
+20170728-151413-1.jpg,8,Negative,8,Negative,0.89034
+20170728-151512-1.jpg,4,Prickly acacia,4,Prickly acacia,0.96408
+20170728-152054-1.jpg,8,Negative,8,Negative,0.6814
+20170728-152111-3.jpg,8,Negative,8,Negative,0.7731
+20170728-152608-1.jpg,8,Negative,4,Prickly acacia,0.62118
+20170728-152828-1.jpg,8,Negative,4,Prickly acacia,0.98233
+20170728-152836-2.jpg,4,Prickly acacia,4,Prickly acacia,0.66595
+20170728-152926-3.jpg,8,Negative,4,Prickly acacia,0.48597
+20170728-152937-1.jpg,4,Prickly acacia,2,Parkinsonia,0.6772
+20170728-153202-3.jpg,8,Negative,4,Prickly acacia,0.44655
+20170728-153206-1.jpg,8,Negative,8,Negative,0.74044
+20170728-153227-1.jpg,4,Prickly acacia,4,Prickly acacia,0.9554
+20170728-153235-3.jpg,8,Negative,8,Negative,0.87846
+20170728-153353-1.jpg,4,Prickly acacia,4,Prickly acacia,0.94822
+20170728-153508-1.jpg,4,Prickly acacia,4,Prickly acacia,0.9742
+20170728-153614-1.jpg,8,Negative,8,Negative,0.86146
+20170728-153615-3.jpg,8,Negative,8,Negative,0.78891
+20170728-154205-1.jpg,4,Prickly acacia,4,Prickly acacia,0.87235
+20170728-155152-1.jpg,4,Prickly acacia,4,Prickly acacia,0.94733
+20170729-085836-3.jpg,4,Prickly acacia,4,Prickly acacia,0.95828
+20170729-090140-1.jpg,4,Prickly acacia,4,Prickly acacia,0.96885
+20170729-090158-1.jpg,4,Prickly acacia,4,Prickly acacia,0.96293
+20170729-090346-1.jpg,4,Prickly acacia,4,Prickly acacia,0.96002
+20170729-090435-2.jpg,4,Prickly acacia,4,Prickly acacia,0.94892
+20170729-090707-1.jpg,4,Prickly acacia,4,Prickly acacia,0.94107
+20170729-091105-2.jpg,4,Prickly acacia,4,Prickly acacia,0.956
+20170729-091143-1.jpg,4,Prickly acacia,4,Prickly acacia,0.95927
+20170729-091739-1.jpg,4,Prickly acacia,4,Prickly acacia,0.95723
+20170729-091822-2.jpg,8,Negative,4,Prickly acacia,0.86205
+20170729-091924-2.jpg,4,Prickly acacia,4,Prickly acacia,0.95364
+20170729-092115-1.jpg,4,Prickly acacia,4,Prickly acacia,0.95868
+20170729-092200-2.jpg,4,Prickly acacia,4,Prickly acacia,0.96621
+20170729-092240-1.jpg,4,Prickly acacia,4,Prickly acacia,0.9372
+20170729-092331-2.jpg,4,Prickly acacia,4,Prickly acacia,0.96475
+20170729-092410-1.jpg,4,Prickly acacia,4,Prickly acacia,0.95356
+20170729-092628-1.jpg,4,Prickly acacia,4,Prickly acacia,0.81019
+20170729-092646-2.jpg,4,Prickly acacia,4,Prickly acacia,0.94914
+20170729-092929-2.jpg,4,Prickly acacia,4,Prickly acacia,0.9602
+20170729-093106-1.jpg,4,Prickly acacia,4,Prickly acacia,0.95596
+20170729-093144-3.jpg,4,Prickly acacia,4,Prickly acacia,0.95268
+20170729-093155-1.jpg,4,Prickly acacia,4,Prickly acacia,0.90369
+20170729-093227-2.jpg,4,Prickly acacia,4,Prickly acacia,0.94842
+20170729-093609-2.jpg,4,Prickly acacia,4,Prickly acacia,0.93153
+20170729-153336-3.jpg,4,Prickly acacia,4,Prickly acacia,0.94477
+20170729-153504-3.jpg,4,Prickly acacia,4,Prickly acacia,0.94177
+20170729-154012-3.jpg,4,Prickly acacia,4,Prickly acacia,0.94799
+20170729-154032-3.jpg,4,Prickly acacia,4,Prickly acacia,0.94463
+20170729-154231-3.jpg,4,Prickly acacia,4,Prickly acacia,0.94908
+20170729-154255-3.jpg,4,Prickly acacia,4,Prickly acacia,0.9443
+20170729-154609-3.jpg,4,Prickly acacia,4,Prickly acacia,0.94694
+20170729-154654-3.jpg,4,Prickly acacia,4,Prickly acacia,0.9604
+20170803-131649-1.jpg,0,Chinee apple,0,Chinee apple,0.90841
+20170803-132744-1.jpg,0,Chinee apple,0,Chinee apple,0.84882
+20170804-132513-1.jpg,1,Lantana,8,Negative,0.55944
+20170804-132738-1.jpg,0,Chinee apple,0,Chinee apple,0.51639
+20170811-103752-2.jpg,0,Chinee apple,0,Chinee apple,0.96579
+20170811-103813-2.jpg,0,Chinee apple,0,Chinee apple,0.96832
+20170811-103904-2.jpg,0,Chinee apple,0,Chinee apple,0.96281
+20170811-103929-2.jpg,0,Chinee apple,0,Chinee apple,0.93259
+20170811-103948-2.jpg,0,Chinee apple,0,Chinee apple,0.96428
+20170811-104301-2.jpg,0,Chinee apple,0,Chinee apple,0.94049
+20170811-104527-1.jpg,0,Chinee apple,0,Chinee apple,0.95458
+20170811-104712-2.jpg,0,Chinee apple,0,Chinee apple,0.94593
+20170811-104804-2.jpg,0,Chinee apple,0,Chinee apple,0.95408
+20170811-105123-2.jpg,0,Chinee apple,0,Chinee apple,0.93329
+20170811-110054-2.jpg,0,Chinee apple,0,Chinee apple,0.92779
+20170811-110215-2.jpg,0,Chinee apple,0,Chinee apple,0.92958
+20170811-110257-1.jpg,0,Chinee apple,0,Chinee apple,0.9371
+20170811-110324-1.jpg,0,Chinee apple,0,Chinee apple,0.94674
+20170811-110434-1.jpg,0,Chinee apple,0,Chinee apple,0.94817
+20170811-110609-1.jpg,0,Chinee apple,0,Chinee apple,0.80295
+20170811-111212-1.jpg,0,Chinee apple,0,Chinee apple,0.9649
+20170811-112623-1.jpg,0,Chinee apple,0,Chinee apple,0.9586
+20170811-112723-2.jpg,0,Chinee apple,0,Chinee apple,0.91888
+20170811-112814-2.jpg,0,Chinee apple,0,Chinee apple,0.91906
+20170811-113926-1.jpg,0,Chinee apple,0,Chinee apple,0.89407
+20170811-114001-1.jpg,0,Chinee apple,0,Chinee apple,0.96315
+20170811-114019-1.jpg,0,Chinee apple,0,Chinee apple,0.96644
+20170811-114813-2.jpg,0,Chinee apple,0,Chinee apple,0.96179
+20170811-114958-2.jpg,0,Chinee apple,0,Chinee apple,0.962
+20170811-115127-1.jpg,0,Chinee apple,0,Chinee apple,0.95492
+20170811-122931-2.jpg,0,Chinee apple,0,Chinee apple,0.96933
+20170811-123049-2.jpg,0,Chinee apple,0,Chinee apple,0.91263
+20170811-123116-2.jpg,0,Chinee apple,0,Chinee apple,0.95024
+20170811-123145-2.jpg,0,Chinee apple,0,Chinee apple,0.95628
+20170811-123613-2.jpg,0,Chinee apple,0,Chinee apple,0.92784
+20170811-124710-1.jpg,0,Chinee apple,0,Chinee apple,0.94977
+20170811-124734-2.jpg,0,Chinee apple,0,Chinee apple,0.96027
+20170811-125742-1.jpg,0,Chinee apple,0,Chinee apple,0.96189
+20170811-125945-1.jpg,0,Chinee apple,0,Chinee apple,0.88785
+20170811-130240-2.jpg,0,Chinee apple,0,Chinee apple,0.96097
+20170811-130332-2.jpg,0,Chinee apple,0,Chinee apple,0.96963
+20170811-130432-2.jpg,0,Chinee apple,0,Chinee apple,0.96253
+20170811-130552-1.jpg,0,Chinee apple,0,Chinee apple,0.95396
+20170811-130954-2.jpg,0,Chinee apple,0,Chinee apple,0.96626
+20170811-131008-2.jpg,0,Chinee apple,0,Chinee apple,0.96933
+20170811-131045-1.jpg,0,Chinee apple,0,Chinee apple,0.9619
+20170811-131322-1.jpg,0,Chinee apple,0,Chinee apple,0.95303
+20170811-131509-2.jpg,0,Chinee apple,0,Chinee apple,0.96166
+20170811-132150-2.jpg,0,Chinee apple,0,Chinee apple,0.95869
+20170811-132546-1.jpg,0,Chinee apple,0,Chinee apple,0.95709
+20170811-132901-2.jpg,0,Chinee apple,0,Chinee apple,0.95556
+20170811-132940-1.jpg,0,Chinee apple,0,Chinee apple,0.95718
+20170811-132947-2.jpg,0,Chinee apple,0,Chinee apple,0.96665
+20170811-133000-1.jpg,0,Chinee apple,0,Chinee apple,0.83323
+20170811-133114-1.jpg,0,Chinee apple,0,Chinee apple,0.96412
+20170811-133229-1.jpg,0,Chinee apple,0,Chinee apple,0.96451
+20170811-133242-1.jpg,0,Chinee apple,0,Chinee apple,0.94657
+20170811-133254-2.jpg,0,Chinee apple,0,Chinee apple,0.95838
+20170811-133525-1.jpg,0,Chinee apple,0,Chinee apple,0.96464
+20170811-133548-1.jpg,0,Chinee apple,0,Chinee apple,0.96069
+20170811-133725-1.jpg,0,Chinee apple,0,Chinee apple,0.57366
+20170811-133741-2.jpg,0,Chinee apple,0,Chinee apple,0.94382
+20170811-133752-1.jpg,0,Chinee apple,0,Chinee apple,0.96278
+20170811-134026-1.jpg,0,Chinee apple,0,Chinee apple,0.77664
+20170811-134228-1.jpg,0,Chinee apple,0,Chinee apple,0.53779
+20170811-134343-1.jpg,0,Chinee apple,0,Chinee apple,0.97221
+20170811-134520-2.jpg,0,Chinee apple,0,Chinee apple,0.96984
+20170811-134559-2.jpg,0,Chinee apple,0,Chinee apple,0.93768
+20170811-154839-2.jpg,0,Chinee apple,0,Chinee apple,0.95909
+20170811-162503-1.jpg,0,Chinee apple,0,Chinee apple,0.94129
+20170811-162821-1.jpg,0,Chinee apple,0,Chinee apple,0.96481
+20170811-162841-1.jpg,0,Chinee apple,0,Chinee apple,0.96122
+20170811-162954-1.jpg,0,Chinee apple,0,Chinee apple,0.95079
+20170811-163711-1.jpg,0,Chinee apple,8,Negative,0.75224
+20170906-091701-1.jpg,3,Parthenium,3,Parthenium,0.9587
+20170906-092622-1.jpg,3,Parthenium,3,Parthenium,0.62322
+20170906-092719-4.jpg,3,Parthenium,3,Parthenium,0.97116
+20170906-094526-2.jpg,3,Parthenium,3,Parthenium,0.95628
+20170906-094834-1.jpg,3,Parthenium,3,Parthenium,0.95427
+20170906-095611-1.jpg,3,Parthenium,3,Parthenium,0.86127
+20170906-095816-1.jpg,3,Parthenium,3,Parthenium,0.955
+20170906-095922-1.jpg,3,Parthenium,3,Parthenium,0.95676
+20170906-103822-1.jpg,3,Parthenium,3,Parthenium,0.9641
+20170906-103921-1.jpg,3,Parthenium,3,Parthenium,0.97669
+20170906-104054-1.jpg,3,Parthenium,3,Parthenium,0.93939
+20170906-105248-1.jpg,3,Parthenium,4,Prickly acacia,0.83824
+20170906-105952-1.jpg,3,Parthenium,3,Parthenium,0.95919
+20170906-110707-1.jpg,3,Parthenium,3,Parthenium,0.90116
+20170906-111240-1.jpg,3,Parthenium,3,Parthenium,0.95155
+20170906-111745-1.jpg,3,Parthenium,3,Parthenium,0.94695
+20170906-112228-1.jpg,3,Parthenium,3,Parthenium,0.96762
+20170906-112409-1.jpg,3,Parthenium,3,Parthenium,0.96485
+20170906-112604-2.jpg,3,Parthenium,3,Parthenium,0.97036
+20170906-112804-2.jpg,3,Parthenium,4,Prickly acacia,0.92929
+20170906-112857-4.jpg,3,Parthenium,3,Parthenium,0.96625
+20170906-113112-4.jpg,3,Parthenium,3,Parthenium,0.96353
+20170906-113426-1.jpg,3,Parthenium,3,Parthenium,0.97755
+20170906-113917-2.jpg,3,Parthenium,3,Parthenium,0.95694
+20170906-114137-1.jpg,3,Parthenium,3,Parthenium,0.92004
+20170906-114508-1.jpg,3,Parthenium,3,Parthenium,0.93789
+20170906-130537-1.jpg,3,Parthenium,3,Parthenium,0.67378
+20170906-130826-1.jpg,3,Parthenium,2,Parkinsonia,0.48471
+20170906-131829-2.jpg,3,Parthenium,3,Parthenium,0.96644
+20170906-132157-1.jpg,3,Parthenium,2,Parkinsonia,0.97174
+20170906-132328-1.jpg,3,Parthenium,2,Parkinsonia,0.69004
+20170906-133106-1.jpg,3,Parthenium,3,Parthenium,0.95979
+20170906-133126-1.jpg,3,Parthenium,3,Parthenium,0.97366
+20170906-135229-2.jpg,3,Parthenium,3,Parthenium,0.94989
+20170906-135411-1.jpg,3,Parthenium,3,Parthenium,0.95879
+20170906-135543-1.jpg,3,Parthenium,3,Parthenium,0.95973
+20170906-140310-1.jpg,3,Parthenium,3,Parthenium,0.96378
+20170906-140330-1.jpg,3,Parthenium,3,Parthenium,0.95632
+20170913-095437-1.jpg,3,Parthenium,3,Parthenium,0.93376
+20170913-095615-2.jpg,3,Parthenium,3,Parthenium,0.95405
+20170913-095814-1.jpg,3,Parthenium,3,Parthenium,0.95844
+20170913-100116-2.jpg,3,Parthenium,3,Parthenium,0.96046
+20170913-100221-1.jpg,3,Parthenium,3,Parthenium,0.92592
+20170913-100247-1.jpg,3,Parthenium,3,Parthenium,0.95622
+20170913-100332-1.jpg,3,Parthenium,3,Parthenium,0.9412
+20170913-100429-3.jpg,5,Rubber vine,5,Rubber vine,0.9401
+20170913-100510-2.jpg,3,Parthenium,3,Parthenium,0.94837
+20170913-100707-2.jpg,3,Parthenium,3,Parthenium,0.95265
+20170913-100746-1.jpg,3,Parthenium,3,Parthenium,0.93156
+20170913-100817-1.jpg,3,Parthenium,3,Parthenium,0.96809
+20170913-100850-1.jpg,3,Parthenium,3,Parthenium,0.96508
+20170913-100856-3.jpg,5,Rubber vine,5,Rubber vine,0.94428
+20170913-100913-3.jpg,5,Rubber vine,5,Rubber vine,0.95323
+20170913-101104-1.jpg,3,Parthenium,3,Parthenium,0.93899
+20170913-101128-1.jpg,3,Parthenium,3,Parthenium,0.95644
+20170913-101235-1.jpg,3,Parthenium,3,Parthenium,0.94895
+20170913-101500-2.jpg,3,Parthenium,3,Parthenium,0.94595
+20170913-101521-2.jpg,3,Parthenium,3,Parthenium,0.96672
+20170913-101606-1.jpg,3,Parthenium,3,Parthenium,0.95806
+20170913-101914-2.jpg,3,Parthenium,3,Parthenium,0.96295
+20170913-102030-3.jpg,5,Rubber vine,5,Rubber vine,0.95359
+20170913-102032-2.jpg,3,Parthenium,3,Parthenium,0.92098
+20170913-102058-1.jpg,3,Parthenium,3,Parthenium,0.95622
+20170913-102152-1.jpg,3,Parthenium,3,Parthenium,0.95449
+20170913-102318-2.jpg,3,Parthenium,3,Parthenium,0.82568
+20170913-102456-3.jpg,5,Rubber vine,5,Rubber vine,0.96658
+20170913-102458-2.jpg,3,Parthenium,3,Parthenium,0.96679
+20170913-102554-2.jpg,3,Parthenium,3,Parthenium,0.94493
+20170913-102624-2.jpg,3,Parthenium,3,Parthenium,0.57436
+20170913-102631-1.jpg,3,Parthenium,3,Parthenium,0.91708
+20170913-102702-1.jpg,3,Parthenium,3,Parthenium,0.76406
+20170913-102731-3.jpg,5,Rubber vine,5,Rubber vine,0.951
+20170913-102737-2.jpg,3,Parthenium,3,Parthenium,0.95383
+20170913-102751-2.jpg,3,Parthenium,3,Parthenium,0.96743
+20170913-102856-1.jpg,3,Parthenium,3,Parthenium,0.9424
+20170913-102920-1.jpg,3,Parthenium,3,Parthenium,0.96003
+20170913-103023-1.jpg,3,Parthenium,3,Parthenium,0.73309
+20170913-103119-3.jpg,5,Rubber vine,5,Rubber vine,0.94431
+20170913-103128-2.jpg,3,Parthenium,3,Parthenium,0.90987
+20170913-103658-1.jpg,3,Parthenium,3,Parthenium,0.91067
+20170913-103944-2.jpg,3,Parthenium,3,Parthenium,0.94623
+20170913-104133-1.jpg,3,Parthenium,3,Parthenium,0.9279
+20170913-104702-2.jpg,3,Parthenium,3,Parthenium,0.94546
+20170913-104812-3.jpg,5,Rubber vine,5,Rubber vine,0.97169
+20170913-104848-2.jpg,3,Parthenium,3,Parthenium,0.96097
+20170913-105009-3.jpg,5,Rubber vine,5,Rubber vine,0.95893
+20170913-105137-1.jpg,3,Parthenium,3,Parthenium,0.92098
+20170913-105154-2.jpg,3,Parthenium,3,Parthenium,0.95592
+20170913-105239-1.jpg,3,Parthenium,3,Parthenium,0.90946
+20170913-105317-2.jpg,3,Parthenium,3,Parthenium,0.95252
+20170913-105416-3.jpg,5,Rubber vine,5,Rubber vine,0.9645
+20170913-105524-2.jpg,3,Parthenium,3,Parthenium,0.94449
+20170913-105608-2.jpg,3,Parthenium,3,Parthenium,0.94179
+20170913-105822-2.jpg,3,Parthenium,3,Parthenium,0.96418
+20170913-105918-1.jpg,3,Parthenium,3,Parthenium,0.95651
+20170913-110116-2.jpg,3,Parthenium,3,Parthenium,0.95559
+20170913-110258-1.jpg,3,Parthenium,3,Parthenium,0.45651
+20170913-110339-1.jpg,3,Parthenium,3,Parthenium,0.91513
+20170913-110433-3.jpg,5,Rubber vine,5,Rubber vine,0.95772
+20170913-115951-2.jpg,5,Rubber vine,5,Rubber vine,0.95388
+20170913-121144-2.jpg,5,Rubber vine,5,Rubber vine,0.94833
+20170913-121340-1.jpg,5,Rubber vine,5,Rubber vine,0.46374
+20170913-121430-1.jpg,5,Rubber vine,5,Rubber vine,0.94961
+20170913-121432-3.jpg,3,Parthenium,3,Parthenium,0.95842
+20170913-121721-3.jpg,3,Parthenium,3,Parthenium,0.90712
+20170913-122058-3.jpg,3,Parthenium,3,Parthenium,0.8169
+20170913-122111-1.jpg,5,Rubber vine,5,Rubber vine,0.94788
+20170913-122136-3.jpg,3,Parthenium,3,Parthenium,0.9703
+20170913-122153-3.jpg,3,Parthenium,3,Parthenium,0.40087
+20170913-122238-2.jpg,5,Rubber vine,5,Rubber vine,0.96494
+20170913-122527-2.jpg,5,Rubber vine,5,Rubber vine,0.96726
+20170913-122734-3.jpg,3,Parthenium,3,Parthenium,0.93237
+20170913-122745-2.jpg,5,Rubber vine,5,Rubber vine,0.92646
+20170913-122821-3.jpg,3,Parthenium,3,Parthenium,0.92619
+20170913-122841-1.jpg,5,Rubber vine,5,Rubber vine,0.96603
+20170913-122944-3.jpg,3,Parthenium,3,Parthenium,0.94927
+20170913-123125-1.jpg,5,Rubber vine,5,Rubber vine,0.9192
+20170913-123800-1.jpg,5,Rubber vine,5,Rubber vine,0.92473
+20170913-124146-2.jpg,5,Rubber vine,5,Rubber vine,0.96437
+20170913-124352-3.jpg,5,Rubber vine,5,Rubber vine,0.94975
+20170913-124719-3.jpg,5,Rubber vine,5,Rubber vine,0.96608
+20170920-094037-2.jpg,2,Parkinsonia,2,Parkinsonia,0.92941
+20170920-094121-1.jpg,4,Prickly acacia,4,Prickly acacia,0.94708
+20170920-094203-1.jpg,4,Prickly acacia,4,Prickly acacia,0.93091
+20170920-094446-1.jpg,2,Parkinsonia,2,Parkinsonia,0.95487
+20170920-094537-2.jpg,2,Parkinsonia,2,Parkinsonia,0.87133
+20170920-094607-2.jpg,2,Parkinsonia,2,Parkinsonia,0.87505
+20170920-094813-3.jpg,2,Parkinsonia,2,Parkinsonia,0.94805
+20170920-095040-3.jpg,2,Parkinsonia,2,Parkinsonia,0.93254
+20170920-095211-3.jpg,2,Parkinsonia,2,Parkinsonia,0.95121
+20170920-095354-1.jpg,2,Parkinsonia,2,Parkinsonia,0.95035
+20170920-095400-3.jpg,2,Parkinsonia,2,Parkinsonia,0.95346
+20170920-095425-1.jpg,2,Parkinsonia,2,Parkinsonia,0.95346
+20170920-095716-2.jpg,4,Prickly acacia,4,Prickly acacia,0.96589
+20170920-095857-1.jpg,2,Parkinsonia,2,Parkinsonia,0.93778
+20170920-095943-2.jpg,2,Parkinsonia,2,Parkinsonia,0.95572
+20170920-100021-1.jpg,2,Parkinsonia,2,Parkinsonia,0.96268
+20170920-100234-1.jpg,2,Parkinsonia,2,Parkinsonia,0.93522
+20170920-100316-2.jpg,5,Rubber vine,8,Negative,0.41477
+20170920-100933-2.jpg,2,Parkinsonia,2,Parkinsonia,0.95084
+20170920-101745-1.jpg,2,Parkinsonia,2,Parkinsonia,0.95247
+20170920-101929-1.jpg,2,Parkinsonia,2,Parkinsonia,0.95446
+20170920-102030-1.jpg,2,Parkinsonia,2,Parkinsonia,0.96087
+20170920-110749-2.jpg,4,Prickly acacia,4,Prickly acacia,0.55066
+20170920-110919-2.jpg,2,Parkinsonia,2,Parkinsonia,0.96234
+20170920-110952-2.jpg,2,Parkinsonia,2,Parkinsonia,0.95486
+20170920-111011-3.jpg,2,Parkinsonia,2,Parkinsonia,0.57876
+20170920-111042-3.jpg,4,Prickly acacia,4,Prickly acacia,0.95419
+20170920-111129-2.jpg,2,Parkinsonia,2,Parkinsonia,0.95867
+20170920-111146-2.jpg,2,Parkinsonia,2,Parkinsonia,0.95998
+20170920-111615-2.jpg,2,Parkinsonia,2,Parkinsonia,0.95286
+20170920-112118-3.jpg,4,Prickly acacia,4,Prickly acacia,0.86259
+20170920-112120-2.jpg,2,Parkinsonia,2,Parkinsonia,0.95169
+20170920-112429-3.jpg,2,Parkinsonia,2,Parkinsonia,0.96888
+20170920-112545-3.jpg,2,Parkinsonia,2,Parkinsonia,0.952
+20170920-112716-3.jpg,2,Parkinsonia,2,Parkinsonia,0.96685
+20170920-113335-3.jpg,2,Parkinsonia,2,Parkinsonia,0.9549
+20170920-113405-3.jpg,2,Parkinsonia,2,Parkinsonia,0.95633
+20170920-113437-3.jpg,2,Parkinsonia,2,Parkinsonia,0.94839
+20170920-113530-3.jpg,2,Parkinsonia,2,Parkinsonia,0.95131
+20170920-113543-3.jpg,2,Parkinsonia,2,Parkinsonia,0.95537
+20170920-113634-3.jpg,2,Parkinsonia,2,Parkinsonia,0.95347
+20170920-113646-3.jpg,2,Parkinsonia,2,Parkinsonia,0.8825
+20170920-113728-2.jpg,2,Parkinsonia,2,Parkinsonia,0.95347
+20170920-114055-3.jpg,2,Parkinsonia,2,Parkinsonia,0.96719
+20170920-114110-2.jpg,2,Parkinsonia,2,Parkinsonia,0.95435
+20170920-114220-3.jpg,2,Parkinsonia,2,Parkinsonia,0.96035
+20170920-114244-3.jpg,2,Parkinsonia,2,Parkinsonia,0.95929
+20170920-114250-2.jpg,2,Parkinsonia,2,Parkinsonia,0.96674
+20170920-114342-3.jpg,2,Parkinsonia,2,Parkinsonia,0.95517
+20170920-114832-2.jpg,2,Parkinsonia,2,Parkinsonia,0.95834
+20170920-115200-3.jpg,2,Parkinsonia,2,Parkinsonia,0.94286
+20170920-115307-2.jpg,2,Parkinsonia,2,Parkinsonia,0.96757
+20170920-115351-2.jpg,2,Parkinsonia,2,Parkinsonia,0.95935
+20170920-115420-2.jpg,2,Parkinsonia,2,Parkinsonia,0.95284
+20170920-115453-3.jpg,2,Parkinsonia,2,Parkinsonia,0.95968
+20170920-115538-2.jpg,2,Parkinsonia,2,Parkinsonia,0.9446
+20170920-115716-2.jpg,2,Parkinsonia,2,Parkinsonia,0.91426
+20170920-120001-2.jpg,2,Parkinsonia,2,Parkinsonia,0.94586
+20170920-130354-2.jpg,2,Parkinsonia,2,Parkinsonia,0.962
+20170920-130803-2.jpg,2,Parkinsonia,2,Parkinsonia,0.94574
+20170920-130911-2.jpg,2,Parkinsonia,2,Parkinsonia,0.9677
+20170920-131001-2.jpg,2,Parkinsonia,2,Parkinsonia,0.96413
+20170920-131101-2.jpg,2,Parkinsonia,2,Parkinsonia,0.88472
+20170920-131212-2.jpg,2,Parkinsonia,2,Parkinsonia,0.96558
+20170920-132106-2.jpg,2,Parkinsonia,2,Parkinsonia,0.95356
+20170920-132152-2.jpg,2,Parkinsonia,2,Parkinsonia,0.95097
+20170920-132623-2.jpg,2,Parkinsonia,2,Parkinsonia,0.96339
+20170920-132825-2.jpg,2,Parkinsonia,2,Parkinsonia,0.96302
+20170920-133159-2.jpg,2,Parkinsonia,2,Parkinsonia,0.94917
+20170920-133309-2.jpg,2,Parkinsonia,2,Parkinsonia,0.96797
+20170920-133648-2.jpg,2,Parkinsonia,2,Parkinsonia,0.9619
+20170920-133722-2.jpg,2,Parkinsonia,2,Parkinsonia,0.96076
+20170920-133910-2.jpg,2,Parkinsonia,2,Parkinsonia,0.96185
+20170920-134648-2.jpg,2,Parkinsonia,2,Parkinsonia,0.97161
+20170920-135038-2.jpg,2,Parkinsonia,2,Parkinsonia,0.90619
+20170920-140039-2.jpg,2,Parkinsonia,2,Parkinsonia,0.96011
+20170920-140120-2.jpg,2,Parkinsonia,2,Parkinsonia,0.95303
+20170920-160103-3.jpg,2,Parkinsonia,2,Parkinsonia,0.95051
+20170920-160143-3.jpg,2,Parkinsonia,2,Parkinsonia,0.96383
+20170920-160514-3.jpg,2,Parkinsonia,2,Parkinsonia,0.9623
+20170920-160536-3.jpg,2,Parkinsonia,2,Parkinsonia,0.96911
+20170920-160548-3.jpg,2,Parkinsonia,2,Parkinsonia,0.96554
+20170920-160634-3.jpg,2,Parkinsonia,2,Parkinsonia,0.93087
+20170920-162006-3.jpg,2,Parkinsonia,2,Parkinsonia,0.96633
+20170920-162211-3.jpg,2,Parkinsonia,2,Parkinsonia,0.9573
+20170920-162458-3.jpg,2,Parkinsonia,2,Parkinsonia,0.94747
+20170920-162530-3.jpg,2,Parkinsonia,2,Parkinsonia,0.94881
+20170920-162737-3.jpg,2,Parkinsonia,2,Parkinsonia,0.96434
+20170920-162748-3.jpg,2,Parkinsonia,2,Parkinsonia,0.95383
+20170920-162858-3.jpg,2,Parkinsonia,2,Parkinsonia,0.93949
+20170920-163134-3.jpg,2,Parkinsonia,2,Parkinsonia,0.9544
+20170920-163318-3.jpg,2,Parkinsonia,2,Parkinsonia,0.96038
+20170920-163354-3.jpg,2,Parkinsonia,2,Parkinsonia,0.96431
+20170920-163419-3.jpg,2,Parkinsonia,2,Parkinsonia,0.95505
+20170920-163436-3.jpg,2,Parkinsonia,2,Parkinsonia,0.9617
+20170920-163812-3.jpg,2,Parkinsonia,2,Parkinsonia,0.95876
+20170920-163845-3.jpg,2,Parkinsonia,2,Parkinsonia,0.96138
+20170920-163907-3.jpg,2,Parkinsonia,2,Parkinsonia,0.95842
+20170920-163917-3.jpg,2,Parkinsonia,2,Parkinsonia,0.96523
+20170920-163942-3.jpg,2,Parkinsonia,2,Parkinsonia,0.96424
+20170920-164043-3.jpg,2,Parkinsonia,2,Parkinsonia,0.97215
+20170920-164158-3.jpg,2,Parkinsonia,2,Parkinsonia,0.96222
+20170920-164246-3.jpg,2,Parkinsonia,2,Parkinsonia,0.96382
+20170920-164316-3.jpg,2,Parkinsonia,2,Parkinsonia,0.95825
+20170920-164757-3.jpg,2,Parkinsonia,2,Parkinsonia,0.96013
+20170920-164910-3.jpg,2,Parkinsonia,2,Parkinsonia,0.96133
+20170920-164924-3.jpg,2,Parkinsonia,2,Parkinsonia,0.9479
+20170920-171010-3.jpg,2,Parkinsonia,2,Parkinsonia,0.95731
+20170920-171122-3.jpg,2,Parkinsonia,2,Parkinsonia,0.95204
+20170920-171358-1.jpg,4,Prickly acacia,4,Prickly acacia,0.96532
+20170920-171447-3.jpg,2,Parkinsonia,2,Parkinsonia,0.95916
+20170920-171913-1.jpg,2,Parkinsonia,2,Parkinsonia,0.95179
+20170920-171948-1.jpg,2,Parkinsonia,2,Parkinsonia,0.95161
+20170920-172057-1.jpg,2,Parkinsonia,2,Parkinsonia,0.95307
+20170920-172208-1.jpg,2,Parkinsonia,2,Parkinsonia,0.95522
+20170920-172300-1.jpg,2,Parkinsonia,2,Parkinsonia,0.95028
+20170920-173813-1.jpg,4,Prickly acacia,8,Negative,0.60429
+20170920-174352-1.jpg,4,Prickly acacia,4,Prickly acacia,0.94463
+20170920-174644-1.jpg,2,Parkinsonia,2,Parkinsonia,0.96764
+20170920-180512-1.jpg,2,Parkinsonia,2,Parkinsonia,0.96132
+20170920-180928-1.jpg,2,Parkinsonia,2,Parkinsonia,0.96081
+20170920-181043-1.jpg,2,Parkinsonia,2,Parkinsonia,0.94322
+20170920-181106-1.jpg,2,Parkinsonia,2,Parkinsonia,0.91432
+20170920-181315-1.jpg,2,Parkinsonia,2,Parkinsonia,0.94611
+20170920-182718-1.jpg,2,Parkinsonia,2,Parkinsonia,0.96406
+20170920-182841-1.jpg,2,Parkinsonia,2,Parkinsonia,0.94765
+20170920-182932-1.jpg,2,Parkinsonia,2,Parkinsonia,0.92157
+20170920-183005-1.jpg,2,Parkinsonia,2,Parkinsonia,0.9502
+20170920-183310-1.jpg,2,Parkinsonia,2,Parkinsonia,0.95911
+20170920-183330-1.jpg,2,Parkinsonia,2,Parkinsonia,0.95434
+20170920-183647-1.jpg,2,Parkinsonia,2,Parkinsonia,0.953
+20170920-183728-1.jpg,2,Parkinsonia,2,Parkinsonia,0.96163
+20170920-184010-1.jpg,2,Parkinsonia,2,Parkinsonia,0.96898
+20170920-184209-1.jpg,2,Parkinsonia,2,Parkinsonia,0.95315
+20170920-184904-1.jpg,2,Parkinsonia,2,Parkinsonia,0.95721
+20170920-185231-1.jpg,2,Parkinsonia,2,Parkinsonia,0.94354
+20170920-185253-1.jpg,2,Parkinsonia,2,Parkinsonia,0.95391
+20170920-185441-1.jpg,2,Parkinsonia,2,Parkinsonia,0.96314
+20170920-185744-1.jpg,2,Parkinsonia,2,Parkinsonia,0.95592
+20170920-185902-1.jpg,2,Parkinsonia,2,Parkinsonia,0.94289
+20170920-190113-1.jpg,2,Parkinsonia,2,Parkinsonia,0.95517
+20170920-190207-1.jpg,2,Parkinsonia,2,Parkinsonia,0.95264
+20170920-190229-1.jpg,2,Parkinsonia,2,Parkinsonia,0.95559
+20170920-190248-1.jpg,2,Parkinsonia,2,Parkinsonia,0.95332
+20170920-190640-1.jpg,2,Parkinsonia,2,Parkinsonia,0.93257
+20170920-190809-1.jpg,2,Parkinsonia,2,Parkinsonia,0.91273
+20170920-191441-1.jpg,2,Parkinsonia,2,Parkinsonia,0.96125
+20170920-191707-1.jpg,2,Parkinsonia,2,Parkinsonia,0.95439
+20170920-191748-1.jpg,2,Parkinsonia,2,Parkinsonia,0.96639
+20171025-073152-1.jpg,3,Parthenium,3,Parthenium,0.96481
+20171025-073808-2.jpg,3,Parthenium,3,Parthenium,0.95831
+20171025-073900-2.jpg,3,Parthenium,3,Parthenium,0.95344
+20171025-073944-1.jpg,3,Parthenium,3,Parthenium,0.95239
+20171025-074035-2.jpg,3,Parthenium,3,Parthenium,0.9464
+20171025-074040-1.jpg,3,Parthenium,3,Parthenium,0.91247
+20171025-074208-1.jpg,3,Parthenium,3,Parthenium,0.94584
+20171025-074337-3.jpg,3,Parthenium,3,Parthenium,0.97286
+20171025-074720-3.jpg,7,Snake weed,7,Snake weed,0.53558
+20171025-074804-2.jpg,3,Parthenium,3,Parthenium,0.95801
+20171025-074814-3.jpg,3,Parthenium,3,Parthenium,0.96347
+20171025-074945-3.jpg,3,Parthenium,3,Parthenium,0.96367
+20171025-075009-3.jpg,3,Parthenium,3,Parthenium,0.96192
+20171025-075029-3.jpg,3,Parthenium,3,Parthenium,0.96458
+20171025-075137-1.jpg,3,Parthenium,3,Parthenium,0.89491
+20171025-075207-1.jpg,3,Parthenium,3,Parthenium,0.94041
+20171025-075230-2.jpg,3,Parthenium,0,Chinee apple,0.87414
+20171025-075321-2.jpg,3,Parthenium,3,Parthenium,0.92711
+20171025-075321-3.jpg,3,Parthenium,3,Parthenium,0.90595
+20171025-075340-2.jpg,3,Parthenium,3,Parthenium,0.94601
+20171025-075622-1.jpg,3,Parthenium,3,Parthenium,0.96417
+20171025-075942-2.jpg,3,Parthenium,3,Parthenium,0.97042
+20171025-075943-3.jpg,3,Parthenium,3,Parthenium,0.71945
+20171025-080026-1.jpg,3,Parthenium,3,Parthenium,0.9464
+20171025-080109-1.jpg,3,Parthenium,3,Parthenium,0.96624
+20171025-080341-1.jpg,3,Parthenium,3,Parthenium,0.96183
+20171025-080400-1.jpg,3,Parthenium,3,Parthenium,0.96135
+20171025-080431-1.jpg,3,Parthenium,3,Parthenium,0.96716
+20171025-080548-2.jpg,3,Parthenium,3,Parthenium,0.89199
+20171025-080953-1.jpg,3,Parthenium,3,Parthenium,0.95239
+20171025-081051-3.jpg,3,Parthenium,3,Parthenium,0.96288
+20171025-081322-2.jpg,3,Parthenium,3,Parthenium,0.94238
+20171025-081548-1.jpg,3,Parthenium,3,Parthenium,0.96586
+20171025-081556-2.jpg,3,Parthenium,3,Parthenium,0.7673
+20171025-081726-2.jpg,3,Parthenium,3,Parthenium,0.95584
+20171025-081740-1.jpg,0,Chinee apple,0,Chinee apple,0.94881
+20171025-081752-2.jpg,3,Parthenium,3,Parthenium,0.95215
+20171025-081905-1.jpg,0,Chinee apple,0,Chinee apple,0.92111
+20171025-082130-2.jpg,3,Parthenium,3,Parthenium,0.95825
+20171025-082241-2.jpg,3,Parthenium,3,Parthenium,0.95185
+20171025-082253-1.jpg,0,Chinee apple,0,Chinee apple,0.95447
+20171025-082303-3.jpg,3,Parthenium,3,Parthenium,0.85538
+20171025-082312-1.jpg,0,Chinee apple,0,Chinee apple,0.92914
+20171025-082605-1.jpg,3,Parthenium,3,Parthenium,0.96656
+20171025-082709-2.jpg,3,Parthenium,3,Parthenium,0.96102
+20171025-082818-1.jpg,0,Chinee apple,0,Chinee apple,0.95855
+20171025-082829-3.jpg,3,Parthenium,3,Parthenium,0.96658
+20171025-083151-3.jpg,7,Snake weed,7,Snake weed,0.97386
+20171025-090121-2.jpg,3,Parthenium,3,Parthenium,0.93311
+20171025-090316-1.jpg,3,Parthenium,3,Parthenium,0.95427
+20171025-090608-1.jpg,3,Parthenium,3,Parthenium,0.96189
+20171025-090643-1.jpg,3,Parthenium,3,Parthenium,0.95409
+20171025-090747-2.jpg,3,Parthenium,3,Parthenium,0.94919
+20171025-090836-1.jpg,3,Parthenium,3,Parthenium,0.95361
+20171025-090845-3.jpg,3,Parthenium,3,Parthenium,0.93391
+20171025-091030-1.jpg,3,Parthenium,3,Parthenium,0.94809
+20171025-091108-2.jpg,3,Parthenium,3,Parthenium,0.9507
+20171025-091126-3.jpg,3,Parthenium,3,Parthenium,0.93328
+20171025-091240-2.jpg,3,Parthenium,3,Parthenium,0.96207
+20171025-091328-1.jpg,3,Parthenium,3,Parthenium,0.95073
+20171025-091416-1.jpg,3,Parthenium,3,Parthenium,0.95273
+20171025-091430-1.jpg,3,Parthenium,6,Siam weed,0.36647
+20171025-091641-1.jpg,3,Parthenium,3,Parthenium,0.96788
+20171025-091659-1.jpg,3,Parthenium,3,Parthenium,0.9579
+20171025-091745-1.jpg,3,Parthenium,3,Parthenium,0.96745
+20171025-092049-3.jpg,3,Parthenium,3,Parthenium,0.95418
+20171025-092207-1.jpg,3,Parthenium,3,Parthenium,0.95709
+20171025-092305-3.jpg,3,Parthenium,4,Prickly acacia,0.7849
+20171025-092336-2.jpg,3,Parthenium,3,Parthenium,0.96062
+20171025-092349-1.jpg,3,Parthenium,3,Parthenium,0.94993
+20171025-092405-2.jpg,3,Parthenium,3,Parthenium,0.9644
+20171025-092445-1.jpg,3,Parthenium,3,Parthenium,0.73706
+20171025-092638-1.jpg,3,Parthenium,3,Parthenium,0.96091
+20171025-092653-3.jpg,7,Snake weed,7,Snake weed,0.8059
+20171025-092711-3.jpg,7,Snake weed,7,Snake weed,0.95679
+20171025-092759-3.jpg,7,Snake weed,7,Snake weed,0.93244
+20171025-092802-1.jpg,3,Parthenium,3,Parthenium,0.95812
+20171025-092817-1.jpg,3,Parthenium,3,Parthenium,0.96135
+20171025-092835-1.jpg,3,Parthenium,3,Parthenium,0.96143
+20171025-092853-2.jpg,3,Parthenium,3,Parthenium,0.9577
+20171025-092934-1.jpg,3,Parthenium,3,Parthenium,0.95915
+20171025-093019-2.jpg,3,Parthenium,3,Parthenium,0.95794
+20171025-093048-2.jpg,3,Parthenium,3,Parthenium,0.94758
+20171025-093155-1.jpg,3,Parthenium,3,Parthenium,0.96929
+20171025-093218-2.jpg,3,Parthenium,3,Parthenium,0.96484
+20171025-093452-1.jpg,3,Parthenium,3,Parthenium,0.96513
+20171025-093514-1.jpg,3,Parthenium,3,Parthenium,0.96892
+20171025-093549-1.jpg,3,Parthenium,3,Parthenium,0.95698
+20171025-093624-1.jpg,3,Parthenium,3,Parthenium,0.8814
+20171025-093745-2.jpg,3,Parthenium,3,Parthenium,0.95632
+20171025-093959-3.jpg,7,Snake weed,7,Snake weed,0.95282
+20171025-094114-2.jpg,3,Parthenium,3,Parthenium,0.96014
+20171025-094342-2.jpg,3,Parthenium,3,Parthenium,0.96886
+20171025-094654-1.jpg,3,Parthenium,3,Parthenium,0.96639
+20171025-094805-2.jpg,3,Parthenium,3,Parthenium,0.95374
+20171025-094836-1.jpg,3,Parthenium,3,Parthenium,0.96175
+20171025-095017-3.jpg,3,Parthenium,3,Parthenium,0.97705
+20171025-095149-1.jpg,3,Parthenium,3,Parthenium,0.95847
+20171025-095238-2.jpg,3,Parthenium,3,Parthenium,0.96255
+20171025-095344-1.jpg,3,Parthenium,3,Parthenium,0.9468
+20171025-095541-2.jpg,3,Parthenium,3,Parthenium,0.96207
+20171025-095611-1.jpg,3,Parthenium,3,Parthenium,0.9595
+20171025-095632-2.jpg,3,Parthenium,3,Parthenium,0.96291
+20171025-095638-1.jpg,3,Parthenium,3,Parthenium,0.96369
+20171025-095706-3.jpg,3,Parthenium,3,Parthenium,0.93656
+20171025-095741-3.jpg,3,Parthenium,3,Parthenium,0.66767
+20171025-095903-3.jpg,3,Parthenium,3,Parthenium,0.95066
+20171025-095957-1.jpg,3,Parthenium,3,Parthenium,0.95985
+20171025-100012-2.jpg,3,Parthenium,3,Parthenium,0.95564
+20171025-100255-2.jpg,3,Parthenium,3,Parthenium,0.96396
+20171025-100327-2.jpg,3,Parthenium,3,Parthenium,0.95053
+20171025-100346-2.jpg,3,Parthenium,3,Parthenium,0.96803
+20171025-100510-2.jpg,3,Parthenium,3,Parthenium,0.91937
+20171025-100715-2.jpg,3,Parthenium,3,Parthenium,0.96208
+20171025-100822-2.jpg,3,Parthenium,3,Parthenium,0.95922
+20171025-100830-3.jpg,3,Parthenium,3,Parthenium,0.85689
+20171025-100848-3.jpg,3,Parthenium,3,Parthenium,0.9544
+20171025-101138-1.jpg,3,Parthenium,3,Parthenium,0.95081
+20171025-101302-1.jpg,3,Parthenium,3,Parthenium,0.95001
+20171025-172145-3.jpg,3,Parthenium,8,Negative,0.64851
+20171102-092924-3.jpg,4,Prickly acacia,4,Prickly acacia,0.96015
+20171102-093205-2.jpg,4,Prickly acacia,4,Prickly acacia,0.93751
+20171102-093305-1.jpg,4,Prickly acacia,4,Prickly acacia,0.67746
+20171102-093326-1.jpg,4,Prickly acacia,4,Prickly acacia,0.94269
+20171102-093339-2.jpg,4,Prickly acacia,4,Prickly acacia,0.96006
+20171102-093342-3.jpg,4,Prickly acacia,8,Negative,0.58544
+20171102-093459-1.jpg,4,Prickly acacia,4,Prickly acacia,0.54359
+20171102-093629-3.jpg,4,Prickly acacia,4,Prickly acacia,0.97739
+20171102-093936-1.jpg,4,Prickly acacia,4,Prickly acacia,0.94654
+20171102-094000-1.jpg,4,Prickly acacia,4,Prickly acacia,0.96164
+20171102-094653-2.jpg,4,Prickly acacia,4,Prickly acacia,0.95721
+20171102-094714-3.jpg,4,Prickly acacia,4,Prickly acacia,0.93405
+20171102-095154-1.jpg,4,Prickly acacia,4,Prickly acacia,0.91569
+20171102-095239-1.jpg,4,Prickly acacia,4,Prickly acacia,0.95619
+20171102-095632-3.jpg,4,Prickly acacia,8,Negative,0.74881
+20171102-095706-3.jpg,4,Prickly acacia,4,Prickly acacia,0.69204
+20171102-095843-1.jpg,4,Prickly acacia,2,Parkinsonia,0.79734
+20171102-100049-1.jpg,4,Prickly acacia,4,Prickly acacia,0.84171
+20171102-100226-1.jpg,4,Prickly acacia,4,Prickly acacia,0.92138
+20171102-100310-2.jpg,4,Prickly acacia,4,Prickly acacia,0.91194
+20171102-100322-1.jpg,8,Negative,4,Prickly acacia,0.93666
+20171102-100343-2.jpg,8,Negative,4,Prickly acacia,0.90298
+20171102-100725-2.jpg,4,Prickly acacia,4,Prickly acacia,0.9807
+20171102-102254-1.jpg,2,Parkinsonia,4,Prickly acacia,0.73883
+20171102-102316-1.jpg,2,Parkinsonia,2,Parkinsonia,0.4363
+20171102-102521-2.jpg,2,Parkinsonia,2,Parkinsonia,0.95943
+20171102-102657-3.jpg,2,Parkinsonia,2,Parkinsonia,0.94719
+20171102-102854-1.jpg,2,Parkinsonia,2,Parkinsonia,0.93813
+20171102-103146-2.jpg,2,Parkinsonia,2,Parkinsonia,0.57423
+20171102-103606-1.jpg,2,Parkinsonia,2,Parkinsonia,0.9654
+20171102-103617-3.jpg,2,Parkinsonia,2,Parkinsonia,0.87618
+20171102-103940-2.jpg,2,Parkinsonia,2,Parkinsonia,0.95973
+20171102-104458-1.jpg,2,Parkinsonia,2,Parkinsonia,0.95523
+20171102-105632-2.jpg,2,Parkinsonia,2,Parkinsonia,0.96854
+20171102-115100-1.jpg,2,Parkinsonia,2,Parkinsonia,0.93479
+20171102-115311-2.jpg,2,Parkinsonia,2,Parkinsonia,0.9625
+20171102-115337-2.jpg,2,Parkinsonia,2,Parkinsonia,0.95391
+20171102-115409-1.jpg,2,Parkinsonia,2,Parkinsonia,0.96239
+20171102-115445-3.jpg,2,Parkinsonia,2,Parkinsonia,0.93733
+20171102-115453-2.jpg,2,Parkinsonia,2,Parkinsonia,0.97173
+20171102-115533-3.jpg,2,Parkinsonia,2,Parkinsonia,0.9554
+20171102-115622-3.jpg,2,Parkinsonia,2,Parkinsonia,0.97212
+20171102-115748-1.jpg,2,Parkinsonia,2,Parkinsonia,0.96144
+20171102-115830-3.jpg,2,Parkinsonia,2,Parkinsonia,0.95345
+20171102-115918-3.jpg,2,Parkinsonia,2,Parkinsonia,0.94986
+20171102-115938-3.jpg,2,Parkinsonia,2,Parkinsonia,0.95428
+20171102-120152-1.jpg,2,Parkinsonia,2,Parkinsonia,0.9619
+20171102-120302-3.jpg,2,Parkinsonia,2,Parkinsonia,0.97029
+20171102-120320-2.jpg,2,Parkinsonia,2,Parkinsonia,0.74548
+20171102-120336-2.jpg,2,Parkinsonia,2,Parkinsonia,0.96443
+20171102-120404-1.jpg,2,Parkinsonia,2,Parkinsonia,0.94495
+20171102-120725-1.jpg,2,Parkinsonia,2,Parkinsonia,0.93876
+20171102-120830-1.jpg,2,Parkinsonia,2,Parkinsonia,0.96497
+20171102-120950-3.jpg,2,Parkinsonia,2,Parkinsonia,0.94925
+20171102-121052-3.jpg,2,Parkinsonia,8,Negative,0.47693
+20171102-121121-1.jpg,2,Parkinsonia,2,Parkinsonia,0.96405
+20171102-121129-3.jpg,2,Parkinsonia,2,Parkinsonia,0.95311
+20171102-121141-1.jpg,2,Parkinsonia,2,Parkinsonia,0.96618
+20171102-121309-3.jpg,2,Parkinsonia,2,Parkinsonia,0.96454
+20171102-121401-2.jpg,2,Parkinsonia,2,Parkinsonia,0.95776
+20171102-121434-2.jpg,2,Parkinsonia,2,Parkinsonia,0.96697
+20171102-121548-2.jpg,2,Parkinsonia,2,Parkinsonia,0.94643
+20171102-121702-2.jpg,2,Parkinsonia,2,Parkinsonia,0.96286
+20171102-121759-3.jpg,2,Parkinsonia,2,Parkinsonia,0.96217
+20171102-122003-2.jpg,2,Parkinsonia,2,Parkinsonia,0.97125
+20171102-122133-2.jpg,2,Parkinsonia,2,Parkinsonia,0.96718
+20171102-122300-2.jpg,2,Parkinsonia,2,Parkinsonia,0.95821
+20171102-122443-1.jpg,2,Parkinsonia,2,Parkinsonia,0.95783
+20171102-122541-2.jpg,2,Parkinsonia,2,Parkinsonia,0.89477
+20171102-122633-3.jpg,2,Parkinsonia,2,Parkinsonia,0.97403
+20171102-122709-2.jpg,2,Parkinsonia,2,Parkinsonia,0.95662
+20171102-122750-1.jpg,2,Parkinsonia,2,Parkinsonia,0.96401
+20171102-122804-2.jpg,2,Parkinsonia,2,Parkinsonia,0.96638
+20171102-122825-1.jpg,2,Parkinsonia,2,Parkinsonia,0.93212
+20171102-122830-2.jpg,2,Parkinsonia,2,Parkinsonia,0.93223
+20171102-122851-3.jpg,2,Parkinsonia,2,Parkinsonia,0.96923
+20171102-122909-1.jpg,2,Parkinsonia,2,Parkinsonia,0.97061
+20171102-123002-2.jpg,2,Parkinsonia,2,Parkinsonia,0.26427
+20171102-123036-3.jpg,2,Parkinsonia,2,Parkinsonia,0.95891
+20171102-123107-2.jpg,2,Parkinsonia,2,Parkinsonia,0.9675
+20171102-123125-1.jpg,2,Parkinsonia,2,Parkinsonia,0.95828
+20171102-123156-1.jpg,2,Parkinsonia,2,Parkinsonia,0.97068
+20171102-123211-2.jpg,2,Parkinsonia,2,Parkinsonia,0.94914
+20171102-123238-1.jpg,2,Parkinsonia,2,Parkinsonia,0.97398
+20171102-123253-1.jpg,2,Parkinsonia,2,Parkinsonia,0.97074
+20171102-123303-2.jpg,2,Parkinsonia,2,Parkinsonia,0.96612
+20171102-123338-2.jpg,2,Parkinsonia,2,Parkinsonia,0.96392
+20171102-123402-1.jpg,2,Parkinsonia,2,Parkinsonia,0.86136
+20171102-123451-3.jpg,2,Parkinsonia,2,Parkinsonia,0.96708
+20171102-123516-3.jpg,2,Parkinsonia,2,Parkinsonia,0.96339
+20171102-123523-1.jpg,2,Parkinsonia,2,Parkinsonia,0.96256
+20171108-124115-3.jpg,5,Rubber vine,5,Rubber vine,0.96078
+20171108-124937-3.jpg,5,Rubber vine,5,Rubber vine,0.95088
+20171108-125451-3.jpg,5,Rubber vine,5,Rubber vine,0.96233
+20171108-125657-3.jpg,5,Rubber vine,5,Rubber vine,0.95097
+20171108-130147-3.jpg,5,Rubber vine,5,Rubber vine,0.95814
+20171108-130308-3.jpg,5,Rubber vine,5,Rubber vine,0.95925
+20171108-130728-3.jpg,5,Rubber vine,5,Rubber vine,0.96597
+20171109-071008-3.jpg,5,Rubber vine,5,Rubber vine,0.96148
+20171109-071031-1.jpg,5,Rubber vine,5,Rubber vine,0.9516
+20171109-071111-1.jpg,5,Rubber vine,5,Rubber vine,0.95496
+20171109-071352-1.jpg,5,Rubber vine,5,Rubber vine,0.9552
+20171109-071422-3.jpg,5,Rubber vine,5,Rubber vine,0.95726
+20171109-071437-1.jpg,5,Rubber vine,5,Rubber vine,0.94689
+20171109-071525-3.jpg,5,Rubber vine,5,Rubber vine,0.97122
+20171109-071722-1.jpg,5,Rubber vine,5,Rubber vine,0.95625
+20171109-071918-3.jpg,5,Rubber vine,5,Rubber vine,0.96576
+20171109-071938-3.jpg,5,Rubber vine,5,Rubber vine,0.96556
+20171109-072120-3.jpg,5,Rubber vine,5,Rubber vine,0.94145
+20171109-072202-1.jpg,5,Rubber vine,5,Rubber vine,0.9342
+20171109-072302-3.jpg,5,Rubber vine,5,Rubber vine,0.9632
+20171109-072524-1.jpg,5,Rubber vine,5,Rubber vine,0.93605
+20171109-072633-3.jpg,5,Rubber vine,5,Rubber vine,0.96453
+20171109-072843-3.jpg,5,Rubber vine,5,Rubber vine,0.96283
+20171109-073102-3.jpg,5,Rubber vine,5,Rubber vine,0.95553
+20171109-073214-3.jpg,5,Rubber vine,5,Rubber vine,0.77196
+20171109-073346-3.jpg,5,Rubber vine,5,Rubber vine,0.5635
+20171109-073510-1.jpg,5,Rubber vine,5,Rubber vine,0.95779
+20171109-073626-1.jpg,5,Rubber vine,5,Rubber vine,0.95884
+20171109-073645-1.jpg,5,Rubber vine,5,Rubber vine,0.96415
+20171109-073837-1.jpg,5,Rubber vine,5,Rubber vine,0.96156
+20171109-073850-1.jpg,5,Rubber vine,5,Rubber vine,0.95403
+20171109-074018-1.jpg,5,Rubber vine,5,Rubber vine,0.95322
+20171109-074032-1.jpg,5,Rubber vine,5,Rubber vine,0.88459
+20171109-074113-3.jpg,5,Rubber vine,5,Rubber vine,0.96388
+20171109-074128-1.jpg,5,Rubber vine,5,Rubber vine,0.96345
+20171109-074141-3.jpg,5,Rubber vine,5,Rubber vine,0.95752
+20171109-074145-1.jpg,5,Rubber vine,5,Rubber vine,0.9594
+20171109-074227-3.jpg,5,Rubber vine,5,Rubber vine,0.9653
+20171109-074242-1.jpg,5,Rubber vine,5,Rubber vine,0.96819
+20171109-074327-1.jpg,5,Rubber vine,5,Rubber vine,0.96679
+20171109-074344-3.jpg,5,Rubber vine,5,Rubber vine,0.96744
+20171109-074418-1.jpg,5,Rubber vine,5,Rubber vine,0.96537
+20171109-074508-3.jpg,5,Rubber vine,5,Rubber vine,0.95719
+20171109-074748-1.jpg,5,Rubber vine,5,Rubber vine,0.94493
+20171109-074847-1.jpg,5,Rubber vine,5,Rubber vine,0.96602
+20171109-074907-1.jpg,5,Rubber vine,5,Rubber vine,0.94797
+20171109-075129-3.jpg,5,Rubber vine,5,Rubber vine,0.95611
+20171109-084909-3.jpg,5,Rubber vine,5,Rubber vine,0.95498
+20171109-085426-2.jpg,5,Rubber vine,5,Rubber vine,0.96066
+20171109-085448-2.jpg,5,Rubber vine,8,Negative,0.40132
+20171109-085510-2.jpg,5,Rubber vine,5,Rubber vine,0.96451
+20171109-090052-3.jpg,5,Rubber vine,5,Rubber vine,0.96673
+20171109-090125-3.jpg,5,Rubber vine,5,Rubber vine,0.9666
+20171109-090219-3.jpg,5,Rubber vine,5,Rubber vine,0.96114
+20171109-090236-1.jpg,5,Rubber vine,5,Rubber vine,0.95435
+20171109-090246-3.jpg,5,Rubber vine,5,Rubber vine,0.96415
+20171109-090301-3.jpg,5,Rubber vine,5,Rubber vine,0.9669
+20171109-090324-3.jpg,5,Rubber vine,5,Rubber vine,0.96127
+20171109-090325-2.jpg,5,Rubber vine,5,Rubber vine,0.96787
+20171109-090406-2.jpg,5,Rubber vine,5,Rubber vine,0.94979
+20171109-090439-2.jpg,5,Rubber vine,5,Rubber vine,0.96934
+20171109-090520-3.jpg,5,Rubber vine,5,Rubber vine,0.95967
+20171109-090611-1.jpg,5,Rubber vine,5,Rubber vine,0.96015
+20171109-090615-2.jpg,5,Rubber vine,5,Rubber vine,0.93425
+20171109-090659-1.jpg,5,Rubber vine,5,Rubber vine,0.9624
+20171109-090726-3.jpg,5,Rubber vine,5,Rubber vine,0.96131
+20171109-090738-2.jpg,5,Rubber vine,5,Rubber vine,0.95001
+20171109-090748-2.jpg,5,Rubber vine,5,Rubber vine,0.96079
+20171109-090843-3.jpg,5,Rubber vine,5,Rubber vine,0.97096
+20171109-090954-1.jpg,5,Rubber vine,5,Rubber vine,0.96307
+20171109-091025-3.jpg,5,Rubber vine,5,Rubber vine,0.95667
+20171109-091053-1.jpg,5,Rubber vine,5,Rubber vine,0.95382
+20171109-091124-2.jpg,5,Rubber vine,5,Rubber vine,0.95266
+20171109-091143-2.jpg,5,Rubber vine,5,Rubber vine,0.95223
+20171109-091219-3.jpg,5,Rubber vine,5,Rubber vine,0.95962
+20171109-091445-1.jpg,5,Rubber vine,5,Rubber vine,0.96223
+20171109-091605-3.jpg,5,Rubber vine,5,Rubber vine,0.96125
+20171109-091615-1.jpg,5,Rubber vine,5,Rubber vine,0.95981
+20171109-091743-3.jpg,5,Rubber vine,5,Rubber vine,0.9626
+20171109-091828-2.jpg,5,Rubber vine,5,Rubber vine,0.95584
+20171109-091913-2.jpg,5,Rubber vine,5,Rubber vine,0.9673
+20171109-091937-2.jpg,5,Rubber vine,5,Rubber vine,0.96203
+20171109-092225-1.jpg,5,Rubber vine,5,Rubber vine,0.95715
+20171109-092340-2.jpg,5,Rubber vine,5,Rubber vine,0.96179
+20171109-092540-1.jpg,5,Rubber vine,5,Rubber vine,0.95651
+20171109-092615-1.jpg,5,Rubber vine,5,Rubber vine,0.96386
+20171109-092818-1.jpg,5,Rubber vine,5,Rubber vine,0.94898
+20171109-092910-2.jpg,5,Rubber vine,5,Rubber vine,0.94677
+20171109-093041-2.jpg,5,Rubber vine,5,Rubber vine,0.88769
+20171109-093128-1.jpg,5,Rubber vine,5,Rubber vine,0.9626
+20171109-093142-2.jpg,5,Rubber vine,5,Rubber vine,0.97026
+20171109-093159-1.jpg,5,Rubber vine,5,Rubber vine,0.95984
+20171109-093500-1.jpg,5,Rubber vine,5,Rubber vine,0.96809
+20171109-093513-1.jpg,5,Rubber vine,8,Negative,0.43944
+20171109-093524-1.jpg,5,Rubber vine,5,Rubber vine,0.95676
+20171109-093528-3.jpg,5,Rubber vine,5,Rubber vine,0.97742
+20171109-093608-1.jpg,5,Rubber vine,5,Rubber vine,0.96183
+20171109-093826-3.jpg,5,Rubber vine,5,Rubber vine,0.95506
+20171109-094123-2.jpg,5,Rubber vine,5,Rubber vine,0.95772
+20171109-094157-2.jpg,5,Rubber vine,5,Rubber vine,0.96342
+20171109-094401-3.jpg,5,Rubber vine,5,Rubber vine,0.96081
+20171109-094446-3.jpg,5,Rubber vine,5,Rubber vine,0.94824
+20171109-095202-3.jpg,5,Rubber vine,5,Rubber vine,0.95089
+20171109-095352-3.jpg,5,Rubber vine,5,Rubber vine,0.96253
+20171109-095501-3.jpg,5,Rubber vine,5,Rubber vine,0.96182
+20171109-095540-3.jpg,5,Rubber vine,5,Rubber vine,0.96373
+20171109-095650-2.jpg,5,Rubber vine,5,Rubber vine,0.94414
+20171109-095805-3.jpg,5,Rubber vine,5,Rubber vine,0.95888
+20171109-194258-1.jpg,5,Rubber vine,5,Rubber vine,0.96439
+20171109-194817-1.jpg,5,Rubber vine,5,Rubber vine,0.96416
+20171109-194934-1.jpg,5,Rubber vine,5,Rubber vine,0.95546
+20171113-060420-1.jpg,5,Rubber vine,5,Rubber vine,0.96635
+20171113-060523-1.jpg,5,Rubber vine,5,Rubber vine,0.96013
+20171113-060628-1.jpg,6,Siam weed,6,Siam weed,0.95157
+20171113-060629-1.jpg,5,Rubber vine,8,Negative,0.49001
+20171113-060924-1.jpg,6,Siam weed,6,Siam weed,0.96786
+20171113-061052-1.jpg,6,Siam weed,6,Siam weed,0.96055
+20171113-061120-1.jpg,6,Siam weed,6,Siam weed,0.96138
+20171113-061251-1.jpg,6,Siam weed,6,Siam weed,0.94789
+20171113-091334-3.jpg,5,Rubber vine,5,Rubber vine,0.95981
+20171113-091531-3.jpg,5,Rubber vine,5,Rubber vine,0.95863
+20171113-091915-1.jpg,5,Rubber vine,5,Rubber vine,0.9736
+20171113-091929-3.jpg,5,Rubber vine,5,Rubber vine,0.96218
+20171113-092117-3.jpg,5,Rubber vine,5,Rubber vine,0.96158
+20171113-092207-1.jpg,5,Rubber vine,5,Rubber vine,0.9311
+20171113-092423-3.jpg,5,Rubber vine,5,Rubber vine,0.96129
+20171113-092453-3.jpg,5,Rubber vine,5,Rubber vine,0.96331
+20171113-092514-3.jpg,5,Rubber vine,5,Rubber vine,0.95399
+20171113-092534-3.jpg,5,Rubber vine,5,Rubber vine,0.94946
+20171113-092650-1.jpg,5,Rubber vine,5,Rubber vine,0.95748
+20171113-092943-1.jpg,5,Rubber vine,5,Rubber vine,0.98042
+20171113-093142-1.jpg,5,Rubber vine,5,Rubber vine,0.96615
+20171113-093226-1.jpg,5,Rubber vine,5,Rubber vine,0.96066
+20171113-093349-3.jpg,5,Rubber vine,5,Rubber vine,0.97185
+20171113-093432-1.jpg,5,Rubber vine,8,Negative,0.62016
+20171113-093500-1.jpg,5,Rubber vine,5,Rubber vine,0.43567
+20171113-093641-3.jpg,5,Rubber vine,5,Rubber vine,0.41038
+20171113-093918-3.jpg,5,Rubber vine,5,Rubber vine,0.96968
+20171113-094013-3.jpg,5,Rubber vine,5,Rubber vine,0.96772
+20171113-094324-3.jpg,5,Rubber vine,5,Rubber vine,0.97277
+20171113-094444-3.jpg,5,Rubber vine,5,Rubber vine,0.96206
+20171113-095351-3.jpg,5,Rubber vine,5,Rubber vine,0.94183
+20171113-095542-3.jpg,5,Rubber vine,5,Rubber vine,0.95135
+20171113-095558-1.jpg,5,Rubber vine,5,Rubber vine,0.95875
+20171113-095617-1.jpg,5,Rubber vine,5,Rubber vine,0.91553
+20171113-100359-3.jpg,5,Rubber vine,5,Rubber vine,0.95503
+20171113-100431-3.jpg,5,Rubber vine,5,Rubber vine,0.96395
+20171113-101034-1.jpg,5,Rubber vine,5,Rubber vine,0.94263
+20171113-101111-1.jpg,5,Rubber vine,5,Rubber vine,0.95615
+20171113-101236-3.jpg,5,Rubber vine,5,Rubber vine,0.95665
+20171113-101410-3.jpg,5,Rubber vine,5,Rubber vine,0.95706
+20171113-101436-1.jpg,5,Rubber vine,5,Rubber vine,0.4231
+20171113-101506-1.jpg,5,Rubber vine,8,Negative,0.53715
+20171113-101809-1.jpg,5,Rubber vine,8,Negative,0.66608
+20171113-101830-0.jpg,6,Siam weed,6,Siam weed,0.95649
+20171113-102043-1.jpg,5,Rubber vine,5,Rubber vine,0.55878
+20171113-102459-1.jpg,5,Rubber vine,5,Rubber vine,0.96141
+20171113-103235-0.jpg,6,Siam weed,6,Siam weed,0.95105
+20171113-104328-0.jpg,6,Siam weed,6,Siam weed,0.94647
+20171113-104451-0.jpg,6,Siam weed,6,Siam weed,0.97099
+20171113-104614-0.jpg,6,Siam weed,6,Siam weed,0.97157
+20171113-105749-0.jpg,6,Siam weed,6,Siam weed,0.95581
+20171113-112836-0.jpg,6,Siam weed,6,Siam weed,0.94583
+20171113-115052-0.jpg,6,Siam weed,6,Siam weed,0.94296
+20171113-115125-1.jpg,6,Siam weed,6,Siam weed,0.95789
+20171113-115453-1.jpg,6,Siam weed,6,Siam weed,0.94381
+20171113-115508-1.jpg,6,Siam weed,6,Siam weed,0.92893
+20171113-115910-0.jpg,6,Siam weed,6,Siam weed,0.9629
+20171113-115913-1.jpg,6,Siam weed,6,Siam weed,0.95269
+20171113-120122-3.jpg,6,Siam weed,6,Siam weed,0.93506
+20171113-120355-1.jpg,6,Siam weed,6,Siam weed,0.94564
+20171113-120549-1.jpg,6,Siam weed,6,Siam weed,0.90814
+20171113-120603-2.jpg,6,Siam weed,6,Siam weed,0.94488
+20171113-120908-2.jpg,6,Siam weed,6,Siam weed,0.66536
+20171113-120954-1.jpg,6,Siam weed,6,Siam weed,0.93534
+20171113-121512-2.jpg,6,Siam weed,6,Siam weed,0.94364
+20171113-122213-0.jpg,6,Siam weed,6,Siam weed,0.95578
+20171113-122323-0.jpg,6,Siam weed,6,Siam weed,0.93946
+20171113-122412-1.jpg,6,Siam weed,6,Siam weed,0.95756
+20171113-122417-3.jpg,6,Siam weed,6,Siam weed,0.95039
+20171113-123106-1.jpg,6,Siam weed,6,Siam weed,0.9658
+20171113-123524-3.jpg,6,Siam weed,6,Siam weed,0.91856
+20171113-123604-1.jpg,6,Siam weed,6,Siam weed,0.95926
+20171113-123619-3.jpg,6,Siam weed,6,Siam weed,0.95098
+20171113-123630-1.jpg,6,Siam weed,8,Negative,0.68082
+20171113-123657-3.jpg,6,Siam weed,6,Siam weed,0.95127
+20171113-123728-3.jpg,6,Siam weed,6,Siam weed,0.95196
+20171113-123806-1.jpg,6,Siam weed,6,Siam weed,0.65748
+20171113-123809-3.jpg,6,Siam weed,6,Siam weed,0.94433
+20171113-123900-1.jpg,6,Siam weed,6,Siam weed,0.95756
+20171113-124206-1.jpg,6,Siam weed,6,Siam weed,0.91961
+20171113-124300-3.jpg,6,Siam weed,6,Siam weed,0.94245
+20171113-124517-1.jpg,6,Siam weed,6,Siam weed,0.95068
+20171113-130049-2.jpg,6,Siam weed,6,Siam weed,0.79217
+20171113-130402-2.jpg,6,Siam weed,6,Siam weed,0.86356
+20171113-130523-2.jpg,6,Siam weed,6,Siam weed,0.94253
+20171113-130740-2.jpg,6,Siam weed,6,Siam weed,0.95176
+20171113-130902-2.jpg,6,Siam weed,6,Siam weed,0.965
+20171113-131008-1.jpg,6,Siam weed,6,Siam weed,0.96868
+20171113-131307-1.jpg,6,Siam weed,6,Siam weed,0.9386
+20171113-131321-2.jpg,6,Siam weed,6,Siam weed,0.9567
+20171113-131545-2.jpg,6,Siam weed,6,Siam weed,0.94035
+20171113-131618-2.jpg,6,Siam weed,6,Siam weed,0.96174
+20171113-131815-2.jpg,6,Siam weed,6,Siam weed,0.9549
+20171113-131857-3.jpg,6,Siam weed,6,Siam weed,0.95171
+20171113-131937-3.jpg,6,Siam weed,6,Siam weed,0.92331
+20171113-131948-3.jpg,6,Siam weed,6,Siam weed,0.93483
+20171113-132048-2.jpg,6,Siam weed,6,Siam weed,0.96315
+20171113-132138-1.jpg,6,Siam weed,6,Siam weed,0.94846
+20171113-132323-3.jpg,6,Siam weed,6,Siam weed,0.95278
+20171113-132349-1.jpg,6,Siam weed,6,Siam weed,0.93573
+20171113-132408-1.jpg,6,Siam weed,6,Siam weed,0.93924
+20171113-132548-3.jpg,6,Siam weed,6,Siam weed,0.93774
+20171113-132556-1.jpg,6,Siam weed,6,Siam weed,0.95727
+20171113-132747-1.jpg,6,Siam weed,6,Siam weed,0.9516
+20171113-132837-1.jpg,6,Siam weed,6,Siam weed,0.96456
+20171113-132921-3.jpg,6,Siam weed,6,Siam weed,0.95756
+20171113-132956-0.jpg,6,Siam weed,6,Siam weed,0.93933
+20171113-133040-0.jpg,6,Siam weed,6,Siam weed,0.81925
+20171113-133044-3.jpg,6,Siam weed,6,Siam weed,0.9186
+20171113-133259-3.jpg,6,Siam weed,6,Siam weed,0.93029
+20171113-133354-1.jpg,6,Siam weed,6,Siam weed,0.30623
+20171113-133603-1.jpg,6,Siam weed,6,Siam weed,0.98163
+20171113-133646-3.jpg,6,Siam weed,6,Siam weed,0.94311
+20171113-133859-3.jpg,6,Siam weed,6,Siam weed,0.94855
+20171113-134220-1.jpg,6,Siam weed,6,Siam weed,0.94451
+20171113-134314-1.jpg,6,Siam weed,6,Siam weed,0.91411
+20171113-134315-0.jpg,6,Siam weed,6,Siam weed,0.92705
+20171113-134330-1.jpg,6,Siam weed,6,Siam weed,0.96419
+20171113-134450-0.jpg,6,Siam weed,6,Siam weed,0.93389
+20171113-134454-3.jpg,6,Siam weed,6,Siam weed,0.91615
+20171113-134618-3.jpg,6,Siam weed,6,Siam weed,0.9474
+20171113-134654-1.jpg,6,Siam weed,6,Siam weed,0.9476
+20171113-134655-3.jpg,6,Siam weed,6,Siam weed,0.88693
+20171113-134706-3.jpg,6,Siam weed,8,Negative,0.68364
+20171113-134801-1.jpg,6,Siam weed,6,Siam weed,0.96044
+20171113-134828-1.jpg,6,Siam weed,6,Siam weed,0.96059
+20171113-134906-1.jpg,6,Siam weed,6,Siam weed,0.95509
+20171113-134928-3.jpg,6,Siam weed,6,Siam weed,0.95816
+20171113-135112-3.jpg,6,Siam weed,6,Siam weed,0.94695
+20171113-135125-3.jpg,6,Siam weed,6,Siam weed,0.91927
+20171113-135152-1.jpg,6,Siam weed,6,Siam weed,0.92665
+20171113-135239-0.jpg,6,Siam weed,6,Siam weed,0.75315
+20171113-135245-1.jpg,6,Siam weed,6,Siam weed,0.93723
+20171113-135334-3.jpg,6,Siam weed,6,Siam weed,0.95701
+20171113-135346-3.jpg,6,Siam weed,6,Siam weed,0.92782
+20171113-135507-3.jpg,6,Siam weed,6,Siam weed,0.94731
+20171113-135658-1.jpg,6,Siam weed,6,Siam weed,0.95568
+20171113-135825-1.jpg,6,Siam weed,6,Siam weed,0.9053
+20171113-140049-0.jpg,6,Siam weed,6,Siam weed,0.96271
+20171113-140119-2.jpg,6,Siam weed,6,Siam weed,0.96301
+20171113-140134-2.jpg,6,Siam weed,6,Siam weed,0.94958
+20171113-140302-2.jpg,6,Siam weed,6,Siam weed,0.96758
+20171113-140645-2.jpg,6,Siam weed,6,Siam weed,0.96589
+20171113-141212-2.jpg,6,Siam weed,6,Siam weed,0.95775
+20171113-141305-2.jpg,6,Siam weed,6,Siam weed,0.95118
+20171113-141411-2.jpg,6,Siam weed,8,Negative,0.51073
+20171113-141437-2.jpg,6,Siam weed,6,Siam weed,0.94699
+20171113-141700-2.jpg,6,Siam weed,6,Siam weed,0.95885
+20171113-141831-2.jpg,6,Siam weed,6,Siam weed,0.93308
+20171113-142219-2.jpg,6,Siam weed,6,Siam weed,0.96188
+20171113-142527-2.jpg,6,Siam weed,6,Siam weed,0.91454
+20171113-142546-2.jpg,6,Siam weed,6,Siam weed,0.90949
+20171113-142659-3.jpg,6,Siam weed,6,Siam weed,0.96285
+20171113-142713-2.jpg,6,Siam weed,6,Siam weed,0.87484
+20171113-142815-2.jpg,6,Siam weed,6,Siam weed,0.96535
+20171113-142912-3.jpg,6,Siam weed,6,Siam weed,0.95116
+20171113-142959-2.jpg,6,Siam weed,6,Siam weed,0.95068
+20171113-143038-3.jpg,6,Siam weed,8,Negative,0.3807
+20171113-143224-3.jpg,6,Siam weed,6,Siam weed,0.93005
+20171113-143334-0.jpg,6,Siam weed,6,Siam weed,0.88659
+20171113-143513-2.jpg,6,Siam weed,6,Siam weed,0.94067
+20171113-143857-2.jpg,6,Siam weed,6,Siam weed,0.9288
+20171113-143903-3.jpg,6,Siam weed,6,Siam weed,0.96281
+20171113-144311-2.jpg,6,Siam weed,6,Siam weed,0.97497
+20171113-144333-3.jpg,6,Siam weed,6,Siam weed,0.93181
+20171113-144335-1.jpg,6,Siam weed,6,Siam weed,0.94364
+20171113-144443-3.jpg,6,Siam weed,6,Siam weed,0.94689
+20171113-144704-3.jpg,6,Siam weed,6,Siam weed,0.89156
+20171113-144747-0.jpg,6,Siam weed,6,Siam weed,0.90965
+20171113-144803-1.jpg,6,Siam weed,6,Siam weed,0.95139
+20171113-144817-0.jpg,6,Siam weed,6,Siam weed,0.95306
+20171113-144900-1.jpg,6,Siam weed,6,Siam weed,0.96043
+20171113-144918-1.jpg,6,Siam weed,6,Siam weed,0.94477
+20171113-145257-3.jpg,6,Siam weed,6,Siam weed,0.94755
+20171113-145308-3.jpg,6,Siam weed,6,Siam weed,0.96283
+20171113-145415-3.jpg,6,Siam weed,6,Siam weed,0.84752
+20171113-145418-1.jpg,6,Siam weed,6,Siam weed,0.88106
+20171113-145433-1.jpg,6,Siam weed,6,Siam weed,0.95951
+20171113-145453-1.jpg,6,Siam weed,6,Siam weed,0.93971
+20171113-145552-3.jpg,6,Siam weed,6,Siam weed,0.97043
+20171113-150110-1.jpg,6,Siam weed,6,Siam weed,0.72712
+20171113-150156-1.jpg,6,Siam weed,6,Siam weed,0.95571
+20171113-150257-3.jpg,6,Siam weed,6,Siam weed,0.96412
+20171113-150301-1.jpg,6,Siam weed,8,Negative,0.74605
+20171113-150402-1.jpg,6,Siam weed,6,Siam weed,0.86788
+20171113-150448-3.jpg,6,Siam weed,6,Siam weed,0.95206
+20171113-151053-0.jpg,6,Siam weed,6,Siam weed,0.94333
+20171113-151346-3.jpg,6,Siam weed,6,Siam weed,0.94041
+20171113-151747-1.jpg,6,Siam weed,6,Siam weed,0.95919
+20171113-151931-1.jpg,6,Siam weed,6,Siam weed,0.96672
+20171113-152939-0.jpg,6,Siam weed,6,Siam weed,0.95227
+20171113-153033-0.jpg,6,Siam weed,6,Siam weed,0.94427
+20171113-153600-0.jpg,6,Siam weed,6,Siam weed,0.95371
+20171113-154731-0.jpg,6,Siam weed,6,Siam weed,0.65366
+20171113-154857-0.jpg,6,Siam weed,6,Siam weed,0.95315
+20171113-162820-0.jpg,6,Siam weed,6,Siam weed,0.95324
+20171113-165829-0.jpg,6,Siam weed,6,Siam weed,0.95212
+20171113-173213-0.jpg,6,Siam weed,6,Siam weed,0.94673
+20171113-173648-0.jpg,6,Siam weed,6,Siam weed,0.95895
+20171113-175118-0.jpg,6,Siam weed,6,Siam weed,0.96282
+20171121-071156-1.jpg,6,Siam weed,6,Siam weed,0.96106
+20171121-071754-1.jpg,6,Siam weed,6,Siam weed,0.96829
+20171121-072239-1.jpg,6,Siam weed,6,Siam weed,0.89956
+20171121-072857-1.jpg,6,Siam weed,6,Siam weed,0.96037
+20171121-073208-1.jpg,6,Siam weed,6,Siam weed,0.96051
+20171121-073257-1.jpg,6,Siam weed,6,Siam weed,0.98703
+20171121-073259-1.jpg,6,Siam weed,6,Siam weed,0.97172
+20171121-073624-1.jpg,6,Siam weed,6,Siam weed,0.97102
+20171121-073828-1.jpg,6,Siam weed,6,Siam weed,0.96513
+20171121-074216-1.jpg,6,Siam weed,6,Siam weed,0.95964
+20171121-074426-1.jpg,6,Siam weed,6,Siam weed,0.94116
+20171121-074610-1.jpg,6,Siam weed,6,Siam weed,0.96103
+20171121-075130-1.jpg,6,Siam weed,6,Siam weed,0.96274
+20171121-075511-1.jpg,6,Siam weed,6,Siam weed,0.93771
+20171121-081850-2.jpg,6,Siam weed,6,Siam weed,0.68147
+20171121-082047-1.jpg,6,Siam weed,6,Siam weed,0.91725
+20171121-082150-2.jpg,6,Siam weed,6,Siam weed,0.95792
+20171121-082544-2.jpg,6,Siam weed,8,Negative,0.58446
+20171121-082732-2.jpg,6,Siam weed,6,Siam weed,0.62547
+20171121-082752-2.jpg,6,Siam weed,6,Siam weed,0.95443
+20171121-082826-2.jpg,6,Siam weed,6,Siam weed,0.94981
+20171121-082850-2.jpg,6,Siam weed,6,Siam weed,0.95645
+20171121-082948-2.jpg,6,Siam weed,6,Siam weed,0.96038
+20171121-083319-1.jpg,6,Siam weed,6,Siam weed,0.96908
+20171121-083428-2.jpg,6,Siam weed,6,Siam weed,0.81267
+20171121-083458-1.jpg,6,Siam weed,6,Siam weed,0.96423
+20171121-083528-1.jpg,6,Siam weed,6,Siam weed,0.96922
+20171121-083556-1.jpg,6,Siam weed,6,Siam weed,0.97562
+20171121-083607-1.jpg,6,Siam weed,6,Siam weed,0.96958
+20171121-083628-1.jpg,6,Siam weed,6,Siam weed,0.97645
+20171121-084218-1.jpg,6,Siam weed,6,Siam weed,0.96151
+20171121-084509-2.jpg,6,Siam weed,6,Siam weed,0.89629
+20171121-084620-1.jpg,6,Siam weed,6,Siam weed,0.71884
+20171121-084723-1.jpg,6,Siam weed,6,Siam weed,0.95435
+20171121-084809-1.jpg,6,Siam weed,6,Siam weed,0.94267
+20171121-084827-1.jpg,6,Siam weed,6,Siam weed,0.9465
+20171121-084920-1.jpg,6,Siam weed,6,Siam weed,0.92743
+20171121-085219-1.jpg,6,Siam weed,6,Siam weed,0.95894
+20171121-085233-1.jpg,6,Siam weed,6,Siam weed,0.95817
+20171121-085944-1.jpg,6,Siam weed,6,Siam weed,0.96285
+20171121-090145-3.jpg,6,Siam weed,6,Siam weed,0.94683
+20171121-090429-3.jpg,6,Siam weed,6,Siam weed,0.95806
+20171121-090501-3.jpg,6,Siam weed,6,Siam weed,0.96799
+20171121-090623-3.jpg,6,Siam weed,6,Siam weed,0.82374
+20171121-090736-3.jpg,6,Siam weed,6,Siam weed,0.94619
+20171121-090747-1.jpg,6,Siam weed,6,Siam weed,0.95823
+20171121-090750-3.jpg,6,Siam weed,6,Siam weed,0.95368
+20171121-090841-1.jpg,6,Siam weed,6,Siam weed,0.93929
+20171121-090957-3.jpg,6,Siam weed,6,Siam weed,0.95275
+20171121-091203-3.jpg,6,Siam weed,6,Siam weed,0.96191
+20171121-091325-3.jpg,6,Siam weed,6,Siam weed,0.95849
+20171121-101101-1.jpg,6,Siam weed,6,Siam weed,0.93448
+20171121-101113-1.jpg,6,Siam weed,6,Siam weed,0.95954
+20171121-101215-1.jpg,6,Siam weed,6,Siam weed,0.96528
+20171121-181134-2.jpg,6,Siam weed,6,Siam weed,0.93196
+20171122-095514-1.jpg,5,Rubber vine,5,Rubber vine,0.96274
+20171122-095851-1.jpg,5,Rubber vine,5,Rubber vine,0.96272
+20171122-100108-1.jpg,5,Rubber vine,5,Rubber vine,0.95524
+20171122-101024-1.jpg,5,Rubber vine,5,Rubber vine,0.95024
+20171122-101340-1.jpg,5,Rubber vine,5,Rubber vine,0.94924
+20171122-101355-1.jpg,5,Rubber vine,5,Rubber vine,0.95401
+20171122-101532-1.jpg,5,Rubber vine,5,Rubber vine,0.9634
+20171122-101719-1.jpg,5,Rubber vine,8,Negative,0.57371
+20171122-101744-1.jpg,5,Rubber vine,5,Rubber vine,0.90894
+20171122-102100-1.jpg,5,Rubber vine,5,Rubber vine,0.96955
+20171122-102106-1.jpg,5,Rubber vine,5,Rubber vine,0.96171
+20171122-102318-1.jpg,5,Rubber vine,5,Rubber vine,0.96925
+20171122-102520-1.jpg,5,Rubber vine,5,Rubber vine,0.96409
+20171122-102653-1.jpg,5,Rubber vine,5,Rubber vine,0.9662
+20171122-102820-1.jpg,5,Rubber vine,5,Rubber vine,0.95479
+20171122-103056-1.jpg,5,Rubber vine,5,Rubber vine,0.94662
+20171122-103153-1.jpg,5,Rubber vine,5,Rubber vine,0.94921
+20171122-103247-1.jpg,5,Rubber vine,5,Rubber vine,0.95929
+20171122-103329-1.jpg,5,Rubber vine,5,Rubber vine,0.96181
+20171122-103345-1.jpg,5,Rubber vine,5,Rubber vine,0.95623
+20171122-103413-1.jpg,5,Rubber vine,5,Rubber vine,0.95651
+20171122-103825-1.jpg,5,Rubber vine,5,Rubber vine,0.9609
+20171122-103945-1.jpg,5,Rubber vine,5,Rubber vine,0.9564
+20171122-104102-1.jpg,5,Rubber vine,5,Rubber vine,0.96022
+20171122-104124-1.jpg,5,Rubber vine,5,Rubber vine,0.95407
+20171201-115646-1.jpg,8,Negative,8,Negative,0.67691
+20171201-115746-1.jpg,8,Negative,8,Negative,0.70188
+20171201-115805-1.jpg,8,Negative,8,Negative,0.71794
+20171201-115923-1.jpg,8,Negative,8,Negative,0.73943
+20171201-115935-1.jpg,8,Negative,8,Negative,0.78846
+20171201-120036-1.jpg,8,Negative,8,Negative,0.71715
+20171201-120803-1.jpg,8,Negative,8,Negative,0.68622
+20171201-120840-1.jpg,8,Negative,8,Negative,0.72959
+20171201-123831-3.jpg,8,Negative,8,Negative,0.73048
+20171203-082105-3.jpg,8,Negative,8,Negative,0.73763
+20171203-164415-3.jpg,8,Negative,8,Negative,0.67967
+20171203-164605-3.jpg,8,Negative,8,Negative,0.66015
+20171203-164630-3.jpg,8,Negative,8,Negative,0.74047
+20171203-165059-3.jpg,8,Negative,8,Negative,0.70293
+20171203-165115-3.jpg,8,Negative,8,Negative,0.69572
+20171203-165302-3.jpg,8,Negative,8,Negative,0.75104
+20171203-165314-3.jpg,8,Negative,8,Negative,0.66619
+20171203-165415-3.jpg,8,Negative,8,Negative,0.72568
+20171203-165503-3.jpg,8,Negative,8,Negative,0.71597
+20171203-165545-3.jpg,8,Negative,8,Negative,0.65591
+20171203-165745-3.jpg,8,Negative,8,Negative,0.74193
+20171203-165809-3.jpg,8,Negative,8,Negative,0.72372
+20171203-170230-3.jpg,8,Negative,8,Negative,0.75609
+20171203-170325-3.jpg,8,Negative,8,Negative,0.63182
+20171203-170434-3.jpg,8,Negative,8,Negative,0.78094
+20171203-170522-3.jpg,8,Negative,8,Negative,0.53928
+20171203-170534-3.jpg,8,Negative,8,Negative,0.7347
+20171203-170737-3.jpg,8,Negative,8,Negative,0.7395
+20171203-170753-3.jpg,8,Negative,8,Negative,0.70758
+20171203-170805-3.jpg,8,Negative,8,Negative,0.78327
+20171203-170835-3.jpg,8,Negative,8,Negative,0.73622
+20171203-170848-3.jpg,8,Negative,8,Negative,0.73111
+20171203-171008-3.jpg,8,Negative,8,Negative,0.71671
+20171203-171022-3.jpg,8,Negative,8,Negative,0.71744
+20171203-171926-3.jpg,8,Negative,8,Negative,0.75721
+20171203-172120-3.jpg,8,Negative,8,Negative,0.6921
+20171203-172354-3.jpg,8,Negative,8,Negative,0.74742
+20171203-172543-3.jpg,8,Negative,8,Negative,0.68422
+20171203-172556-3.jpg,8,Negative,8,Negative,0.72543
+20171203-172608-3.jpg,8,Negative,8,Negative,0.73967
+20171203-172623-3.jpg,8,Negative,8,Negative,0.67331
+20171203-172726-3.jpg,8,Negative,8,Negative,0.66534
+20171203-172809-3.jpg,8,Negative,8,Negative,0.62034
+20171203-172855-3.jpg,8,Negative,8,Negative,0.73855
+20171203-173210-3.jpg,8,Negative,8,Negative,0.72474
+20171203-173246-3.jpg,8,Negative,8,Negative,0.70379
+20171203-173632-3.jpg,8,Negative,7,Snake weed,0.81392
+20171203-173955-3.jpg,8,Negative,8,Negative,0.73786
+20171203-174204-3.jpg,8,Negative,8,Negative,0.73079
+20171203-174235-3.jpg,8,Negative,8,Negative,0.75697
+20171203-174510-3.jpg,8,Negative,8,Negative,0.73849
+20171203-174656-3.jpg,8,Negative,8,Negative,0.74686
+20171203-174853-3.jpg,8,Negative,0,Chinee apple,0.41887
+20171205-123530-2.jpg,8,Negative,8,Negative,0.73921
+20171205-123605-2.jpg,8,Negative,8,Negative,0.6177
+20171205-123640-2.jpg,8,Negative,8,Negative,0.72184
+20171205-124014-2.jpg,8,Negative,8,Negative,0.70716
+20171205-124035-2.jpg,8,Negative,8,Negative,0.75048
+20171205-124050-2.jpg,8,Negative,8,Negative,0.74938
+20171205-124103-2.jpg,8,Negative,8,Negative,0.72386
+20171205-124515-2.jpg,8,Negative,8,Negative,0.70889
+20171205-124625-2.jpg,8,Negative,8,Negative,0.73345
+20171205-124856-2.jpg,8,Negative,8,Negative,0.54812
+20171205-133618-2.jpg,8,Negative,8,Negative,0.71745
+20171205-133727-2.jpg,8,Negative,8,Negative,0.74836
+20171205-133754-2.jpg,8,Negative,8,Negative,0.74373
+20171205-134059-2.jpg,8,Negative,8,Negative,0.70618
+20171205-134137-2.jpg,8,Negative,8,Negative,0.70775
+20171205-134151-2.jpg,8,Negative,8,Negative,0.62283
+20171205-134600-2.jpg,8,Negative,8,Negative,0.73997
+20171205-134821-2.jpg,8,Negative,8,Negative,0.70924
+20171205-141003-2.jpg,8,Negative,8,Negative,0.69587
+20171205-141149-2.jpg,8,Negative,8,Negative,0.70709
+20171205-141207-2.jpg,8,Negative,8,Negative,0.72004
+20171205-141347-2.jpg,8,Negative,8,Negative,0.7312
+20171205-143227-2.jpg,8,Negative,8,Negative,0.72379
+20171205-143444-2.jpg,8,Negative,8,Negative,0.77611
+20171205-143514-2.jpg,8,Negative,8,Negative,0.73453
+20171205-144102-2.jpg,8,Negative,8,Negative,0.7148
+20171205-144132-2.jpg,8,Negative,8,Negative,0.72421
+20171205-144342-2.jpg,8,Negative,8,Negative,0.75213
+20171205-144424-2.jpg,8,Negative,8,Negative,0.7551
+20171205-144647-2.jpg,8,Negative,5,Rubber vine,0.90797
+20171205-144841-2.jpg,8,Negative,8,Negative,0.76065
+20171205-144912-2.jpg,8,Negative,8,Negative,0.7697
+20171205-144945-2.jpg,8,Negative,8,Negative,0.73727
+20171212-092921-3.jpg,8,Negative,8,Negative,0.70104
+20171212-093006-3.jpg,8,Negative,8,Negative,0.72117
+20171212-093146-3.jpg,8,Negative,8,Negative,0.7133
+20171212-093539-1.jpg,8,Negative,8,Negative,0.7323
+20171212-093551-1.jpg,8,Negative,8,Negative,0.73937
+20171212-093606-3.jpg,8,Negative,8,Negative,0.76549
+20171212-093616-1.jpg,8,Negative,8,Negative,0.74576
+20171212-093708-1.jpg,8,Negative,8,Negative,0.68618
+20171212-093714-3.jpg,8,Negative,8,Negative,0.74863
+20171212-093855-1.jpg,8,Negative,8,Negative,0.69636
+20171212-093911-3.jpg,8,Negative,8,Negative,0.71608
+20171212-093958-1.jpg,8,Negative,8,Negative,0.73516
+20171212-094134-1.jpg,8,Negative,8,Negative,0.70139
+20171212-094144-1.jpg,8,Negative,8,Negative,0.73122
+20171212-094300-3.jpg,8,Negative,8,Negative,0.72206
+20171212-094300-1.jpg,8,Negative,8,Negative,0.70821
+20171212-094313-1.jpg,8,Negative,8,Negative,0.6899
+20171212-094409-1.jpg,8,Negative,8,Negative,0.73329
+20171212-094427-3.jpg,8,Negative,8,Negative,0.73136
+20171212-094459-1.jpg,8,Negative,8,Negative,0.72143
+20171212-094532-1.jpg,8,Negative,8,Negative,0.71255
+20171212-094611-1.jpg,8,Negative,8,Negative,0.71904
+20171212-094623-3.jpg,8,Negative,8,Negative,0.72659
+20171212-094655-3.jpg,8,Negative,8,Negative,0.72108
+20171212-094711-1.jpg,8,Negative,8,Negative,0.75081
+20171212-094741-1.jpg,8,Negative,8,Negative,0.71943
+20171212-094756-1.jpg,8,Negative,8,Negative,0.71389
+20171212-094855-3.jpg,8,Negative,8,Negative,0.71985
+20171212-094932-1.jpg,8,Negative,8,Negative,0.75398
+20171212-095021-3.jpg,8,Negative,8,Negative,0.75197
+20171212-095057-1.jpg,8,Negative,8,Negative,0.75826
+20171212-095308-3.jpg,8,Negative,8,Negative,0.72109
+20171212-095344-3.jpg,8,Negative,8,Negative,0.74212
+20171212-095346-1.jpg,8,Negative,8,Negative,0.70671
+20171212-095400-3.jpg,8,Negative,8,Negative,0.73799
+20171212-095412-3.jpg,8,Negative,8,Negative,0.75786
+20171212-095425-3.jpg,8,Negative,8,Negative,0.74062
+20171212-095519-3.jpg,8,Negative,8,Negative,0.73223
+20171212-095558-1.jpg,8,Negative,8,Negative,0.70204
+20171212-095618-3.jpg,8,Negative,8,Negative,0.73734
+20171212-095632-1.jpg,8,Negative,8,Negative,0.71212
+20171212-095706-1.jpg,8,Negative,8,Negative,0.76528
+20171212-095738-3.jpg,8,Negative,8,Negative,0.75211
+20171212-095844-1.jpg,8,Negative,8,Negative,0.69768
+20171212-095920-1.jpg,8,Negative,8,Negative,0.722
+20171212-095921-3.jpg,8,Negative,8,Negative,0.7031
+20171212-095934-3.jpg,8,Negative,8,Negative,0.57463
+20171212-095946-1.jpg,8,Negative,8,Negative,0.70128
+20171212-100032-1.jpg,8,Negative,8,Negative,0.75596
+20171212-100128-1.jpg,8,Negative,8,Negative,0.71855
+20171212-100154-3.jpg,8,Negative,8,Negative,0.71802
+20171212-100236-3.jpg,8,Negative,8,Negative,0.71447
+20171212-100257-1.jpg,8,Negative,8,Negative,0.74973
+20171212-100328-1.jpg,8,Negative,8,Negative,0.71713
+20171212-100359-1.jpg,8,Negative,8,Negative,0.70317
+20171212-100403-3.jpg,8,Negative,8,Negative,0.6896
+20171212-100412-1.jpg,8,Negative,8,Negative,0.74971
+20171212-100437-3.jpg,8,Negative,8,Negative,0.7412
+20171212-100531-3.jpg,8,Negative,8,Negative,0.71216
+20171212-100553-3.jpg,8,Negative,8,Negative,0.73687
+20171212-100614-3.jpg,8,Negative,8,Negative,0.73747
+20171212-100627-1.jpg,8,Negative,8,Negative,0.74276
+20171212-100705-1.jpg,8,Negative,8,Negative,0.74997
+20171212-101605-3.jpg,8,Negative,8,Negative,0.72442
+20171212-101707-3.jpg,8,Negative,8,Negative,0.76373
+20171212-101811-3.jpg,8,Negative,8,Negative,0.73618
+20171212-102030-3.jpg,8,Negative,8,Negative,0.70866
+20171212-102031-3.jpg,8,Negative,8,Negative,0.74955
+20171212-102128-3.jpg,8,Negative,8,Negative,0.75851
+20171212-102223-3.jpg,8,Negative,8,Negative,0.70543
+20171212-102312-3.jpg,8,Negative,8,Negative,0.76608
+20171212-102352-3.jpg,8,Negative,8,Negative,0.78258
+20171212-102425-3.jpg,8,Negative,8,Negative,0.73937
+20171212-102523-3.jpg,8,Negative,8,Negative,0.6775
+20171212-102803-3.jpg,8,Negative,8,Negative,0.69002
+20171212-102928-3.jpg,8,Negative,8,Negative,0.6661
+20171212-103805-3.jpg,8,Negative,8,Negative,0.68963
+20171212-103853-3.jpg,8,Negative,8,Negative,0.73839
+20171212-104215-3.jpg,8,Negative,8,Negative,0.74791
+20171212-104309-3.jpg,8,Negative,8,Negative,0.71418
+20171212-104332-3.jpg,8,Negative,8,Negative,0.75161
+20171212-104850-3.jpg,8,Negative,8,Negative,0.75052
+20171212-104939-3.jpg,8,Negative,8,Negative,0.6483
+20171212-105011-3.jpg,8,Negative,8,Negative,0.73883
+20171212-105035-3.jpg,8,Negative,8,Negative,0.75596
+20171212-105237-3.jpg,8,Negative,8,Negative,0.75377
+20171212-105254-3.jpg,8,Negative,8,Negative,0.7154
+20171212-105430-3.jpg,8,Negative,8,Negative,0.73989
+20171212-105614-3.jpg,8,Negative,8,Negative,0.74248
+20171212-105731-3.jpg,8,Negative,8,Negative,0.69389
+20171212-105742-3.jpg,8,Negative,8,Negative,0.67047
+20171212-110050-3.jpg,8,Negative,8,Negative,0.76034
+20171217-103432-2.jpg,8,Negative,5,Rubber vine,0.47582
+20171217-103537-2.jpg,8,Negative,8,Negative,0.74099
+20171217-103616-2.jpg,8,Negative,8,Negative,0.72706
+20171217-115550-2.jpg,8,Negative,8,Negative,0.65149
+20171217-183442-2.jpg,8,Negative,8,Negative,0.41719
+20171217-183506-2.jpg,8,Negative,8,Negative,0.74391
+20171217-183514-2.jpg,8,Negative,8,Negative,0.75005
+20171217-183635-2.jpg,8,Negative,8,Negative,0.72388
+20171217-183729-2.jpg,8,Negative,8,Negative,0.5244
+20171217-183949-2.jpg,8,Negative,8,Negative,0.73235
+20171217-184011-2.jpg,8,Negative,8,Negative,0.78971
+20171217-184047-2.jpg,8,Negative,8,Negative,0.67271
+20171217-184108-2.jpg,8,Negative,8,Negative,0.61771
+20171217-184116-2.jpg,8,Negative,8,Negative,0.74489
+20171217-184519-2.jpg,8,Negative,8,Negative,0.52315
+20171217-184608-2.jpg,8,Negative,8,Negative,0.72144
+20171217-184732-2.jpg,8,Negative,8,Negative,0.4401
+20171217-185004-2.jpg,8,Negative,8,Negative,0.77175
+20171218-103414-2.jpg,8,Negative,8,Negative,0.7596
+20171218-103624-2.jpg,8,Negative,8,Negative,0.66967
+20171218-103929-3.jpg,8,Negative,8,Negative,0.74675
+20171218-104002-3.jpg,8,Negative,8,Negative,0.76053
+20171218-104122-3.jpg,8,Negative,8,Negative,0.68332
+20171218-104150-2.jpg,8,Negative,8,Negative,0.74484
+20171218-104227-2.jpg,8,Negative,8,Negative,0.75024
+20171218-104431-2.jpg,8,Negative,8,Negative,0.68565
+20171218-104826-3.jpg,8,Negative,8,Negative,0.73528
+20171218-104904-3.jpg,8,Negative,8,Negative,0.73904
+20171218-104928-2.jpg,8,Negative,8,Negative,0.70694
+20171218-105052-2.jpg,8,Negative,8,Negative,0.75127
+20171218-105147-2.jpg,8,Negative,8,Negative,0.71052
+20171218-105200-2.jpg,8,Negative,8,Negative,0.71908
+20171218-105319-3.jpg,8,Negative,8,Negative,0.71753
+20171218-105544-3.jpg,8,Negative,8,Negative,0.73042
+20171218-105746-3.jpg,8,Negative,8,Negative,0.75418
+20171218-105835-3.jpg,8,Negative,8,Negative,0.65538
+20171218-110251-3.jpg,8,Negative,8,Negative,0.72356
+20171218-110305-2.jpg,8,Negative,8,Negative,0.74889
+20171218-110342-2.jpg,8,Negative,8,Negative,0.70063
+20171218-110357-2.jpg,8,Negative,8,Negative,0.68716
+20171218-110527-2.jpg,8,Negative,8,Negative,0.74991
+20171218-110555-3.jpg,8,Negative,8,Negative,0.74042
+20171218-110809-3.jpg,8,Negative,8,Negative,0.76099
+20171218-110810-3.jpg,8,Negative,8,Negative,0.77087
+20171218-110916-2.jpg,8,Negative,8,Negative,0.65145
+20171218-110942-3.jpg,8,Negative,8,Negative,0.71749
+20171218-111008-3.jpg,8,Negative,8,Negative,0.65214
+20171218-111019-2.jpg,8,Negative,8,Negative,0.77954
+20171218-111124-3.jpg,8,Negative,8,Negative,0.73511
+20171218-111125-3.jpg,8,Negative,8,Negative,0.70287
+20171218-111152-2.jpg,8,Negative,8,Negative,0.75197
+20171218-111211-3.jpg,8,Negative,8,Negative,0.7477
+20171218-111405-2.jpg,8,Negative,8,Negative,0.74163
+20171218-111415-2.jpg,8,Negative,8,Negative,0.65231
+20171218-111452-2.jpg,8,Negative,8,Negative,0.75227
+20171218-111506-2.jpg,8,Negative,8,Negative,0.74791
+20171218-111539-2.jpg,8,Negative,8,Negative,0.73085
+20171218-111742-3.jpg,8,Negative,8,Negative,0.74783
+20171218-112135-3.jpg,8,Negative,8,Negative,0.75204
+20171218-112608-3.jpg,8,Negative,8,Negative,0.6884
+20171218-113230-3.jpg,8,Negative,8,Negative,0.72206
+20171218-113540-3.jpg,8,Negative,8,Negative,0.75606
+20171218-114804-2.jpg,8,Negative,8,Negative,0.76325
+20171218-114829-3.jpg,8,Negative,8,Negative,0.74031
+20171218-115026-3.jpg,8,Negative,8,Negative,0.72543
+20171218-115240-2.jpg,8,Negative,8,Negative,0.72103
+20171218-115348-3.jpg,8,Negative,8,Negative,0.6898
+20171218-115503-3.jpg,8,Negative,8,Negative,0.72069
+20171218-120003-3.jpg,8,Negative,8,Negative,0.75439
+20171218-120009-2.jpg,8,Negative,8,Negative,0.74376
+20171218-120115-3.jpg,8,Negative,8,Negative,0.70207
+20171218-120204-2.jpg,8,Negative,8,Negative,0.74889
+20171218-120252-2.jpg,8,Negative,8,Negative,0.70441
+20171218-120446-2.jpg,8,Negative,8,Negative,0.72947
+20171218-120628-2.jpg,8,Negative,8,Negative,0.72699
+20171218-120712-2.jpg,8,Negative,8,Negative,0.74023
+20171218-120733-3.jpg,8,Negative,8,Negative,0.72241
+20171218-120814-2.jpg,8,Negative,8,Negative,0.7107
+20171218-120855-2.jpg,8,Negative,8,Negative,0.74121
+20171218-120917-3.jpg,8,Negative,8,Negative,0.75489
+20171218-121152-3.jpg,8,Negative,8,Negative,0.69123
+20171218-121231-3.jpg,8,Negative,8,Negative,0.66334
+20171218-121237-2.jpg,8,Negative,8,Negative,0.74608
+20171218-121328-3.jpg,8,Negative,8,Negative,0.75691
+20171218-121356-2.jpg,8,Negative,8,Negative,0.74544
+20171218-121457-3.jpg,8,Negative,8,Negative,0.61203
+20171218-121510-3.jpg,8,Negative,8,Negative,0.60091
+20171218-121638-2.jpg,8,Negative,8,Negative,0.6857
+20171218-121655-2.jpg,8,Negative,8,Negative,0.70929
+20171218-121708-3.jpg,8,Negative,8,Negative,0.78629
+20171218-121856-3.jpg,8,Negative,8,Negative,0.665
+20171218-121944-3.jpg,8,Negative,8,Negative,0.65334
+20171218-121959-3.jpg,8,Negative,8,Negative,0.73709
+20171218-122026-2.jpg,8,Negative,8,Negative,0.7505
+20171218-122047-2.jpg,8,Negative,8,Negative,0.72977
+20171218-122058-3.jpg,8,Negative,8,Negative,0.74655
+20171218-122135-2.jpg,8,Negative,8,Negative,0.70561
+20171218-122147-2.jpg,8,Negative,8,Negative,0.70755
+20171218-122156-2.jpg,8,Negative,8,Negative,0.71987
+20171218-122235-2.jpg,8,Negative,8,Negative,0.73157
+20171219-092731-3.jpg,8,Negative,8,Negative,0.72951
+20171219-092736-2.jpg,8,Negative,8,Negative,0.73815
+20171219-092807-3.jpg,8,Negative,8,Negative,0.74331
+20171219-092922-2.jpg,8,Negative,8,Negative,0.73594
+20171219-093001-2.jpg,8,Negative,8,Negative,0.71283
+20171219-093103-3.jpg,8,Negative,8,Negative,0.69612
+20171219-093202-3.jpg,8,Negative,8,Negative,0.71582
+20171219-093257-2.jpg,8,Negative,8,Negative,0.75519
+20171219-093341-3.jpg,8,Negative,8,Negative,0.73429
+20171219-093659-2.jpg,8,Negative,8,Negative,0.72239
+20171219-093807-2.jpg,8,Negative,8,Negative,0.72239
+20171219-093904-2.jpg,8,Negative,8,Negative,0.73352
+20171219-094001-3.jpg,8,Negative,8,Negative,0.69641
+20171219-094115-2.jpg,8,Negative,8,Negative,0.75397
+20171219-094128-3.jpg,8,Negative,8,Negative,0.75181
+20171219-094130-2.jpg,8,Negative,8,Negative,0.73193
+20171219-094213-2.jpg,8,Negative,8,Negative,0.71779
+20171219-094325-3.jpg,8,Negative,8,Negative,0.73723
+20171219-094325-2.jpg,8,Negative,8,Negative,0.74232
+20171219-094335-2.jpg,8,Negative,8,Negative,0.75397
+20171219-094406-3.jpg,8,Negative,8,Negative,0.73344
+20171219-094517-3.jpg,8,Negative,8,Negative,0.71095
+20171219-094754-2.jpg,8,Negative,8,Negative,0.70239
+20171219-094839-2.jpg,8,Negative,8,Negative,0.73807
+20171219-094915-2.jpg,8,Negative,8,Negative,0.76226
+20171219-094930-3.jpg,8,Negative,8,Negative,0.71563
+20171219-095036-2.jpg,8,Negative,8,Negative,0.70985
+20171219-095140-3.jpg,8,Negative,8,Negative,0.73116
+20171219-095213-3.jpg,8,Negative,8,Negative,0.72278
+20171219-095245-2.jpg,8,Negative,8,Negative,0.69993
+20171219-095246-2.jpg,8,Negative,8,Negative,0.70843
+20171219-095250-3.jpg,8,Negative,8,Negative,0.72354
+20171219-095321-2.jpg,8,Negative,8,Negative,0.73101
+20171219-095343-2.jpg,8,Negative,8,Negative,0.71533
+20171219-095353-2.jpg,8,Negative,8,Negative,0.72899
+20171219-095359-3.jpg,8,Negative,8,Negative,0.72887
+20171219-095638-3.jpg,8,Negative,8,Negative,0.73169
+20171219-095730-2.jpg,8,Negative,8,Negative,0.75517
+20171219-095801-3.jpg,8,Negative,8,Negative,0.72979
+20171219-095803-2.jpg,8,Negative,8,Negative,0.70841
+20171219-095804-2.jpg,8,Negative,8,Negative,0.72284
+20171219-095814-2.jpg,8,Negative,8,Negative,0.7237
+20171219-095817-3.jpg,8,Negative,8,Negative,0.73608
+20171219-100000-2.jpg,8,Negative,8,Negative,0.74881
+20171219-100242-3.jpg,8,Negative,8,Negative,0.70547
+20171219-100301-3.jpg,8,Negative,8,Negative,0.75496
+20171219-100344-2.jpg,8,Negative,8,Negative,0.73197
+20171219-100345-2.jpg,8,Negative,8,Negative,0.66438
+20171219-100442-2.jpg,8,Negative,8,Negative,0.72551
+20171219-100454-2.jpg,8,Negative,8,Negative,0.73351
+20171219-100558-2.jpg,8,Negative,8,Negative,0.73504
+20171219-100605-2.jpg,8,Negative,8,Negative,0.71796
+20171219-100707-3.jpg,8,Negative,8,Negative,0.73723
+20171219-100748-2.jpg,8,Negative,8,Negative,0.74176
+20171219-100818-2.jpg,8,Negative,8,Negative,0.70813
+20171219-101321-3.jpg,8,Negative,8,Negative,0.73709
+20171219-101508-2.jpg,8,Negative,8,Negative,0.74722
+20171219-101528-2.jpg,8,Negative,8,Negative,0.75158
+20171219-101903-2.jpg,8,Negative,8,Negative,0.74283
+20171219-102135-3.jpg,8,Negative,8,Negative,0.73128
+20171219-102203-3.jpg,8,Negative,8,Negative,0.7249
+20171219-102311-2.jpg,8,Negative,8,Negative,0.71876
+20171219-102324-2.jpg,8,Negative,8,Negative,0.70943
+20171219-104517-2.jpg,8,Negative,8,Negative,0.75491
+20171219-104702-2.jpg,8,Negative,8,Negative,0.74872
+20171219-104736-2.jpg,8,Negative,8,Negative,0.71135
+20171219-104932-3.jpg,8,Negative,8,Negative,0.71875
+20171219-105010-2.jpg,8,Negative,8,Negative,0.72759
+20171219-105244-2.jpg,8,Negative,8,Negative,0.73947
+20171219-105452-3.jpg,8,Negative,8,Negative,0.49847
+20171219-105508-2.jpg,8,Negative,8,Negative,0.7515
+20171219-105531-3.jpg,8,Negative,8,Negative,0.77698
+20171219-105546-3.jpg,8,Negative,8,Negative,0.75046
+20171219-105713-3.jpg,8,Negative,8,Negative,0.66709
+20171219-105955-3.jpg,8,Negative,8,Negative,0.70666
+20171219-110028-2.jpg,8,Negative,8,Negative,0.73784
+20171219-110043-2.jpg,8,Negative,8,Negative,0.71959
+20171219-110049-3.jpg,8,Negative,8,Negative,0.72491
+20171219-110213-3.jpg,8,Negative,8,Negative,0.76145
+20171219-110250-3.jpg,8,Negative,8,Negative,0.70033
+20171219-110311-3.jpg,8,Negative,8,Negative,0.73069
+20171219-110445-2.jpg,8,Negative,8,Negative,0.73888
+20171219-110447-2.jpg,8,Negative,8,Negative,0.74606
+20171219-110453-3.jpg,8,Negative,8,Negative,0.72247
+20171219-111704-3.jpg,8,Negative,8,Negative,0.65453
+20171219-111825-3.jpg,8,Negative,8,Negative,0.70041
+20171219-111957-3.jpg,8,Negative,8,Negative,0.72411
+20171219-112017-2.jpg,8,Negative,8,Negative,0.69587
+20171219-112038-2.jpg,8,Negative,8,Negative,0.72792
+20171219-112111-2.jpg,8,Negative,8,Negative,0.71837
+20171219-112206-2.jpg,8,Negative,8,Negative,0.7399
+20171219-112327-2.jpg,8,Negative,8,Negative,0.69123
+20171219-112328-2.jpg,8,Negative,8,Negative,0.75027
+20171219-112351-2.jpg,8,Negative,8,Negative,0.7751
+20171219-112408-3.jpg,8,Negative,8,Negative,0.68366
+20171219-112426-2.jpg,8,Negative,8,Negative,0.73547
+20171219-112429-3.jpg,8,Negative,8,Negative,0.67982
+20171219-112509-2.jpg,8,Negative,8,Negative,0.73264
+20171219-112533-3.jpg,8,Negative,8,Negative,0.62468
+20171219-112609-3.jpg,8,Negative,8,Negative,0.70324
+20171219-112740-2.jpg,8,Negative,8,Negative,0.64241
+20171219-112917-2.jpg,8,Negative,8,Negative,0.69548
+20171219-112948-3.jpg,8,Negative,8,Negative,0.71864
+20171219-112959-2.jpg,8,Negative,8,Negative,0.75476
+20171219-113025-3.jpg,8,Negative,8,Negative,0.74428
+20171219-113027-2.jpg,8,Negative,8,Negative,0.73906
+20171219-113121-3.jpg,8,Negative,8,Negative,0.57353
+20171219-113208-2.jpg,8,Negative,8,Negative,0.73226
+20171219-113320-2.jpg,8,Negative,8,Negative,0.72897
+20171219-113328-3.jpg,8,Negative,6,Siam weed,0.75964
+20171219-113443-3.jpg,8,Negative,8,Negative,0.7261
+20171219-113519-3.jpg,8,Negative,8,Negative,0.71163
+20171219-113537-3.jpg,8,Negative,8,Negative,0.73107
+20171219-113552-3.jpg,8,Negative,8,Negative,0.7532
+20171219-113849-3.jpg,8,Negative,8,Negative,0.77155
+20171219-114005-3.jpg,8,Negative,8,Negative,0.72321
+20171219-114105-3.jpg,8,Negative,8,Negative,0.66591
+20171219-114123-2.jpg,8,Negative,8,Negative,0.77739
+20171219-114149-2.jpg,8,Negative,8,Negative,0.75269
+20171219-114238-2.jpg,8,Negative,8,Negative,0.74143
+20171219-114325-3.jpg,8,Negative,8,Negative,0.44574
+20171219-114408-2.jpg,8,Negative,8,Negative,0.75551
+20171219-114449-2.jpg,8,Negative,8,Negative,0.71036
+20171219-114459-2.jpg,8,Negative,8,Negative,0.76138
+20171219-114601-3.jpg,8,Negative,7,Snake weed,0.95064
+20171219-114633-2.jpg,8,Negative,8,Negative,0.73774
+20171219-114634-3.jpg,8,Negative,8,Negative,0.65558
+20171219-114634-2.jpg,8,Negative,8,Negative,0.73016
+20171219-114635-2.jpg,8,Negative,8,Negative,0.74058
+20171219-114725-2.jpg,8,Negative,8,Negative,0.73236
+20171219-115114-2.jpg,8,Negative,8,Negative,0.74642
+20171219-123742-2.jpg,8,Negative,8,Negative,0.72431
+20171220-082349-2.jpg,8,Negative,8,Negative,0.75484
+20171220-082359-2.jpg,8,Negative,8,Negative,0.70094
+20171220-082659-2.jpg,8,Negative,8,Negative,0.71678
+20171220-082718-2.jpg,8,Negative,8,Negative,0.73572
+20171220-082755-2.jpg,8,Negative,8,Negative,0.71255
+20171220-082756-3.jpg,8,Negative,8,Negative,0.75014
+20171220-082819-3.jpg,8,Negative,8,Negative,0.76367
+20171220-082846-2.jpg,8,Negative,8,Negative,0.5515
+20171220-082953-3.jpg,8,Negative,8,Negative,0.72241
+20171220-083031-2.jpg,8,Negative,8,Negative,0.72442
+20171220-083100-2.jpg,8,Negative,8,Negative,0.75361
+20171220-083131-2.jpg,8,Negative,8,Negative,0.71661
+20171220-083149-3.jpg,8,Negative,8,Negative,0.66006
+20171220-083218-2.jpg,8,Negative,8,Negative,0.72667
+20171220-083245-3.jpg,8,Negative,8,Negative,0.70631
+20171220-083324-2.jpg,8,Negative,8,Negative,0.64377
+20171220-083340-2.jpg,8,Negative,8,Negative,0.71464
+20171220-083447-3.jpg,8,Negative,8,Negative,0.70286
+20171220-083532-2.jpg,8,Negative,8,Negative,0.40235
+20171220-083653-2.jpg,8,Negative,8,Negative,0.73939
+20171220-083717-2.jpg,8,Negative,8,Negative,0.74408
+20171220-083759-2.jpg,8,Negative,8,Negative,0.6478
+20171220-083801-3.jpg,8,Negative,8,Negative,0.73977
+20171220-083810-2.jpg,8,Negative,8,Negative,0.73394
+20171220-083821-2.jpg,8,Negative,8,Negative,0.75183
+20171220-083928-2.jpg,8,Negative,8,Negative,0.67343
+20171220-084012-3.jpg,8,Negative,8,Negative,0.67009
+20171220-084034-3.jpg,8,Negative,8,Negative,0.72775
+20171220-084230-3.jpg,8,Negative,8,Negative,0.7143
+20171220-084259-2.jpg,8,Negative,8,Negative,0.73272
+20171220-084403-2.jpg,8,Negative,8,Negative,0.72868
+20171220-084412-2.jpg,8,Negative,8,Negative,0.70956
+20171220-084433-2.jpg,8,Negative,8,Negative,0.71968
+20171220-084443-2.jpg,8,Negative,8,Negative,0.70186
+20171220-084505-2.jpg,8,Negative,8,Negative,0.74035
+20171220-084515-2.jpg,8,Negative,8,Negative,0.73215
+20171220-084545-3.jpg,8,Negative,8,Negative,0.71431
+20171220-084554-2.jpg,8,Negative,8,Negative,0.71361
+20171220-084624-2.jpg,8,Negative,8,Negative,0.73219
+20171220-084647-2.jpg,8,Negative,8,Negative,0.71007
+20171220-084727-2.jpg,8,Negative,8,Negative,0.71534
+20171220-084751-3.jpg,8,Negative,8,Negative,0.71294
+20171220-084816-3.jpg,8,Negative,8,Negative,0.69674
+20171220-084920-2.jpg,8,Negative,8,Negative,0.65795
+20171220-084937-3.jpg,8,Negative,8,Negative,0.7668
+20171220-085003-2.jpg,8,Negative,8,Negative,0.74242
+20171220-085013-3.jpg,8,Negative,8,Negative,0.69722
+20171220-085014-3.jpg,8,Negative,8,Negative,0.44376
+20171220-085015-3.jpg,8,Negative,8,Negative,0.72903
+20171220-085110-3.jpg,8,Negative,8,Negative,0.46748
+20171220-085146-3.jpg,8,Negative,7,Snake weed,0.96413
+20171220-085211-2.jpg,8,Negative,8,Negative,0.59445
+20171220-085256-2.jpg,8,Negative,8,Negative,0.77374
+20171220-085315-3.jpg,8,Negative,8,Negative,0.74802
+20171220-085334-2.jpg,8,Negative,8,Negative,0.69698
+20171220-090147-2.jpg,8,Negative,8,Negative,0.76754
+20171220-090154-3.jpg,8,Negative,8,Negative,0.73714
+20171220-090336-2.jpg,8,Negative,8,Negative,0.33923
+20171220-090345-2.jpg,8,Negative,6,Siam weed,0.84373
+20171220-090520-2.jpg,8,Negative,8,Negative,0.7079
+20171220-090546-3.jpg,8,Negative,8,Negative,0.74135
+20171220-090621-2.jpg,8,Negative,8,Negative,0.75424
+20171220-090752-2.jpg,8,Negative,8,Negative,0.72651
+20171220-090832-2.jpg,8,Negative,8,Negative,0.80103
+20171220-090841-2.jpg,8,Negative,8,Negative,0.71624
+20171220-090906-2.jpg,8,Negative,8,Negative,0.7184
+20171220-091052-2.jpg,8,Negative,5,Rubber vine,0.6196
+20171220-091117-2.jpg,8,Negative,8,Negative,0.71875
+20171220-091144-2.jpg,8,Negative,8,Negative,0.67353
+20171220-091239-2.jpg,8,Negative,8,Negative,0.70284
+20171220-091406-2.jpg,8,Negative,8,Negative,0.7442
+20171220-091414-2.jpg,8,Negative,8,Negative,0.71903
+20171220-091423-3.jpg,8,Negative,8,Negative,0.69311
+20171220-091521-3.jpg,8,Negative,8,Negative,0.78421
+20171220-091647-3.jpg,8,Negative,8,Negative,0.77581
+20171220-091652-3.jpg,8,Negative,5,Rubber vine,0.47383
+20171220-091740-3.jpg,8,Negative,8,Negative,0.68412
+20171220-091804-3.jpg,8,Negative,8,Negative,0.70758
+20171220-091831-3.jpg,8,Negative,8,Negative,0.69303
+20171220-091854-2.jpg,8,Negative,8,Negative,0.71246
+20171220-091952-2.jpg,8,Negative,5,Rubber vine,0.58522
+20171220-092008-2.jpg,8,Negative,5,Rubber vine,0.89041
+20171220-092016-2.jpg,8,Negative,8,Negative,0.70666
+20171220-092024-2.jpg,8,Negative,8,Negative,0.74157
+20171220-092033-2.jpg,8,Negative,8,Negative,0.72945
+20171220-092044-2.jpg,8,Negative,8,Negative,0.74907
+20171220-092109-2.jpg,8,Negative,8,Negative,0.72304
+20171220-092129-3.jpg,8,Negative,8,Negative,0.72793
+20171220-092130-2.jpg,8,Negative,8,Negative,0.74852
+20171220-092221-2.jpg,8,Negative,8,Negative,0.72414
+20171220-092318-3.jpg,8,Negative,8,Negative,0.73165
+20171220-092341-2.jpg,8,Negative,8,Negative,0.70284
+20171220-092404-3.jpg,8,Negative,8,Negative,0.76324
+20171220-092604-3.jpg,8,Negative,8,Negative,0.71865
+20171220-092615-3.jpg,8,Negative,8,Negative,0.69825
+20171220-092711-2.jpg,8,Negative,8,Negative,0.7248
+20171220-092732-2.jpg,8,Negative,8,Negative,0.75172
+20171220-092914-2.jpg,8,Negative,8,Negative,0.70438
+20171220-092922-2.jpg,8,Negative,8,Negative,0.73691
+20171220-092945-2.jpg,8,Negative,8,Negative,0.73854
+20171220-092949-3.jpg,8,Negative,8,Negative,0.71682
+20171220-092954-2.jpg,8,Negative,8,Negative,0.73081
+20171220-093113-2.jpg,8,Negative,8,Negative,0.72243
+20171220-093122-3.jpg,8,Negative,8,Negative,0.73645
+20171220-093221-3.jpg,8,Negative,8,Negative,0.75977
+20171220-093257-3.jpg,8,Negative,8,Negative,0.69656
+20171220-093311-2.jpg,8,Negative,8,Negative,0.56939
+20171220-093326-3.jpg,8,Negative,8,Negative,0.70684
+20171220-093337-3.jpg,8,Negative,8,Negative,0.71676
+20171220-093439-2.jpg,8,Negative,8,Negative,0.70502
+20171220-093457-3.jpg,8,Negative,8,Negative,0.68762
+20171220-093525-2.jpg,8,Negative,8,Negative,0.74145
+20171220-093606-2.jpg,8,Negative,8,Negative,0.77464
+20171220-094547-2.jpg,8,Negative,8,Negative,0.73158
+20171220-094608-1.jpg,8,Negative,8,Negative,0.71638
+20171220-094611-2.jpg,8,Negative,8,Negative,0.70491
+20171220-094750-1.jpg,8,Negative,8,Negative,0.711
+20171220-094800-1.jpg,8,Negative,8,Negative,0.71625
+20171220-094848-2.jpg,8,Negative,8,Negative,0.65291
+20171220-094856-2.jpg,8,Negative,8,Negative,0.7542
+20171220-094926-2.jpg,8,Negative,8,Negative,0.65216
+20171220-094939-2.jpg,8,Negative,8,Negative,0.76026
+20171220-095054-1.jpg,8,Negative,8,Negative,0.73061
+20171220-095127-2.jpg,8,Negative,8,Negative,0.75541
+20171220-095147-2.jpg,8,Negative,8,Negative,0.67556
+20171220-095206-2.jpg,8,Negative,8,Negative,0.78385
+20171220-095214-2.jpg,8,Negative,8,Negative,0.77449
+20171220-095227-1.jpg,8,Negative,8,Negative,0.77105
+20171220-095305-2.jpg,8,Negative,8,Negative,0.73149
+20171220-095316-1.jpg,8,Negative,8,Negative,0.72613
+20171220-095341-2.jpg,8,Negative,8,Negative,0.68943
+20171220-095402-2.jpg,8,Negative,8,Negative,0.74579
+20171220-095405-1.jpg,8,Negative,8,Negative,0.74093
+20171220-095408-2.jpg,8,Negative,8,Negative,0.64633
+20171220-095456-2.jpg,8,Negative,8,Negative,0.75949
+20171220-095558-2.jpg,8,Negative,8,Negative,0.73674
+20171220-100117-2.jpg,8,Negative,8,Negative,0.44673
+20171220-100147-2.jpg,8,Negative,8,Negative,0.70065
+20171220-100239-2.jpg,8,Negative,8,Negative,0.71317
+20171220-100252-2.jpg,8,Negative,8,Negative,0.75192
+20171220-100258-1.jpg,8,Negative,8,Negative,0.71819
+20171220-100351-2.jpg,8,Negative,8,Negative,0.71614
+20171220-100359-2.jpg,8,Negative,8,Negative,0.72106
+20171220-100405-1.jpg,8,Negative,8,Negative,0.72869
+20171220-100435-2.jpg,8,Negative,8,Negative,0.72424
+20171220-100443-2.jpg,8,Negative,8,Negative,0.69426
+20171220-100527-1.jpg,8,Negative,8,Negative,0.73985
+20171220-100700-2.jpg,8,Negative,5,Rubber vine,0.39886
+20171220-100853-1.jpg,8,Negative,8,Negative,0.7221
+20171220-100855-2.jpg,8,Negative,8,Negative,0.67731
+20171220-100924-2.jpg,8,Negative,8,Negative,0.73771
+20171220-101301-2.jpg,8,Negative,8,Negative,0.71838
+20171220-101311-2.jpg,8,Negative,8,Negative,0.72933
+20171220-101346-1.jpg,8,Negative,8,Negative,0.7176
+20171220-101529-1.jpg,8,Negative,8,Negative,0.72688
+20171220-101540-2.jpg,8,Negative,8,Negative,0.72543
+20171220-101546-1.jpg,8,Negative,8,Negative,0.72802
+20171220-101617-1.jpg,8,Negative,8,Negative,0.72194
+20171220-101629-1.jpg,8,Negative,8,Negative,0.71334
+20171220-101647-2.jpg,8,Negative,8,Negative,0.72678
+20171220-101652-1.jpg,8,Negative,8,Negative,0.70353
+20171220-101709-1.jpg,8,Negative,8,Negative,0.74928
+20171220-101710-1.jpg,8,Negative,8,Negative,0.73906
+20171220-101919-2.jpg,8,Negative,8,Negative,0.7174
+20180105-091456-3.jpg,8,Negative,8,Negative,0.73564
+20180105-091502-2.jpg,8,Negative,8,Negative,0.76527
+20180105-091508-3.jpg,8,Negative,8,Negative,0.73709
+20180105-091514-2.jpg,8,Negative,8,Negative,0.77058
+20180105-091522-3.jpg,8,Negative,8,Negative,0.76086
+20180105-091545-2.jpg,8,Negative,8,Negative,0.71313
+20180105-091636-2.jpg,8,Negative,8,Negative,0.75397
+20180105-091800-3.jpg,8,Negative,8,Negative,0.72734
+20180105-091820-3.jpg,8,Negative,8,Negative,0.73852
+20180105-091855-2.jpg,8,Negative,8,Negative,0.75907
+20180105-092116-3.jpg,8,Negative,8,Negative,0.74493
+20180105-092119-3.jpg,8,Negative,8,Negative,0.7174
+20180105-092143-2.jpg,8,Negative,8,Negative,0.71771
+20180105-092218-2.jpg,8,Negative,8,Negative,0.77235
+20180105-092347-3.jpg,8,Negative,8,Negative,0.71295
+20180105-092421-3.jpg,8,Negative,8,Negative,0.75202
+20180105-092426-2.jpg,8,Negative,8,Negative,0.75948
+20180105-092442-2.jpg,8,Negative,8,Negative,0.76367
+20180105-092538-2.jpg,8,Negative,8,Negative,0.73599
+20180105-092555-2.jpg,8,Negative,6,Siam weed,0.49574
+20180105-092623-3.jpg,8,Negative,8,Negative,0.68702
+20180105-092637-2.jpg,8,Negative,8,Negative,0.73901
+20180105-092651-2.jpg,8,Negative,8,Negative,0.7184
+20180105-092702-3.jpg,8,Negative,8,Negative,0.67821
+20180105-092734-3.jpg,8,Negative,8,Negative,0.73795
+20180105-092741-2.jpg,8,Negative,8,Negative,0.69714
+20180105-092757-2.jpg,8,Negative,8,Negative,0.68121
+20180105-092757-3.jpg,8,Negative,8,Negative,0.73249
+20180105-093058-2.jpg,8,Negative,8,Negative,0.71692
+20180105-093156-2.jpg,8,Negative,8,Negative,0.65035
+20180105-093252-2.jpg,8,Negative,8,Negative,0.73571
+20180105-093325-2.jpg,8,Negative,8,Negative,0.70016
+20180105-093450-2.jpg,8,Negative,8,Negative,0.73858
+20180105-093523-2.jpg,8,Negative,8,Negative,0.75344
+20180105-093523-3.jpg,8,Negative,8,Negative,0.71046
+20180105-093533-3.jpg,8,Negative,8,Negative,0.74148
+20180105-093545-2.jpg,8,Negative,8,Negative,0.73541
+20180105-093625-3.jpg,8,Negative,8,Negative,0.7297
+20180105-093716-2.jpg,8,Negative,8,Negative,0.71281
+20180105-093725-3.jpg,8,Negative,8,Negative,0.76759
+20180105-093740-2.jpg,8,Negative,8,Negative,0.74562
+20180105-093747-2.jpg,8,Negative,8,Negative,0.70562
+20180105-093803-2.jpg,8,Negative,8,Negative,0.7267
+20180105-093818-3.jpg,8,Negative,8,Negative,0.73525
+20180105-093850-3.jpg,8,Negative,8,Negative,0.70134
+20180105-094049-3.jpg,8,Negative,8,Negative,0.74808
+20180105-094101-3.jpg,8,Negative,8,Negative,0.74456
+20180105-094300-3.jpg,8,Negative,8,Negative,0.71777
+20180105-094814-2.jpg,8,Negative,8,Negative,0.74219
+20180105-094905-3.jpg,8,Negative,8,Negative,0.75543
+20180105-094918-2.jpg,8,Negative,8,Negative,0.77622
+20180105-094925-2.jpg,8,Negative,8,Negative,0.7423
+20180105-094941-2.jpg,8,Negative,8,Negative,0.70057
+20180105-094942-3.jpg,8,Negative,8,Negative,0.71414
+20180105-094951-2.jpg,8,Negative,8,Negative,0.74485
+20180105-095047-3.jpg,8,Negative,8,Negative,0.7467
+20180105-095059-2.jpg,8,Negative,8,Negative,0.74241
+20180105-095157-2.jpg,8,Negative,8,Negative,0.74577
+20180105-095205-2.jpg,8,Negative,8,Negative,0.74243
+20180105-095219-2.jpg,8,Negative,8,Negative,0.74458
+20180105-095349-2.jpg,8,Negative,8,Negative,0.71907
+20180105-095443-2.jpg,8,Negative,8,Negative,0.73999
+20180105-095527-2.jpg,8,Negative,8,Negative,0.72915
+20180105-095544-2.jpg,8,Negative,8,Negative,0.75131
+20180105-095558-2.jpg,8,Negative,8,Negative,0.71445
+20180105-095605-2.jpg,8,Negative,8,Negative,0.76575
+20180105-095611-3.jpg,8,Negative,8,Negative,0.76242
+20180105-095628-2.jpg,8,Negative,8,Negative,0.76741
+20180105-095658-2.jpg,8,Negative,8,Negative,0.75352
+20180105-095757-2.jpg,8,Negative,8,Negative,0.74951
+20180105-095816-3.jpg,8,Negative,8,Negative,0.7046
+20180105-095846-2.jpg,8,Negative,8,Negative,0.76137
+20180105-095915-2.jpg,8,Negative,8,Negative,0.7348
+20180105-095943-2.jpg,8,Negative,8,Negative,0.73578
+20180105-100017-3.jpg,8,Negative,8,Negative,0.74035
+20180105-100047-2.jpg,8,Negative,8,Negative,0.73731
+20180105-100100-2.jpg,8,Negative,8,Negative,0.7244
+20180105-100109-2.jpg,8,Negative,8,Negative,0.7308
+20180105-100155-2.jpg,8,Negative,8,Negative,0.71871
+20180105-100214-2.jpg,8,Negative,8,Negative,0.75147
+20180105-100246-2.jpg,8,Negative,8,Negative,0.74499
+20180105-100429-2.jpg,8,Negative,8,Negative,0.6694
+20180105-100512-2.jpg,8,Negative,8,Negative,0.72034
+20180105-100538-2.jpg,8,Negative,8,Negative,0.72852
+20180105-100658-3.jpg,8,Negative,8,Negative,0.74728
+20180105-100749-3.jpg,8,Negative,8,Negative,0.73265
+20180105-100754-2.jpg,8,Negative,8,Negative,0.70951
+20180105-100858-3.jpg,8,Negative,8,Negative,0.72882
+20180105-100906-2.jpg,8,Negative,8,Negative,0.71351
+20180105-101032-3.jpg,8,Negative,8,Negative,0.74237
+20180105-101202-2.jpg,8,Negative,8,Negative,0.71918
+20180105-101224-2.jpg,8,Negative,8,Negative,0.75584
+20180105-101232-2.jpg,8,Negative,8,Negative,0.75924
+20180105-101248-2.jpg,8,Negative,8,Negative,0.75377
+20180105-101256-2.jpg,8,Negative,8,Negative,0.73971
+20180105-101313-2.jpg,8,Negative,8,Negative,0.61869
+20180105-101341-2.jpg,8,Negative,8,Negative,0.72381
+20180105-101350-2.jpg,8,Negative,8,Negative,0.75035
+20180105-101455-2.jpg,8,Negative,8,Negative,0.7339
+20180105-101610-2.jpg,8,Negative,8,Negative,0.73326
+20180105-101633-2.jpg,8,Negative,8,Negative,0.73581
+20180105-101700-2.jpg,8,Negative,8,Negative,0.72677
+20180105-101708-2.jpg,8,Negative,8,Negative,0.667
+20180105-101728-2.jpg,8,Negative,8,Negative,0.72502
+20180105-101736-2.jpg,8,Negative,8,Negative,0.75702
+20180105-101744-2.jpg,8,Negative,8,Negative,0.73023
+20180105-101758-2.jpg,8,Negative,8,Negative,0.68833
+20180105-101817-2.jpg,8,Negative,8,Negative,0.72818
+20180105-101832-2.jpg,8,Negative,8,Negative,0.72884
+20180105-101904-2.jpg,8,Negative,8,Negative,0.65632
+20180105-101955-2.jpg,8,Negative,8,Negative,0.7056
+20180105-102024-2.jpg,8,Negative,8,Negative,0.77971
+20180105-102115-2.jpg,8,Negative,8,Negative,0.7429
+20180105-102302-1.jpg,8,Negative,8,Negative,0.75932
+20180105-102319-1.jpg,8,Negative,8,Negative,0.73966
+20180105-102339-1.jpg,8,Negative,8,Negative,0.72886
+20180105-103706-2.jpg,8,Negative,8,Negative,0.75145
+20180105-104428-1.jpg,8,Negative,8,Negative,0.65736
+20180109-065853-2.jpg,8,Negative,8,Negative,0.70148
+20180109-070000-1.jpg,8,Negative,8,Negative,0.73418
+20180109-070000-2.jpg,8,Negative,8,Negative,0.72414
+20180109-070059-2.jpg,8,Negative,8,Negative,0.68286
+20180109-070118-2.jpg,8,Negative,8,Negative,0.72323
+20180109-070124-1.jpg,8,Negative,8,Negative,0.71671
+20180109-070154-2.jpg,8,Negative,8,Negative,0.6782
+20180109-070211-1.jpg,8,Negative,8,Negative,0.76064
+20180109-070732-1.jpg,8,Negative,8,Negative,0.69479
+20180109-070826-2.jpg,8,Negative,8,Negative,0.71982
+20180109-070837-1.jpg,8,Negative,8,Negative,0.72047
+20180109-070909-1.jpg,8,Negative,8,Negative,0.70358
+20180109-070954-2.jpg,8,Negative,6,Siam weed,0.85481
+20180109-071004-2.jpg,8,Negative,8,Negative,0.64393
+20180109-071048-2.jpg,8,Negative,8,Negative,0.6761
+20180109-071157-2.jpg,8,Negative,8,Negative,0.72641
+20180109-071214-2.jpg,8,Negative,8,Negative,0.68759
+20180109-071220-1.jpg,8,Negative,8,Negative,0.77963
+20180109-071333-2.jpg,8,Negative,8,Negative,0.66313
+20180109-071343-1.jpg,8,Negative,8,Negative,0.71572
+20180109-071437-2.jpg,8,Negative,8,Negative,0.73152
+20180109-071546-1.jpg,8,Negative,8,Negative,0.68248
+20180109-071546-2.jpg,8,Negative,8,Negative,0.7361
+20180109-071557-1.jpg,8,Negative,8,Negative,0.71416
+20180109-071627-2.jpg,8,Negative,8,Negative,0.73424
+20180109-071643-2.jpg,8,Negative,8,Negative,0.72563
+20180109-071651-2.jpg,8,Negative,8,Negative,0.67476
+20180109-071708-1.jpg,8,Negative,8,Negative,0.69878
+20180109-071804-1.jpg,8,Negative,8,Negative,0.75022
+20180109-071845-1.jpg,8,Negative,8,Negative,0.74013
+20180109-071910-1.jpg,8,Negative,8,Negative,0.68315
+20180109-071951-2.jpg,8,Negative,8,Negative,0.69395
+20180109-072219-2.jpg,8,Negative,8,Negative,0.69373
+20180109-072309-2.jpg,8,Negative,8,Negative,0.53481
+20180109-072327-1.jpg,8,Negative,8,Negative,0.70673
+20180109-072341-1.jpg,8,Negative,8,Negative,0.74055
+20180109-072402-1.jpg,8,Negative,8,Negative,0.7375
+20180109-072501-2.jpg,8,Negative,8,Negative,0.73147
+20180109-072527-2.jpg,8,Negative,8,Negative,0.63701
+20180109-072534-1.jpg,8,Negative,8,Negative,0.72672
+20180109-072554-2.jpg,8,Negative,8,Negative,0.72196
+20180109-072606-1.jpg,8,Negative,8,Negative,0.728
+20180109-072622-1.jpg,8,Negative,8,Negative,0.74342
+20180109-072632-1.jpg,8,Negative,8,Negative,0.75067
+20180109-072648-1.jpg,8,Negative,6,Siam weed,0.86257
+20180109-072740-2.jpg,8,Negative,8,Negative,0.69311
+20180109-072752-2.jpg,8,Negative,8,Negative,0.63757
+20180109-072803-1.jpg,8,Negative,8,Negative,0.74205
+20180109-072828-2.jpg,8,Negative,8,Negative,0.72248
+20180109-072834-1.jpg,8,Negative,8,Negative,0.75921
+20180109-072920-1.jpg,8,Negative,8,Negative,0.72571
+20180109-072959-1.jpg,8,Negative,8,Negative,0.78071
+20180109-073016-1.jpg,8,Negative,8,Negative,0.71994
+20180109-073024-2.jpg,8,Negative,8,Negative,0.73683
+20180109-073129-2.jpg,8,Negative,8,Negative,0.67081
+20180109-073133-1.jpg,8,Negative,8,Negative,0.65246
+20180109-073156-2.jpg,8,Negative,8,Negative,0.70931
+20180109-073223-1.jpg,8,Negative,8,Negative,0.74531
+20180109-073225-2.jpg,8,Negative,8,Negative,0.68019
+20180109-073235-2.jpg,8,Negative,8,Negative,0.73909
+20180109-073313-2.jpg,8,Negative,8,Negative,0.68162
+20180109-073400-2.jpg,8,Negative,8,Negative,0.7517
+20180109-073835-2.jpg,8,Negative,8,Negative,0.72698
+20180109-073844-2.jpg,8,Negative,8,Negative,0.76843
+20180109-073916-2.jpg,8,Negative,8,Negative,0.71625
+20180109-074022-1.jpg,8,Negative,8,Negative,0.7825
+20180109-074030-2.jpg,8,Negative,8,Negative,0.62193
+20180109-074039-1.jpg,8,Negative,8,Negative,0.75726
+20180109-074135-1.jpg,8,Negative,8,Negative,0.73413
+20180109-074156-2.jpg,8,Negative,8,Negative,0.7098
+20180109-074248-1.jpg,8,Negative,8,Negative,0.76299
+20180109-074258-2.jpg,8,Negative,8,Negative,0.70785
+20180109-074306-2.jpg,8,Negative,8,Negative,0.70807
+20180109-074349-2.jpg,8,Negative,8,Negative,0.70394
+20180109-074410-1.jpg,8,Negative,8,Negative,0.73048
+20180109-074440-1.jpg,8,Negative,8,Negative,0.75631
+20180109-074457-2.jpg,8,Negative,8,Negative,0.70379
+20180109-074539-2.jpg,8,Negative,8,Negative,0.67945
+20180109-074543-1.jpg,8,Negative,8,Negative,0.71406
+20180109-074604-1.jpg,8,Negative,8,Negative,0.73095
+20180109-074617-2.jpg,8,Negative,8,Negative,0.69139
+20180109-074740-1.jpg,8,Negative,8,Negative,0.64989
+20180109-074833-1.jpg,8,Negative,8,Negative,0.72899
+20180109-074841-2.jpg,8,Negative,8,Negative,0.70879
+20180109-074924-1.jpg,8,Negative,8,Negative,0.76923
+20180109-075105-1.jpg,8,Negative,8,Negative,0.71741
+20180109-075110-2.jpg,8,Negative,8,Negative,0.72226
+20180109-075157-1.jpg,8,Negative,8,Negative,0.74552
+20180109-075232-2.jpg,8,Negative,8,Negative,0.71248
+20180109-075237-1.jpg,8,Negative,8,Negative,0.75966
+20180109-075247-2.jpg,8,Negative,6,Siam weed,0.92041
+20180109-075319-2.jpg,8,Negative,8,Negative,0.71717
+20180109-075329-2.jpg,8,Negative,8,Negative,0.71858
+20180109-075337-2.jpg,8,Negative,8,Negative,0.74912
+20180109-075356-2.jpg,8,Negative,6,Siam weed,0.92882
+20180109-075430-2.jpg,8,Negative,8,Negative,0.73655
+20180109-075456-1.jpg,8,Negative,8,Negative,0.72641
+20180109-075509-2.jpg,8,Negative,8,Negative,0.75195
+20180109-075517-2.jpg,8,Negative,8,Negative,0.71798
+20180109-075655-2.jpg,8,Negative,8,Negative,0.76929
+20180109-075712-2.jpg,8,Negative,8,Negative,0.71535
+20180109-075720-2.jpg,8,Negative,8,Negative,0.69453
+20180109-075741-2.jpg,8,Negative,8,Negative,0.72944
+20180109-080016-1.jpg,8,Negative,8,Negative,0.74798
+20180109-080127-2.jpg,7,Snake weed,7,Snake weed,0.99905
+20180109-080141-1.jpg,8,Negative,8,Negative,0.73402
+20180109-080148-2.jpg,7,Snake weed,7,Snake weed,0.9925
+20180109-080158-1.jpg,8,Negative,8,Negative,0.74762
+20180109-080219-2.jpg,7,Snake weed,7,Snake weed,0.9968
+20180109-080311-1.jpg,8,Negative,8,Negative,0.74376
+20180109-080420-1.jpg,8,Negative,8,Negative,0.76309
+20180109-080518-2.jpg,8,Negative,8,Negative,0.7093
+20180109-080602-2.jpg,8,Negative,8,Negative,0.67925
+20180109-080610-2.jpg,8,Negative,8,Negative,0.69838
+20180109-080631-2.jpg,8,Negative,8,Negative,0.68051
+20180109-080736-2.jpg,8,Negative,8,Negative,0.72438
+20180109-085140-2.jpg,7,Snake weed,1,Lantana,0.86098
+20180109-085308-2.jpg,8,Negative,8,Negative,0.61179
+20180109-085325-2.jpg,8,Negative,8,Negative,0.35924
+20180109-085343-2.jpg,8,Negative,7,Snake weed,0.58671
+20180109-085410-2.jpg,8,Negative,8,Negative,0.77792
+20180109-085451-2.jpg,8,Negative,8,Negative,0.71805
+20180109-085504-1.jpg,8,Negative,8,Negative,0.67256
+20180109-085529-1.jpg,8,Negative,8,Negative,0.67111
+20180109-085534-2.jpg,8,Negative,8,Negative,0.707
+20180109-085739-1.jpg,8,Negative,8,Negative,0.69982
+20180109-085747-2.jpg,7,Snake weed,7,Snake weed,0.94297
+20180109-085840-1.jpg,8,Negative,8,Negative,0.79834
+20180109-085921-1.jpg,8,Negative,8,Negative,0.71321
+20180109-085932-1.jpg,8,Negative,8,Negative,0.6867
+20180109-085934-2.jpg,8,Negative,8,Negative,0.73211
+20180109-085942-2.jpg,8,Negative,8,Negative,0.73254
+20180109-090002-2.jpg,8,Negative,8,Negative,0.49033
+20180109-090103-1.jpg,8,Negative,8,Negative,0.71888
+20180109-090131-1.jpg,8,Negative,8,Negative,0.68601
+20180109-090154-1.jpg,8,Negative,8,Negative,0.52226
+20180109-090221-2.jpg,8,Negative,8,Negative,0.63854
+20180109-090240-2.jpg,8,Negative,8,Negative,0.55721
+20180109-090254-1.jpg,8,Negative,8,Negative,0.70789
+20180109-090307-2.jpg,8,Negative,8,Negative,0.61808
+20180109-090333-2.jpg,8,Negative,8,Negative,0.70259
+20180109-090342-1.jpg,8,Negative,8,Negative,0.6865
+20180109-090402-1.jpg,8,Negative,8,Negative,0.6099
+20180109-090426-1.jpg,8,Negative,8,Negative,0.72775
+20180109-090446-1.jpg,8,Negative,8,Negative,0.73412
+20180109-090509-2.jpg,8,Negative,8,Negative,0.71215
+20180109-090512-1.jpg,8,Negative,8,Negative,0.49344
+20180109-090517-2.jpg,8,Negative,8,Negative,0.75978
+20180109-090737-2.jpg,8,Negative,8,Negative,0.73974
+20180109-090745-2.jpg,8,Negative,8,Negative,0.73794
+20180109-090856-2.jpg,8,Negative,8,Negative,0.74369
+20180109-090914-2.jpg,8,Negative,8,Negative,0.75082
+20180109-090929-2.jpg,8,Negative,8,Negative,0.76628
+20180109-090944-1.jpg,8,Negative,8,Negative,0.73839
+20180109-090947-2.jpg,8,Negative,8,Negative,0.69632
+20180109-091058-2.jpg,8,Negative,8,Negative,0.6979
+20180109-091334-2.jpg,8,Negative,8,Negative,0.70185
+20180109-091353-2.jpg,8,Negative,8,Negative,0.70248
+20180109-091402-1.jpg,8,Negative,8,Negative,0.75143
+20180109-091440-1.jpg,8,Negative,8,Negative,0.70448
+20180109-091559-2.jpg,8,Negative,8,Negative,0.76073
+20180109-091640-1.jpg,8,Negative,8,Negative,0.72418
+20180109-091652-2.jpg,8,Negative,8,Negative,0.72246
+20180109-091719-2.jpg,8,Negative,8,Negative,0.74088
+20180109-091736-2.jpg,8,Negative,8,Negative,0.76809
+20180109-091748-2.jpg,8,Negative,8,Negative,0.74038
+20180109-091822-1.jpg,8,Negative,8,Negative,0.74873
+20180109-091900-2.jpg,8,Negative,7,Snake weed,0.44576
+20180109-091907-2.jpg,8,Negative,8,Negative,0.71976
+20180109-091927-2.jpg,8,Negative,8,Negative,0.81036
+20180109-091942-1.jpg,8,Negative,8,Negative,0.73309
+20180109-092016-2.jpg,7,Snake weed,7,Snake weed,0.95952
+20180109-092025-1.jpg,8,Negative,8,Negative,0.79443
+20180109-092052-1.jpg,8,Negative,8,Negative,0.74654
+20180109-092108-2.jpg,7,Snake weed,7,Snake weed,0.95641
+20180109-092118-1.jpg,8,Negative,8,Negative,0.75112
+20180109-092137-2.jpg,7,Snake weed,7,Snake weed,0.95002
+20180109-092212-2.jpg,8,Negative,8,Negative,0.71783
+20180109-092237-1.jpg,8,Negative,0,Chinee apple,0.56084
+20180109-092305-2.jpg,8,Negative,8,Negative,0.72881
+20180109-092317-1.jpg,8,Negative,8,Negative,0.70674
+20180109-092341-2.jpg,8,Negative,8,Negative,0.695
+20180109-092355-2.jpg,8,Negative,7,Snake weed,0.87477
+20180109-092523-2.jpg,8,Negative,8,Negative,0.63918
+20180109-094509-2.jpg,8,Negative,8,Negative,0.69608
+20180109-094515-2.jpg,7,Snake weed,0,Chinee apple,0.57358
+20180109-094616-1.jpg,8,Negative,8,Negative,0.70686
+20180109-094621-2.jpg,8,Negative,8,Negative,0.72489
+20180109-094641-1.jpg,8,Negative,8,Negative,0.6886
+20180109-094707-1.jpg,8,Negative,8,Negative,0.74271
+20180109-094738-2.jpg,8,Negative,8,Negative,0.7044
+20180109-094914-2.jpg,8,Negative,8,Negative,0.74278
+20180109-094956-2.jpg,8,Negative,8,Negative,0.70567
+20180109-095059-1.jpg,8,Negative,8,Negative,0.70739
+20180109-095059-2.jpg,8,Negative,8,Negative,0.74779
+20180109-095124-1.jpg,8,Negative,8,Negative,0.72103
+20180109-095127-2.jpg,8,Negative,8,Negative,0.74357
+20180109-095152-2.jpg,8,Negative,8,Negative,0.74505
+20180109-095245-1.jpg,8,Negative,8,Negative,0.65701
+20180109-095253-1.jpg,8,Negative,8,Negative,0.71437
+20180109-095254-2.jpg,8,Negative,8,Negative,0.69024
+20180109-095302-2.jpg,8,Negative,8,Negative,0.72981
+20180109-095357-1.jpg,8,Negative,8,Negative,0.71588
+20180109-095412-2.jpg,8,Negative,8,Negative,0.69718
+20180109-095445-2.jpg,8,Negative,8,Negative,0.69463
+20180109-095505-2.jpg,8,Negative,8,Negative,0.75364
+20180109-095605-1.jpg,8,Negative,8,Negative,0.74582
+20180109-095621-1.jpg,8,Negative,8,Negative,0.70846
+20180109-095749-2.jpg,8,Negative,8,Negative,0.67998
+20180109-095819-2.jpg,8,Negative,8,Negative,0.69266
+20180109-095820-2.jpg,8,Negative,8,Negative,0.65215
+20180109-095830-2.jpg,8,Negative,8,Negative,0.61142
+20180109-095906-1.jpg,8,Negative,8,Negative,0.72001
+20180109-095921-2.jpg,8,Negative,8,Negative,0.7304
+20180109-100000-2.jpg,8,Negative,8,Negative,0.7287
+20180109-100010-2.jpg,8,Negative,8,Negative,0.72619
+20180109-100113-1.jpg,8,Negative,8,Negative,0.71801
+20180109-100225-2.jpg,8,Negative,8,Negative,0.68675
+20180109-100232-1.jpg,8,Negative,8,Negative,0.71249
+20180109-100329-2.jpg,8,Negative,8,Negative,0.37784
+20180109-100338-2.jpg,8,Negative,8,Negative,0.76326
+20180109-100348-2.jpg,8,Negative,8,Negative,0.72837
+20180109-100428-2.jpg,8,Negative,8,Negative,0.64278
+20180109-100526-1.jpg,8,Negative,8,Negative,0.71928
+20180109-100555-1.jpg,8,Negative,8,Negative,0.73486
+20180109-100617-1.jpg,8,Negative,8,Negative,0.74933
+20180109-100740-2.jpg,8,Negative,8,Negative,0.70122
+20180109-100752-1.jpg,8,Negative,8,Negative,0.74727
+20180109-100843-1.jpg,8,Negative,8,Negative,0.71441
+20180109-101007-2.jpg,8,Negative,8,Negative,0.75636
+20180109-101017-1.jpg,8,Negative,8,Negative,0.72511
+20180109-101046-2.jpg,8,Negative,8,Negative,0.71351
+20180109-101049-1.jpg,8,Negative,8,Negative,0.73822
+20180109-101131-2.jpg,8,Negative,8,Negative,0.71297
+20180109-101155-1.jpg,8,Negative,8,Negative,0.7295
+20180109-101208-2.jpg,8,Negative,8,Negative,0.67934
+20180109-101209-2.jpg,8,Negative,8,Negative,0.64604
+20180109-101235-1.jpg,8,Negative,8,Negative,0.73187
+20180109-101329-1.jpg,8,Negative,8,Negative,0.74504
+20180109-101333-2.jpg,8,Negative,8,Negative,0.69441
+20180109-101342-2.jpg,8,Negative,8,Negative,0.73888
+20180109-101522-1.jpg,8,Negative,8,Negative,0.70119
+20180109-101525-2.jpg,8,Negative,8,Negative,0.67803
+20180109-101542-2.jpg,8,Negative,8,Negative,0.74005
+20180109-101549-1.jpg,8,Negative,8,Negative,0.74009
+20180109-102800-2.jpg,8,Negative,8,Negative,0.74427
+20180109-102825-2.jpg,8,Negative,8,Negative,0.69044
+20180109-102917-1.jpg,8,Negative,8,Negative,0.71067
+20180109-102924-2.jpg,8,Negative,8,Negative,0.66248
+20180109-102925-2.jpg,8,Negative,8,Negative,0.63149
+20180109-102940-2.jpg,8,Negative,8,Negative,0.71014
+20180109-102947-1.jpg,8,Negative,8,Negative,0.73353
+20180109-103020-2.jpg,8,Negative,8,Negative,0.62648
+20180109-103036-2.jpg,8,Negative,8,Negative,0.67399
+20180109-103247-2.jpg,8,Negative,8,Negative,0.69153
+20180109-103257-2.jpg,8,Negative,8,Negative,0.71394
+20180109-103331-2.jpg,8,Negative,8,Negative,0.6977
+20180109-103333-1.jpg,8,Negative,8,Negative,0.6992
+20180109-103343-1.jpg,8,Negative,8,Negative,0.72844
+20180109-103404-1.jpg,8,Negative,8,Negative,0.57909
+20180109-103416-2.jpg,8,Negative,8,Negative,0.703
+20180109-103423-1.jpg,8,Negative,8,Negative,0.6829
+20180109-103437-1.jpg,8,Negative,8,Negative,0.7203
+20180109-103445-1.jpg,8,Negative,8,Negative,0.69023
+20180109-103502-2.jpg,8,Negative,8,Negative,0.68418
+20180109-103511-2.jpg,8,Negative,8,Negative,0.68525
+20180109-103524-1.jpg,8,Negative,4,Prickly acacia,0.46346
+20180109-103607-2.jpg,8,Negative,8,Negative,0.58884
+20180109-103614-2.jpg,8,Negative,8,Negative,0.67368
+20180109-103722-2.jpg,8,Negative,8,Negative,0.69665
+20180109-103723-1.jpg,8,Negative,8,Negative,0.67487
+20180109-103734-1.jpg,8,Negative,8,Negative,0.75507
+20180109-103853-1.jpg,8,Negative,8,Negative,0.71356
+20180109-103928-2.jpg,8,Negative,8,Negative,0.71387
+20180109-104116-2.jpg,8,Negative,8,Negative,0.54725
+20180109-104151-2.jpg,8,Negative,8,Negative,0.74541
+20180109-104202-1.jpg,8,Negative,8,Negative,0.70963
+20180109-104228-2.jpg,8,Negative,8,Negative,0.71939
+20180109-104231-1.jpg,8,Negative,8,Negative,0.66721
+20180109-104251-1.jpg,8,Negative,8,Negative,0.71132
+20180109-104318-1.jpg,8,Negative,8,Negative,0.6838
+20180109-104342-2.jpg,8,Negative,8,Negative,0.68422
+20180109-104345-1.jpg,8,Negative,8,Negative,0.70333
+20180109-104351-2.jpg,8,Negative,8,Negative,0.73139
+20180109-104402-1.jpg,8,Negative,8,Negative,0.71516
+20180109-104408-2.jpg,8,Negative,8,Negative,0.77353
+20180109-104423-1.jpg,8,Negative,8,Negative,0.7027
+20180109-104433-1.jpg,8,Negative,8,Negative,0.71173
+20180109-104513-2.jpg,8,Negative,8,Negative,0.75493
+20180109-104520-1.jpg,8,Negative,8,Negative,0.65994
+20180109-104616-2.jpg,8,Negative,8,Negative,0.73257
+20180109-104623-2.jpg,8,Negative,8,Negative,0.72718
+20180109-104645-2.jpg,8,Negative,8,Negative,0.7046
+20180109-104647-1.jpg,8,Negative,8,Negative,0.69837
+20180109-104802-1.jpg,8,Negative,8,Negative,0.71429
+20180109-105126-2.jpg,8,Negative,8,Negative,0.70275
+20180109-105430-1.jpg,8,Negative,8,Negative,0.7536
+20180109-105441-1.jpg,8,Negative,8,Negative,0.73317
+20180109-105500-1.jpg,8,Negative,8,Negative,0.72435
+20180109-105705-2.jpg,8,Negative,8,Negative,0.7425
+20180109-105731-2.jpg,8,Negative,8,Negative,0.69804
+20180109-105756-2.jpg,8,Negative,8,Negative,0.70777
+20180109-105803-1.jpg,8,Negative,8,Negative,0.71617
+20180109-105824-1.jpg,8,Negative,8,Negative,0.72851
+20180109-105842-1.jpg,8,Negative,8,Negative,0.71357
+20180109-105847-2.jpg,8,Negative,8,Negative,0.67987
+20180109-110013-2.jpg,8,Negative,8,Negative,0.74015
+20180109-110111-2.jpg,8,Negative,8,Negative,0.7054
+20180109-110120-2.jpg,8,Negative,8,Negative,0.74205
+20180109-110142-1.jpg,8,Negative,8,Negative,0.7394
+20180109-110155-1.jpg,8,Negative,8,Negative,0.74496
+20180112-070129-2.jpg,8,Negative,0,Chinee apple,0.58679
+20180112-070149-2.jpg,8,Negative,8,Negative,0.72645
+20180112-070302-2.jpg,8,Negative,8,Negative,0.69696
+20180112-070412-2.jpg,8,Negative,8,Negative,0.70314
+20180112-070545-2.jpg,8,Negative,8,Negative,0.75289
+20180112-070631-2.jpg,8,Negative,8,Negative,0.71751
+20180112-070658-2.jpg,8,Negative,8,Negative,0.73276
+20180112-070742-2.jpg,8,Negative,8,Negative,0.72134
+20180112-070805-2.jpg,8,Negative,8,Negative,0.71678
+20180112-070944-2.jpg,8,Negative,8,Negative,0.74461
+20180112-071008-2.jpg,8,Negative,8,Negative,0.4424
+20180112-071307-2.jpg,8,Negative,8,Negative,0.70936
+20180112-071336-2.jpg,8,Negative,8,Negative,0.68681
+20180112-071355-2.jpg,8,Negative,8,Negative,0.73725
+20180112-071404-2.jpg,8,Negative,8,Negative,0.71087
+20180112-071420-2.jpg,8,Negative,8,Negative,0.72596
+20180112-071421-2.jpg,8,Negative,8,Negative,0.69789
+20180112-071634-2.jpg,8,Negative,8,Negative,0.7513
+20180112-071700-2.jpg,8,Negative,8,Negative,0.71693
+20180112-071740-1.jpg,8,Negative,8,Negative,0.70021
+20180112-071827-2.jpg,8,Negative,8,Negative,0.68334
+20180112-071846-1.jpg,8,Negative,8,Negative,0.71376
+20180112-071911-2.jpg,8,Negative,8,Negative,0.71003
+20180112-071913-2.jpg,8,Negative,8,Negative,0.73811
+20180112-071938-1.jpg,8,Negative,8,Negative,0.67428
+20180112-071949-1.jpg,8,Negative,8,Negative,0.71339
+20180112-071959-1.jpg,8,Negative,8,Negative,0.70303
+20180112-072021-2.jpg,8,Negative,8,Negative,0.69948
+20180112-072148-2.jpg,8,Negative,8,Negative,0.74548
+20180112-072203-1.jpg,8,Negative,8,Negative,0.73031
+20180112-072238-1.jpg,8,Negative,8,Negative,0.72888
+20180112-072402-1.jpg,8,Negative,8,Negative,0.70929
+20180112-072412-2.jpg,8,Negative,8,Negative,0.75211
+20180112-072500-1.jpg,8,Negative,8,Negative,0.72679
+20180112-072511-1.jpg,8,Negative,8,Negative,0.7297
+20180112-072541-2.jpg,8,Negative,8,Negative,0.71093
+20180112-072547-1.jpg,8,Negative,8,Negative,0.76548
+20180112-072559-2.jpg,8,Negative,8,Negative,0.75828
+20180112-072608-2.jpg,8,Negative,8,Negative,0.72595
+20180112-072618-2.jpg,8,Negative,8,Negative,0.76983
+20180112-072647-2.jpg,8,Negative,8,Negative,0.73548
+20180112-072742-1.jpg,8,Negative,8,Negative,0.74859
+20180112-072806-1.jpg,8,Negative,8,Negative,0.69844
+20180112-072919-1.jpg,8,Negative,8,Negative,0.67727
+20180112-073045-1.jpg,8,Negative,8,Negative,0.69775
+20180112-073106-1.jpg,8,Negative,8,Negative,0.72952
+20180112-073139-1.jpg,8,Negative,8,Negative,0.64863
+20180112-073147-2.jpg,8,Negative,8,Negative,0.72551
+20180112-073200-1.jpg,8,Negative,8,Negative,0.71364
+20180112-073212-1.jpg,8,Negative,8,Negative,0.70052
+20180112-073214-2.jpg,8,Negative,8,Negative,0.72231
+20180112-073233-2.jpg,8,Negative,8,Negative,0.72895
+20180112-073258-1.jpg,8,Negative,8,Negative,0.73104
+20180112-073312-1.jpg,8,Negative,8,Negative,0.71245
+20180112-073335-1.jpg,8,Negative,8,Negative,0.73496
+20180112-073426-1.jpg,8,Negative,8,Negative,0.67272
+20180112-073452-2.jpg,8,Negative,8,Negative,0.72056
+20180112-073501-1.jpg,8,Negative,8,Negative,0.78281
+20180112-073511-2.jpg,8,Negative,8,Negative,0.63354
+20180112-073607-1.jpg,8,Negative,8,Negative,0.52381
+20180112-073712-1.jpg,8,Negative,8,Negative,0.75413
+20180112-073746-1.jpg,8,Negative,8,Negative,0.77401
+20180112-073804-1.jpg,8,Negative,8,Negative,0.68293
+20180112-074059-1.jpg,8,Negative,8,Negative,0.71159
+20180112-074109-1.jpg,8,Negative,8,Negative,0.75714
+20180112-074135-1.jpg,8,Negative,8,Negative,0.6175
+20180112-074345-1.jpg,8,Negative,8,Negative,0.34697
+20180112-074411-1.jpg,8,Negative,8,Negative,0.69558
+20180112-074444-2.jpg,8,Negative,8,Negative,0.73938
+20180112-074454-2.jpg,8,Negative,8,Negative,0.70875
+20180112-074508-1.jpg,8,Negative,8,Negative,0.71332
+20180112-074519-1.jpg,8,Negative,8,Negative,0.77016
+20180112-074533-1.jpg,8,Negative,8,Negative,0.72762
+20180112-074615-2.jpg,8,Negative,8,Negative,0.71885
+20180112-074759-1.jpg,8,Negative,8,Negative,0.70999
+20180112-074810-1.jpg,8,Negative,8,Negative,0.71186
+20180112-074838-2.jpg,8,Negative,8,Negative,0.73123
+20180112-074953-2.jpg,8,Negative,8,Negative,0.74777
+20180112-075002-2.jpg,8,Negative,8,Negative,0.72927
+20180112-075118-2.jpg,8,Negative,8,Negative,0.71652
+20180112-075148-2.jpg,8,Negative,8,Negative,0.76146
+20180112-075315-2.jpg,8,Negative,8,Negative,0.69918
+20180112-075443-2.jpg,8,Negative,8,Negative,0.72969
+20180112-075634-2.jpg,8,Negative,8,Negative,0.6836
+20180112-080040-2.jpg,8,Negative,8,Negative,0.71476
+20180112-080109-2.jpg,8,Negative,8,Negative,0.73015
+20180112-080326-1.jpg,8,Negative,8,Negative,0.7134
+20180112-080408-1.jpg,8,Negative,8,Negative,0.41709
+20180112-080527-1.jpg,8,Negative,8,Negative,0.51274
+20180112-080550-1.jpg,8,Negative,8,Negative,0.737
+20180112-080638-1.jpg,8,Negative,8,Negative,0.75568
+20180112-080709-2.jpg,8,Negative,8,Negative,0.73203
+20180112-080711-2.jpg,8,Negative,8,Negative,0.73127
+20180112-080753-1.jpg,8,Negative,8,Negative,0.72211
+20180112-080802-1.jpg,8,Negative,8,Negative,0.73626
+20180112-080853-2.jpg,8,Negative,8,Negative,0.6939
+20180112-080901-1.jpg,8,Negative,8,Negative,0.72864
+20180112-080913-1.jpg,8,Negative,8,Negative,0.70514
+20180112-080923-1.jpg,8,Negative,8,Negative,0.73667
+20180112-081013-1.jpg,8,Negative,8,Negative,0.7303
+20180112-081035-1.jpg,8,Negative,8,Negative,0.72111
+20180112-081040-2.jpg,8,Negative,8,Negative,0.64673
+20180112-081052-2.jpg,8,Negative,8,Negative,0.68454
+20180112-081057-1.jpg,8,Negative,8,Negative,0.73469
+20180112-081104-2.jpg,8,Negative,8,Negative,0.72344
+20180112-081113-2.jpg,8,Negative,8,Negative,0.74653
+20180112-081125-2.jpg,8,Negative,8,Negative,0.74025
+20180112-081158-2.jpg,8,Negative,8,Negative,0.71123
+20180112-081306-1.jpg,8,Negative,8,Negative,0.7106
+20180112-081330-1.jpg,8,Negative,8,Negative,0.68924
+20180112-081347-2.jpg,8,Negative,8,Negative,0.74967
+20180112-081429-1.jpg,8,Negative,8,Negative,0.77525
+20180112-081438-2.jpg,8,Negative,8,Negative,0.72023
+20180112-081439-1.jpg,8,Negative,8,Negative,0.70107
+20180112-081509-1.jpg,8,Negative,8,Negative,0.72842
+20180112-081557-2.jpg,8,Negative,8,Negative,0.78282
+20180112-081605-1.jpg,8,Negative,8,Negative,0.70228
+20180112-081607-2.jpg,8,Negative,8,Negative,0.44723
+20180112-081641-1.jpg,8,Negative,8,Negative,0.5664
+20180112-081813-1.jpg,8,Negative,8,Negative,0.71539
+20180112-081826-1.jpg,8,Negative,8,Negative,0.75804
+20180112-081919-2.jpg,8,Negative,8,Negative,0.66997
+20180112-081931-1.jpg,8,Negative,8,Negative,0.71686
+20180112-081952-1.jpg,8,Negative,8,Negative,0.73434
+20180112-082015-1.jpg,8,Negative,8,Negative,0.6281
+20180112-082059-2.jpg,8,Negative,8,Negative,0.68808
+20180112-082107-1.jpg,8,Negative,8,Negative,0.64269
+20180112-082127-2.jpg,8,Negative,8,Negative,0.73235
+20180112-082327-1.jpg,8,Negative,8,Negative,0.73736
+20180112-082405-1.jpg,8,Negative,8,Negative,0.68579
+20180112-082611-1.jpg,8,Negative,8,Negative,0.72963
+20180112-082739-1.jpg,8,Negative,8,Negative,0.70065
+20180112-082823-1.jpg,8,Negative,8,Negative,0.75013
+20180112-082951-1.jpg,8,Negative,8,Negative,0.72794
+20180112-083015-1.jpg,8,Negative,8,Negative,0.74783
+20180112-083043-1.jpg,8,Negative,8,Negative,0.78014
+20180112-083153-1.jpg,8,Negative,8,Negative,0.74731
+20180112-083203-1.jpg,8,Negative,8,Negative,0.46732
+20180112-083213-1.jpg,8,Negative,8,Negative,0.74129
+20180112-083317-1.jpg,8,Negative,8,Negative,0.72549
+20180112-083452-1.jpg,8,Negative,8,Negative,0.69584
+20180112-083613-1.jpg,8,Negative,8,Negative,0.5284
+20180112-083633-1.jpg,8,Negative,8,Negative,0.77974
+20180112-083728-1.jpg,8,Negative,8,Negative,0.72874
+20180112-091133-2.jpg,8,Negative,8,Negative,0.72447
+20180112-091209-2.jpg,8,Negative,8,Negative,0.73315
+20180112-091235-2.jpg,8,Negative,8,Negative,0.76877
+20180112-091449-2.jpg,8,Negative,8,Negative,0.73695
+20180112-091516-2.jpg,8,Negative,0,Chinee apple,0.72831
+20180112-091602-1.jpg,8,Negative,8,Negative,0.68946
+20180112-091651-1.jpg,8,Negative,8,Negative,0.73934
+20180112-091719-2.jpg,8,Negative,8,Negative,0.74033
+20180112-091744-1.jpg,8,Negative,8,Negative,0.73918
+20180112-091750-2.jpg,8,Negative,8,Negative,0.73503
+20180112-091927-2.jpg,8,Negative,8,Negative,0.72999
+20180112-092142-2.jpg,8,Negative,8,Negative,0.74264
+20180112-092143-1.jpg,8,Negative,8,Negative,0.7501
+20180112-092211-2.jpg,8,Negative,8,Negative,0.73993
+20180112-092320-1.jpg,8,Negative,8,Negative,0.62158
+20180112-092429-2.jpg,8,Negative,8,Negative,0.74763
+20180112-092459-2.jpg,8,Negative,8,Negative,0.72093
+20180112-092613-2.jpg,8,Negative,8,Negative,0.71419
+20180112-092647-1.jpg,8,Negative,8,Negative,0.74266
+20180112-092705-2.jpg,8,Negative,8,Negative,0.73757
+20180112-092803-1.jpg,8,Negative,8,Negative,0.70098
+20180112-092854-1.jpg,8,Negative,8,Negative,0.6663
+20180112-092918-2.jpg,8,Negative,8,Negative,0.72371
+20180112-093034-1.jpg,8,Negative,8,Negative,0.74138
+20180112-093043-2.jpg,8,Negative,8,Negative,0.75467
+20180112-093133-1.jpg,8,Negative,8,Negative,0.71007
+20180112-093157-1.jpg,8,Negative,8,Negative,0.71922
+20180112-093223-1.jpg,8,Negative,8,Negative,0.74034
+20180112-093228-2.jpg,8,Negative,8,Negative,0.72883
+20180112-093241-2.jpg,8,Negative,8,Negative,0.70246
+20180112-093250-2.jpg,8,Negative,7,Snake weed,0.68938
+20180112-093306-1.jpg,8,Negative,8,Negative,0.74327
+20180112-093313-2.jpg,8,Negative,8,Negative,0.72671
+20180112-093511-1.jpg,8,Negative,8,Negative,0.72699
+20180112-093521-1.jpg,8,Negative,8,Negative,0.75636
+20180112-093532-1.jpg,8,Negative,8,Negative,0.76367
+20180112-093539-2.jpg,8,Negative,8,Negative,0.67072
+20180112-093646-1.jpg,8,Negative,8,Negative,0.70546
+20180112-093704-2.jpg,8,Negative,8,Negative,0.76367
+20180112-093710-1.jpg,8,Negative,8,Negative,0.72419
+20180112-093754-1.jpg,8,Negative,8,Negative,0.5783
+20180112-093823-2.jpg,8,Negative,8,Negative,0.74888
+20180112-093841-2.jpg,8,Negative,8,Negative,0.72503
+20180112-093856-2.jpg,8,Negative,0,Chinee apple,0.58751
+20180112-094012-1.jpg,8,Negative,8,Negative,0.73943
+20180112-094022-1.jpg,8,Negative,8,Negative,0.73307
+20180112-094122-2.jpg,8,Negative,8,Negative,0.74703
+20180112-094123-2.jpg,8,Negative,8,Negative,0.70783
+20180112-094240-2.jpg,8,Negative,8,Negative,0.72806
+20180112-094259-2.jpg,8,Negative,8,Negative,0.7531
+20180112-094316-1.jpg,8,Negative,8,Negative,0.71742
+20180112-094430-1.jpg,8,Negative,8,Negative,0.74919
+20180112-094441-2.jpg,8,Negative,8,Negative,0.73525
+20180112-094522-2.jpg,8,Negative,8,Negative,0.69375
+20180112-094541-1.jpg,8,Negative,8,Negative,0.72884
+20180112-094652-2.jpg,8,Negative,8,Negative,0.73914
+20180112-094802-1.jpg,8,Negative,8,Negative,0.70301
+20180112-094830-2.jpg,8,Negative,8,Negative,0.73459
+20180112-094910-2.jpg,8,Negative,8,Negative,0.65668
+20180112-095026-2.jpg,8,Negative,8,Negative,0.74046
+20180112-095053-2.jpg,8,Negative,8,Negative,0.78785
+20180112-100544-1.jpg,8,Negative,8,Negative,0.72848
+20180112-100555-2.jpg,8,Negative,8,Negative,0.68916
+20180112-100603-2.jpg,8,Negative,8,Negative,0.73023
+20180112-100624-1.jpg,8,Negative,8,Negative,0.71709
+20180112-100649-2.jpg,8,Negative,8,Negative,0.73754
+20180112-100745-2.jpg,8,Negative,8,Negative,0.7139
+20180112-100850-2.jpg,8,Negative,8,Negative,0.41476
+20180112-100938-1.jpg,8,Negative,8,Negative,0.73642
+20180112-100939-2.jpg,8,Negative,8,Negative,0.71658
+20180112-100952-2.jpg,8,Negative,8,Negative,0.73181
+20180112-101035-2.jpg,8,Negative,8,Negative,0.71831
+20180112-101223-2.jpg,8,Negative,8,Negative,0.7095
+20180112-101305-2.jpg,8,Negative,8,Negative,0.3709
+20180112-101316-2.jpg,8,Negative,8,Negative,0.74079
+20180112-101322-1.jpg,8,Negative,8,Negative,0.74557
+20180112-101334-1.jpg,8,Negative,8,Negative,0.7238
+20180112-101411-1.jpg,8,Negative,8,Negative,0.7207
+20180112-101437-1.jpg,8,Negative,8,Negative,0.76136
+20180112-101525-2.jpg,8,Negative,8,Negative,0.72973
+20180112-101551-1.jpg,8,Negative,8,Negative,0.73281
+20180112-101632-1.jpg,8,Negative,8,Negative,0.70829
+20180112-101636-2.jpg,8,Negative,8,Negative,0.74696
+20180112-101736-1.jpg,8,Negative,8,Negative,0.56825
+20180112-101743-2.jpg,8,Negative,8,Negative,0.74392
+20180112-101842-1.jpg,8,Negative,8,Negative,0.73471
+20180112-102236-1.jpg,8,Negative,8,Negative,0.72147
+20180112-102258-2.jpg,8,Negative,8,Negative,0.70838
+20180112-102259-2.jpg,8,Negative,8,Negative,0.70571
+20180112-102338-1.jpg,8,Negative,8,Negative,0.72621
+20180112-102419-2.jpg,8,Negative,8,Negative,0.71798
+20180112-102500-2.jpg,8,Negative,8,Negative,0.69767
+20180112-102519-1.jpg,8,Negative,8,Negative,0.73518
+20180112-102540-1.jpg,8,Negative,8,Negative,0.74224
+20180112-102723-2.jpg,8,Negative,8,Negative,0.72824
+20180112-102828-2.jpg,8,Negative,8,Negative,0.74543
+20180112-102908-2.jpg,8,Negative,8,Negative,0.7119
+20180112-102916-1.jpg,8,Negative,8,Negative,0.72601
+20180112-102917-2.jpg,8,Negative,8,Negative,0.72819
+20180112-103044-1.jpg,8,Negative,8,Negative,0.73928
+20180112-103053-1.jpg,8,Negative,8,Negative,0.73501
+20180112-103123-1.jpg,8,Negative,8,Negative,0.72662
+20180112-103132-1.jpg,8,Negative,8,Negative,0.72986
+20180112-103136-2.jpg,8,Negative,8,Negative,0.68684
+20180112-103220-1.jpg,8,Negative,0,Chinee apple,0.63785
+20180112-103228-2.jpg,8,Negative,8,Negative,0.63773
+20180112-103239-2.jpg,8,Negative,8,Negative,0.71997
+20180112-103345-2.jpg,8,Negative,8,Negative,0.69601
+20180112-103541-2.jpg,8,Negative,8,Negative,0.7335
+20180112-103542-2.jpg,8,Negative,8,Negative,0.73599
+20180112-103640-1.jpg,8,Negative,8,Negative,0.69977
+20180112-103709-1.jpg,8,Negative,8,Negative,0.73196
+20180112-103925-2.jpg,8,Negative,8,Negative,0.74047
+20180112-104257-2.jpg,8,Negative,8,Negative,0.76473
+20180119-104336-1.jpg,8,Negative,8,Negative,0.72319
+20180119-104440-1.jpg,8,Negative,8,Negative,0.61447
+20180119-104711-2.jpg,8,Negative,8,Negative,0.69408
+20180119-104724-1.jpg,8,Negative,8,Negative,0.81096
+20180119-104748-2.jpg,8,Negative,6,Siam weed,0.47443
+20180119-104803-2.jpg,8,Negative,8,Negative,0.72797
+20180119-104839-1.jpg,8,Negative,8,Negative,0.76789
+20180119-104845-2.jpg,8,Negative,8,Negative,0.70845
+20180119-104920-2.jpg,8,Negative,8,Negative,0.71703
+20180119-105020-1.jpg,8,Negative,8,Negative,0.7342
+20180119-105157-2.jpg,8,Negative,8,Negative,0.73051
+20180119-105220-1.jpg,8,Negative,8,Negative,0.69021
+20180119-105259-1.jpg,8,Negative,8,Negative,0.72195
+20180119-105309-1.jpg,8,Negative,8,Negative,0.66098
+20180119-105336-1.jpg,8,Negative,8,Negative,0.73537
+20180119-105357-1.jpg,8,Negative,8,Negative,0.71898
+20180119-105410-2.jpg,8,Negative,8,Negative,0.71912
+20180119-105416-1.jpg,8,Negative,8,Negative,0.68243
+20180119-105426-1.jpg,8,Negative,8,Negative,0.71641
+20180119-105746-1.jpg,8,Negative,8,Negative,0.57818
+20180119-105825-2.jpg,8,Negative,8,Negative,0.65082
+20180119-105834-1.jpg,8,Negative,8,Negative,0.66441
+20180119-105929-2.jpg,8,Negative,8,Negative,0.72975
+20180119-105952-2.jpg,8,Negative,8,Negative,0.68539
+20180119-110000-2.jpg,8,Negative,8,Negative,0.73062
+20180119-110042-1.jpg,8,Negative,8,Negative,0.40296
+20180119-110058-2.jpg,8,Negative,8,Negative,0.73135
+20180119-110105-1.jpg,8,Negative,8,Negative,0.72769
+20180119-110108-2.jpg,8,Negative,8,Negative,0.73771
+20180119-110115-1.jpg,8,Negative,8,Negative,0.73753
+20180119-110124-1.jpg,8,Negative,8,Negative,0.7425
+20180119-110143-1.jpg,8,Negative,8,Negative,0.58094
+20180119-110152-1.jpg,8,Negative,8,Negative,0.63975
+20180119-110227-1.jpg,8,Negative,8,Negative,0.73303
+20180119-110236-1.jpg,8,Negative,8,Negative,0.69608
+20180119-110337-1.jpg,8,Negative,8,Negative,0.56227
+20180119-110347-1.jpg,8,Negative,8,Negative,0.71541
+20180119-110348-2.jpg,8,Negative,8,Negative,0.70907
+20180119-110445-1.jpg,8,Negative,1,Lantana,0.45082
+20180119-110455-2.jpg,8,Negative,8,Negative,0.73967
+20180119-110456-2.jpg,8,Negative,8,Negative,0.72533
+20180119-110526-2.jpg,8,Negative,8,Negative,0.73602
+20180119-110540-1.jpg,8,Negative,8,Negative,0.74796
+20180119-110559-2.jpg,8,Negative,8,Negative,0.6745
+20180119-110612-1.jpg,8,Negative,8,Negative,0.72591
+20180119-110622-1.jpg,8,Negative,8,Negative,0.74642
+20180119-110709-1.jpg,8,Negative,8,Negative,0.72405
+20180119-110729-1.jpg,8,Negative,8,Negative,0.67278
+20180119-110900-2.jpg,8,Negative,8,Negative,0.74776
+20180119-110901-2.jpg,8,Negative,8,Negative,0.71583
+20180119-111006-2.jpg,8,Negative,8,Negative,0.76224
+20180119-111113-1.jpg,8,Negative,8,Negative,0.72051
+20180119-111123-2.jpg,8,Negative,8,Negative,0.76883
+20180119-111132-1.jpg,8,Negative,8,Negative,0.75426
+20180119-111225-2.jpg,8,Negative,8,Negative,0.68953
+20180119-111227-1.jpg,8,Negative,8,Negative,0.73118
+20180119-111243-2.jpg,8,Negative,8,Negative,0.69962
+20180119-111316-2.jpg,8,Negative,1,Lantana,0.93705
+20180119-111351-2.jpg,8,Negative,8,Negative,0.6952
+20180119-112837-2.jpg,8,Negative,8,Negative,0.63826
+20180119-113010-1.jpg,8,Negative,8,Negative,0.74156
+20180119-113100-1.jpg,8,Negative,8,Negative,0.75212
+20180119-113105-2.jpg,8,Negative,8,Negative,0.67723
+20180119-113106-2.jpg,8,Negative,8,Negative,0.63439
+20180119-113141-1.jpg,8,Negative,8,Negative,0.74264
+20180119-113158-1.jpg,8,Negative,8,Negative,0.68378
+20180119-113201-2.jpg,8,Negative,8,Negative,0.75696
+20180119-113224-2.jpg,8,Negative,8,Negative,0.74635
+20180119-113249-1.jpg,8,Negative,8,Negative,0.73611
+20180119-113326-2.jpg,8,Negative,8,Negative,0.72333
+20180119-113346-1.jpg,8,Negative,8,Negative,0.71415
+20180119-113418-2.jpg,8,Negative,8,Negative,0.74694
+20180119-113517-2.jpg,8,Negative,8,Negative,0.72249
+20180119-113625-1.jpg,8,Negative,8,Negative,0.77461
+20180119-113715-2.jpg,8,Negative,8,Negative,0.66163
+20180119-113724-2.jpg,8,Negative,8,Negative,0.72794
+20180119-113736-2.jpg,8,Negative,8,Negative,0.74608
+20180119-113742-1.jpg,8,Negative,8,Negative,0.5537
+20180119-113746-2.jpg,8,Negative,8,Negative,0.71644
+20180119-113819-2.jpg,8,Negative,8,Negative,0.67309
+20180119-113829-1.jpg,8,Negative,8,Negative,0.74511
+20180119-113900-2.jpg,8,Negative,8,Negative,0.69386
+20180119-113908-2.jpg,8,Negative,8,Negative,0.72256
+20180119-113909-1.jpg,8,Negative,8,Negative,0.72169
+20180119-113936-1.jpg,8,Negative,8,Negative,0.75305
+20180119-113953-2.jpg,8,Negative,8,Negative,0.7481
+20180119-114117-1.jpg,8,Negative,8,Negative,0.74907
+20180119-114127-1.jpg,8,Negative,8,Negative,0.73813
+20180119-114151-2.jpg,8,Negative,8,Negative,0.75836
+20180119-114307-2.jpg,8,Negative,8,Negative,0.72498
+20180119-114412-1.jpg,8,Negative,6,Siam weed,0.72598
+20180119-114426-2.jpg,8,Negative,8,Negative,0.73874
+20180119-114524-1.jpg,8,Negative,8,Negative,0.63285
+20180119-114600-1.jpg,8,Negative,8,Negative,0.69909
+20180119-114710-2.jpg,8,Negative,8,Negative,0.77415
+20180119-114810-1.jpg,8,Negative,8,Negative,0.75274
+20180119-114849-1.jpg,8,Negative,8,Negative,0.71873
+20180119-114919-2.jpg,8,Negative,8,Negative,0.72277
+20180119-115013-2.jpg,8,Negative,8,Negative,0.75773
+20180119-115103-1.jpg,8,Negative,8,Negative,0.72751
+20180119-115120-1.jpg,8,Negative,8,Negative,0.7114
+20180119-115131-1.jpg,8,Negative,8,Negative,0.71672
+20180119-115218-1.jpg,8,Negative,8,Negative,0.64634
+20180119-115236-1.jpg,8,Negative,8,Negative,0.71108
+20180119-115301-2.jpg,8,Negative,8,Negative,0.75973
+20180119-115313-2.jpg,8,Negative,8,Negative,0.72953
+20180119-115329-1.jpg,8,Negative,8,Negative,0.67702
+20180119-115339-2.jpg,8,Negative,8,Negative,0.43272
+20180119-115409-2.jpg,8,Negative,8,Negative,0.73206
+20180119-115439-1.jpg,8,Negative,8,Negative,0.76972
+20180119-115524-1.jpg,8,Negative,8,Negative,0.74691
+20180119-115546-1.jpg,8,Negative,8,Negative,0.72034
+20180119-115551-2.jpg,8,Negative,8,Negative,0.74819
+20180119-115659-2.jpg,8,Negative,8,Negative,0.72584
+20180125-091003-1.jpg,8,Negative,8,Negative,0.73673
+20180125-091041-1.jpg,8,Negative,8,Negative,0.74911
+20180125-091225-1.jpg,8,Negative,8,Negative,0.725
+20180125-091231-2.jpg,8,Negative,8,Negative,0.71199
+20180125-091303-2.jpg,8,Negative,8,Negative,0.73919
+20180125-091331-1.jpg,8,Negative,8,Negative,0.69969
+20180125-091340-2.jpg,8,Negative,8,Negative,0.56894
+20180125-091342-1.jpg,8,Negative,8,Negative,0.7428
+20180125-091410-2.jpg,8,Negative,8,Negative,0.72423
+20180125-091531-2.jpg,8,Negative,8,Negative,0.70523
+20180125-091547-1.jpg,8,Negative,8,Negative,0.71571
+20180125-091559-1.jpg,8,Negative,8,Negative,0.72222
+20180125-091610-1.jpg,8,Negative,8,Negative,0.71959
+20180125-091620-1.jpg,8,Negative,8,Negative,0.71062
+20180125-091627-2.jpg,8,Negative,8,Negative,0.70581
+20180125-091849-1.jpg,8,Negative,8,Negative,0.70908
+20180125-091855-2.jpg,8,Negative,8,Negative,0.73207
+20180125-091934-2.jpg,8,Negative,8,Negative,0.65549
+20180125-091946-1.jpg,8,Negative,8,Negative,0.70742
+20180125-092100-2.jpg,8,Negative,8,Negative,0.71437
+20180125-092140-1.jpg,8,Negative,8,Negative,0.69924
+20180125-092215-1.jpg,8,Negative,8,Negative,0.73623
+20180125-092219-2.jpg,8,Negative,8,Negative,0.73856
+20180125-092228-1.jpg,8,Negative,8,Negative,0.73884
+20180125-092249-2.jpg,8,Negative,8,Negative,0.72663
+20180125-092250-2.jpg,8,Negative,8,Negative,0.72323
+20180125-092322-2.jpg,8,Negative,8,Negative,0.75838
+20180125-092333-2.jpg,8,Negative,8,Negative,0.75368
+20180125-092541-2.jpg,8,Negative,8,Negative,0.74973
+20180125-092542-2.jpg,8,Negative,8,Negative,0.74067
+20180125-092544-1.jpg,8,Negative,8,Negative,0.73986
+20180125-092625-1.jpg,8,Negative,8,Negative,0.73591
+20180125-092733-1.jpg,8,Negative,8,Negative,0.73575
+20180125-092739-2.jpg,8,Negative,8,Negative,0.74098
+20180125-092832-1.jpg,8,Negative,8,Negative,0.69813
+20180125-092911-2.jpg,8,Negative,8,Negative,0.72712
+20180125-092942-2.jpg,8,Negative,8,Negative,0.74183
+20180125-092952-2.jpg,8,Negative,8,Negative,0.69335
+20180125-093013-1.jpg,8,Negative,8,Negative,0.73668
+20180125-093014-2.jpg,8,Negative,8,Negative,0.70829
+20180125-093025-1.jpg,8,Negative,8,Negative,0.73222
+20180125-093047-2.jpg,8,Negative,8,Negative,0.72459
+20180125-093056-2.jpg,8,Negative,8,Negative,0.73709
+20180125-093120-2.jpg,8,Negative,8,Negative,0.72533
+20180125-093202-1.jpg,8,Negative,8,Negative,0.69368
+20180125-093220-2.jpg,8,Negative,8,Negative,0.73551
+20180125-093221-2.jpg,8,Negative,8,Negative,0.72347
+20180125-093224-1.jpg,8,Negative,8,Negative,0.73971
+20180125-093235-1.jpg,8,Negative,8,Negative,0.71082
+20180125-093327-1.jpg,8,Negative,8,Negative,0.70761
+20180125-093430-2.jpg,8,Negative,8,Negative,0.74475
+20180125-093556-1.jpg,8,Negative,8,Negative,0.78624
+20180125-093636-2.jpg,8,Negative,8,Negative,0.71834
+20180125-093655-1.jpg,8,Negative,8,Negative,0.79079
+20180125-093734-2.jpg,8,Negative,8,Negative,0.72505
+20180125-093757-2.jpg,8,Negative,8,Negative,0.74209
+20180125-093824-1.jpg,8,Negative,8,Negative,0.72075
+20180125-093847-1.jpg,8,Negative,8,Negative,0.67129
+20180125-093958-2.jpg,8,Negative,8,Negative,0.71846
+20180125-094007-1.jpg,8,Negative,8,Negative,0.72642
+20180125-094055-1.jpg,8,Negative,8,Negative,0.74242
+20180125-094142-2.jpg,8,Negative,8,Negative,0.71693
+20180125-094143-1.jpg,8,Negative,8,Negative,0.7189
+20180125-094229-2.jpg,8,Negative,8,Negative,0.70105
+20180125-094255-2.jpg,8,Negative,8,Negative,0.68857
+20180125-094314-2.jpg,8,Negative,8,Negative,0.70782
+20180125-094353-2.jpg,8,Negative,8,Negative,0.73209
+20180125-094439-2.jpg,8,Negative,8,Negative,0.74741
+20180125-094911-2.jpg,8,Negative,8,Negative,0.65845
+20180125-095013-1.jpg,8,Negative,8,Negative,0.7419
+20180125-095022-1.jpg,8,Negative,8,Negative,0.7131
+20180125-095031-1.jpg,8,Negative,8,Negative,0.75245
+20180125-095045-1.jpg,8,Negative,8,Negative,0.78852
+20180125-095143-1.jpg,8,Negative,8,Negative,0.71928
+20180125-095154-1.jpg,8,Negative,8,Negative,0.71752
+20180125-095158-2.jpg,8,Negative,8,Negative,0.71047
+20180125-095204-1.jpg,8,Negative,8,Negative,0.74471
+20180125-095236-1.jpg,8,Negative,8,Negative,0.7072
+20180125-095252-2.jpg,8,Negative,8,Negative,0.71506
+20180125-095303-2.jpg,8,Negative,8,Negative,0.7109
+20180125-095326-2.jpg,8,Negative,8,Negative,0.71995
+20180125-095434-1.jpg,8,Negative,8,Negative,0.74868
+20180125-095456-2.jpg,8,Negative,8,Negative,0.75861
+20180125-095537-1.jpg,8,Negative,8,Negative,0.68463
+20180125-095549-2.jpg,8,Negative,8,Negative,0.72971
+20180125-095558-1.jpg,8,Negative,8,Negative,0.71681
+20180125-095634-1.jpg,8,Negative,8,Negative,0.70759
+20180125-095658-2.jpg,8,Negative,8,Negative,0.75998
+20180125-095749-1.jpg,8,Negative,8,Negative,0.72812
+20180125-095751-2.jpg,8,Negative,8,Negative,0.73099
+20180125-095801-2.jpg,8,Negative,8,Negative,0.71768
+20180125-095811-1.jpg,8,Negative,8,Negative,0.7112
+20180125-095842-2.jpg,8,Negative,8,Negative,0.7117
+20180125-095904-2.jpg,8,Negative,8,Negative,0.75224
+20180125-095907-2.jpg,8,Negative,8,Negative,0.69009
+20180125-100003-1.jpg,8,Negative,8,Negative,0.69094
+20180125-100028-1.jpg,8,Negative,8,Negative,0.71875
+20180125-100037-2.jpg,8,Negative,8,Negative,0.73503
+20180125-100103-1.jpg,8,Negative,8,Negative,0.77137
+20180125-100141-1.jpg,8,Negative,8,Negative,0.74506
+20180125-100152-1.jpg,8,Negative,8,Negative,0.71723
+20180125-100204-1.jpg,8,Negative,8,Negative,0.73107
+20180125-100223-2.jpg,8,Negative,8,Negative,0.73516
+20180125-100248-1.jpg,8,Negative,8,Negative,0.73423
+20180125-100328-2.jpg,8,Negative,8,Negative,0.72227
+20180125-100400-1.jpg,8,Negative,8,Negative,0.75927
+20180125-100405-2.jpg,8,Negative,8,Negative,0.72777
+20180125-100512-2.jpg,8,Negative,8,Negative,0.74791
+20180125-100533-1.jpg,8,Negative,8,Negative,0.74097
+20180125-100600-2.jpg,8,Negative,8,Negative,0.73799
+20180125-100640-1.jpg,8,Negative,8,Negative,0.72006
+20180125-100726-2.jpg,8,Negative,8,Negative,0.71973
+20180125-100815-2.jpg,8,Negative,8,Negative,0.73881
+20180125-100826-2.jpg,8,Negative,8,Negative,0.71876
+20180125-100954-2.jpg,8,Negative,8,Negative,0.74317
+20180125-101220-1.jpg,8,Negative,8,Negative,0.74042
+20180125-101231-2.jpg,8,Negative,8,Negative,0.69104
+20180125-101241-1.jpg,8,Negative,8,Negative,0.71821
+20180125-101241-2.jpg,8,Negative,8,Negative,0.68899
+20180125-101251-2.jpg,8,Negative,8,Negative,0.70554
+20180125-101252-1.jpg,8,Negative,8,Negative,0.7236
+20180125-101328-1.jpg,8,Negative,8,Negative,0.71781
+20180125-101344-2.jpg,8,Negative,8,Negative,0.70272
+20180125-101824-2.jpg,8,Negative,8,Negative,0.69815
+20180125-101844-1.jpg,8,Negative,8,Negative,0.73478
+20180125-101858-1.jpg,8,Negative,8,Negative,0.72271
+20180125-101907-2.jpg,8,Negative,8,Negative,0.70556
+20180125-102016-1.jpg,8,Negative,8,Negative,0.73406
+20180125-102041-2.jpg,8,Negative,8,Negative,0.74136
+20180125-102044-1.jpg,8,Negative,8,Negative,0.71803
+20180125-102104-1.jpg,8,Negative,8,Negative,0.72264
+20180125-102132-2.jpg,8,Negative,8,Negative,0.71039
+20180125-102204-1.jpg,8,Negative,8,Negative,0.70926
+20180125-123318-2.jpg,8,Negative,8,Negative,0.75842
+20180125-125831-2.jpg,8,Negative,8,Negative,0.76553
+20180125-125934-3.jpg,8,Negative,8,Negative,0.70903
+20180125-130032-3.jpg,8,Negative,8,Negative,0.37973
+20180125-130045-2.jpg,8,Negative,8,Negative,0.72172
+20180125-130048-3.jpg,8,Negative,8,Negative,0.7395
+20180125-130058-3.jpg,8,Negative,8,Negative,0.73534
+20180125-130118-2.jpg,8,Negative,8,Negative,0.74842
+20180125-130141-3.jpg,8,Negative,8,Negative,0.7328
+20180125-130149-2.jpg,8,Negative,8,Negative,0.76118
+20180125-130223-3.jpg,8,Negative,8,Negative,0.76357
+20180125-130342-2.jpg,8,Negative,8,Negative,0.69901
+20180125-130408-3.jpg,8,Negative,8,Negative,0.72801
+20180125-130423-3.jpg,8,Negative,8,Negative,0.72748
+20180125-130452-2.jpg,8,Negative,8,Negative,0.75869
+20180125-130809-2.jpg,8,Negative,8,Negative,0.72654
+20180125-131011-2.jpg,8,Negative,8,Negative,0.72164
+20180125-131057-3.jpg,8,Negative,8,Negative,0.72665
+20180125-131139-2.jpg,8,Negative,8,Negative,0.74494
+20180125-131150-3.jpg,8,Negative,8,Negative,0.72918
+20180125-131224-2.jpg,8,Negative,8,Negative,0.72882
+20180125-131259-3.jpg,8,Negative,8,Negative,0.75074
+20180125-131414-3.jpg,8,Negative,8,Negative,0.77188
+20180125-131441-2.jpg,8,Negative,8,Negative,0.72887
+20180125-131541-3.jpg,8,Negative,8,Negative,0.72347
+20180125-131545-2.jpg,8,Negative,8,Negative,0.74831
+20180125-131638-3.jpg,8,Negative,8,Negative,0.74995
+20180125-131658-2.jpg,8,Negative,8,Negative,0.757
+20180125-131707-2.jpg,8,Negative,8,Negative,0.71508
+20180125-131717-2.jpg,8,Negative,8,Negative,0.7352
+20180125-131723-3.jpg,8,Negative,8,Negative,0.76698
+20180125-131822-2.jpg,8,Negative,8,Negative,0.7008
+20180125-131940-2.jpg,8,Negative,8,Negative,0.6991
+20180125-131958-3.jpg,8,Negative,8,Negative,0.76325
+20180125-132018-2.jpg,8,Negative,8,Negative,0.71055
+20180125-132123-3.jpg,8,Negative,8,Negative,0.74777
+20180125-132133-3.jpg,8,Negative,8,Negative,0.75649
+20180125-132158-2.jpg,8,Negative,8,Negative,0.74409
+20180125-132200-3.jpg,8,Negative,8,Negative,0.74785
+20180125-132211-3.jpg,8,Negative,8,Negative,0.74393
+20180125-132243-2.jpg,8,Negative,8,Negative,0.71895
+20180125-132255-2.jpg,8,Negative,8,Negative,0.72342
+20180125-132330-2.jpg,8,Negative,8,Negative,0.69109
+20180125-132332-3.jpg,8,Negative,8,Negative,0.73357
+20180125-132427-3.jpg,8,Negative,8,Negative,0.76183
+20180125-132435-2.jpg,8,Negative,8,Negative,0.72422
+20180125-132622-3.jpg,8,Negative,8,Negative,0.74125
+20180125-132657-3.jpg,8,Negative,8,Negative,0.76123
+20180125-132826-2.jpg,8,Negative,8,Negative,0.68976
+20180125-132930-3.jpg,8,Negative,8,Negative,0.7064
+20180125-132933-2.jpg,8,Negative,8,Negative,0.73068
+20180125-133054-2.jpg,8,Negative,8,Negative,0.68536
+20180125-133224-3.jpg,8,Negative,8,Negative,0.73101
+20180125-133225-2.jpg,8,Negative,8,Negative,0.6988
+20180125-133341-3.jpg,8,Negative,8,Negative,0.74549
+20180125-133357-2.jpg,8,Negative,8,Negative,0.7048
+20180125-133416-2.jpg,8,Negative,8,Negative,0.71753
+20180125-133832-3.jpg,8,Negative,8,Negative,0.70878
+20180125-133912-3.jpg,8,Negative,8,Negative,0.75889
+20180125-134003-3.jpg,8,Negative,8,Negative,0.73509
+20180125-134028-3.jpg,8,Negative,8,Negative,0.73071
+20180125-134035-2.jpg,8,Negative,8,Negative,0.68486
+20180125-134105-3.jpg,8,Negative,8,Negative,0.63477
+20180125-134125-3.jpg,8,Negative,8,Negative,0.75342
+20180125-134236-2.jpg,8,Negative,8,Negative,0.73581
+20180125-134309-2.jpg,8,Negative,8,Negative,0.7308
+20180125-134413-3.jpg,8,Negative,8,Negative,0.72579
+20180125-134542-3.jpg,8,Negative,8,Negative,0.73601
+20180125-134552-3.jpg,8,Negative,8,Negative,0.70786
+20180125-134626-3.jpg,8,Negative,8,Negative,0.71113
+20180125-134648-3.jpg,8,Negative,8,Negative,0.75864
+20180125-134702-2.jpg,8,Negative,8,Negative,0.70921
+20180125-134716-2.jpg,8,Negative,8,Negative,0.73498
+20180125-134828-3.jpg,8,Negative,8,Negative,0.72949
+20180125-134850-3.jpg,8,Negative,8,Negative,0.74415
+20180125-134902-2.jpg,8,Negative,8,Negative,0.68055
+20180125-135006-2.jpg,8,Negative,8,Negative,0.70168
+20180125-135018-3.jpg,8,Negative,8,Negative,0.70664
+20180125-135026-3.jpg,8,Negative,8,Negative,0.75379
+20180125-135121-2.jpg,8,Negative,8,Negative,0.74302
+20180125-135132-2.jpg,8,Negative,8,Negative,0.75632
+20180125-135214-2.jpg,8,Negative,8,Negative,0.71416
+20180125-135234-2.jpg,8,Negative,8,Negative,0.70269
+20180125-135349-3.jpg,8,Negative,8,Negative,0.71756
+20180125-135404-3.jpg,8,Negative,8,Negative,0.69723
+20180125-135509-3.jpg,8,Negative,8,Negative,0.75268
+20180125-135527-3.jpg,8,Negative,8,Negative,0.72609
+20180125-135621-3.jpg,8,Negative,8,Negative,0.73225
+20180125-135651-3.jpg,8,Negative,8,Negative,0.73733
+20180322-102414-2.jpg,8,Negative,8,Negative,0.72846
+20180322-102617-2.jpg,8,Negative,8,Negative,0.72391
+20180322-102724-1.jpg,8,Negative,8,Negative,0.69916
+20180322-102731-2.jpg,8,Negative,8,Negative,0.73291
+20180322-102756-2.jpg,8,Negative,8,Negative,0.73791
+20180322-102956-1.jpg,8,Negative,8,Negative,0.7279
+20180322-103028-1.jpg,8,Negative,8,Negative,0.73181
+20180322-103121-1.jpg,8,Negative,8,Negative,0.70583
+20180322-103258-2.jpg,8,Negative,8,Negative,0.72562
+20180322-103624-2.jpg,8,Negative,8,Negative,0.72767
+20180322-103659-1.jpg,8,Negative,8,Negative,0.70635
+20180322-103725-1.jpg,8,Negative,8,Negative,0.6721
+20180322-103903-2.jpg,8,Negative,8,Negative,0.71042
+20180322-103917-2.jpg,8,Negative,8,Negative,0.7228
+20180322-103939-1.jpg,8,Negative,8,Negative,0.69848
+20180322-104005-2.jpg,8,Negative,8,Negative,0.69736
+20180322-104107-1.jpg,8,Negative,8,Negative,0.7138
+20180322-104336-2.jpg,8,Negative,8,Negative,0.72222
+20180322-104436-1.jpg,8,Negative,8,Negative,0.73138
+20180322-104627-1.jpg,8,Negative,8,Negative,0.74103
+20180322-104635-1.jpg,8,Negative,8,Negative,0.74424
+20180322-104949-1.jpg,8,Negative,8,Negative,0.6896
+20180322-105147-1.jpg,8,Negative,8,Negative,0.70295
+20180322-105208-1.jpg,8,Negative,8,Negative,0.7003
+20180322-105321-1.jpg,8,Negative,8,Negative,0.7017
+20180322-105511-1.jpg,8,Negative,8,Negative,0.69477
+20180322-110707-2.jpg,8,Negative,8,Negative,0.7219
+20180322-110721-2.jpg,8,Negative,8,Negative,0.74911
+20180322-111104-2.jpg,8,Negative,8,Negative,0.70065
+20180322-111216-2.jpg,8,Negative,8,Negative,0.74258
+20180322-111400-2.jpg,8,Negative,8,Negative,0.70732
+20180322-111544-2.jpg,8,Negative,8,Negative,0.70968
+20180322-111625-2.jpg,8,Negative,8,Negative,0.72235
+20180322-111632-1.jpg,8,Negative,8,Negative,0.72984
+20180322-111636-2.jpg,8,Negative,8,Negative,0.71049
+20180322-111727-1.jpg,8,Negative,8,Negative,0.73047
+20180322-111848-1.jpg,8,Negative,8,Negative,0.70911
+20180322-111926-2.jpg,8,Negative,8,Negative,0.73376
+20180322-111950-1.jpg,8,Negative,8,Negative,0.69452
+20180322-112116-2.jpg,8,Negative,8,Negative,0.70008
+20180322-112118-1.jpg,8,Negative,8,Negative,0.73413
+20180322-112237-1.jpg,8,Negative,8,Negative,0.73581
+20180322-112303-1.jpg,8,Negative,8,Negative,0.74567
+20180322-112331-1.jpg,8,Negative,8,Negative,0.71652
+20180322-112444-1.jpg,8,Negative,8,Negative,0.72804
+20180322-112455-2.jpg,8,Negative,8,Negative,0.72158
+20180322-112513-2.jpg,8,Negative,8,Negative,0.68167
+20180322-112515-1.jpg,8,Negative,8,Negative,0.7439
+20180322-112543-2.jpg,8,Negative,8,Negative,0.70889
+20180322-112610-1.jpg,8,Negative,8,Negative,0.72099
+20180322-112621-1.jpg,8,Negative,8,Negative,0.74936
+20180322-112651-2.jpg,8,Negative,8,Negative,0.7593
+20180322-112823-2.jpg,8,Negative,8,Negative,0.74543
+20180322-112931-2.jpg,8,Negative,8,Negative,0.70199
+20180322-112942-1.jpg,8,Negative,8,Negative,0.69748
+20180322-113018-2.jpg,8,Negative,8,Negative,0.74342
+20180322-113102-2.jpg,8,Negative,8,Negative,0.7348
+20180322-113145-2.jpg,8,Negative,8,Negative,0.72978
+20180322-113220-2.jpg,8,Negative,8,Negative,0.72984
+20180322-113325-2.jpg,8,Negative,8,Negative,0.6866
+20180322-113332-2.jpg,8,Negative,8,Negative,0.73777
+20180322-113444-1.jpg,8,Negative,8,Negative,0.73584
+20180322-113559-2.jpg,8,Negative,8,Negative,0.72431
+20180322-113612-1.jpg,8,Negative,8,Negative,0.71764
+20180322-113627-2.jpg,8,Negative,8,Negative,0.73376
+20180322-113734-2.jpg,8,Negative,8,Negative,0.72379
+20180322-113838-1.jpg,8,Negative,8,Negative,0.69646
+20180322-113857-1.jpg,8,Negative,8,Negative,0.7325
+20180322-113907-1.jpg,8,Negative,8,Negative,0.72421
+20180322-113946-2.jpg,8,Negative,8,Negative,0.71355
+20180322-114006-2.jpg,8,Negative,8,Negative,0.7525
+20180322-114023-1.jpg,8,Negative,8,Negative,0.70705
+20180322-114034-1.jpg,8,Negative,8,Negative,0.64186
+20180322-114043-1.jpg,8,Negative,8,Negative,0.68901
+20180322-114053-1.jpg,8,Negative,8,Negative,0.71711
+20180322-114111-2.jpg,8,Negative,8,Negative,0.77286
+20180322-114129-1.jpg,8,Negative,8,Negative,0.71358
+20180322-114132-2.jpg,8,Negative,8,Negative,0.73216
+20180322-114209-2.jpg,8,Negative,8,Negative,0.73089
+20180322-114246-1.jpg,8,Negative,8,Negative,0.71105
+20180322-114250-2.jpg,8,Negative,8,Negative,0.71825
+20180322-114402-1.jpg,8,Negative,8,Negative,0.75147
+20180322-114618-2.jpg,8,Negative,8,Negative,0.73891
+20180322-114647-2.jpg,8,Negative,8,Negative,0.68364
+20180322-114800-1.jpg,8,Negative,8,Negative,0.71119
+20180322-114914-2.jpg,8,Negative,8,Negative,0.72948
+20180322-115147-1.jpg,8,Negative,8,Negative,0.71043
+20180322-115252-1.jpg,8,Negative,8,Negative,0.77004
+20180322-115328-1.jpg,8,Negative,8,Negative,0.72182
+20180322-115347-1.jpg,8,Negative,8,Negative,0.71829
+20180322-115551-2.jpg,8,Negative,8,Negative,0.71749
+20180322-115652-2.jpg,8,Negative,8,Negative,0.72063
+20180322-115939-2.jpg,8,Negative,8,Negative,0.68466
+20180322-120244-2.jpg,8,Negative,8,Negative,0.72393
+20180322-120303-2.jpg,8,Negative,8,Negative,0.69059
+20180322-120442-2.jpg,8,Negative,8,Negative,0.72686
+20180322-120622-2.jpg,8,Negative,8,Negative,0.73606
+20180322-120634-2.jpg,8,Negative,8,Negative,0.73883
+20180322-121057-2.jpg,8,Negative,8,Negative,0.73035
+20180322-121127-2.jpg,8,Negative,8,Negative,0.74971
+20180322-121141-2.jpg,8,Negative,8,Negative,0.72666
+20180322-121232-2.jpg,8,Negative,8,Negative,0.71403
+20180322-121250-2.jpg,8,Negative,8,Negative,0.72406
+20180322-121335-2.jpg,8,Negative,8,Negative,0.76226
+20180322-121400-2.jpg,8,Negative,8,Negative,0.70611
+20180322-121546-2.jpg,8,Negative,8,Negative,0.72542
+20180322-121610-2.jpg,8,Negative,8,Negative,0.72097
+20180322-121633-2.jpg,8,Negative,8,Negative,0.72757
+20180322-124504-1.jpg,8,Negative,8,Negative,0.73837
+20180322-124734-1.jpg,8,Negative,8,Negative,0.71422
+20180322-124804-1.jpg,8,Negative,8,Negative,0.7101
+20180322-124907-1.jpg,8,Negative,8,Negative,0.68755
+20180322-124924-1.jpg,8,Negative,8,Negative,0.70421
+20180322-125040-1.jpg,8,Negative,8,Negative,0.72459
+20180322-125050-1.jpg,8,Negative,8,Negative,0.71167
+20180322-125116-1.jpg,8,Negative,8,Negative,0.72544
+20180322-125223-1.jpg,8,Negative,8,Negative,0.73793
+20180322-125406-1.jpg,8,Negative,8,Negative,0.73738
+20180322-125451-1.jpg,8,Negative,8,Negative,0.72347
+20180322-125459-1.jpg,8,Negative,8,Negative,0.73148
+20180322-125534-1.jpg,8,Negative,8,Negative,0.72705
+20180322-125547-1.jpg,8,Negative,8,Negative,0.74045
+20180322-125637-1.jpg,8,Negative,8,Negative,0.74097
+20180322-125656-1.jpg,8,Negative,8,Negative,0.71948
+20180322-125752-1.jpg,8,Negative,8,Negative,0.7074
+20180322-125838-1.jpg,8,Negative,8,Negative,0.72539
+20180322-125907-1.jpg,8,Negative,8,Negative,0.72357
+20180322-125915-1.jpg,8,Negative,8,Negative,0.72852
+20180322-125932-1.jpg,8,Negative,8,Negative,0.73939
+20180322-125940-1.jpg,8,Negative,8,Negative,0.6811
+20180322-125948-1.jpg,8,Negative,8,Negative,0.70022
+20180322-130042-1.jpg,8,Negative,8,Negative,0.70866
+20180322-130118-1.jpg,8,Negative,8,Negative,0.73566
+20180322-130245-1.jpg,8,Negative,8,Negative,0.73606
+20180322-130402-1.jpg,8,Negative,8,Negative,0.73367
+20180322-130419-1.jpg,8,Negative,8,Negative,0.73195
+20180322-130450-1.jpg,8,Negative,8,Negative,0.72555
+20180322-130616-1.jpg,8,Negative,8,Negative,0.71893
+20180322-130632-1.jpg,8,Negative,8,Negative,0.74228
+20180322-130724-1.jpg,8,Negative,8,Negative,0.74728
+20180322-130856-1.jpg,8,Negative,8,Negative,0.71617
+20180322-130914-1.jpg,8,Negative,8,Negative,0.7358
+20180322-131305-1.jpg,8,Negative,8,Negative,0.74795
+20180322-131630-1.jpg,8,Negative,8,Negative,0.74876
+20180322-131648-1.jpg,8,Negative,8,Negative,0.73416
+20180322-131811-1.jpg,8,Negative,8,Negative,0.72886
+20180322-131840-1.jpg,8,Negative,8,Negative,0.69733
+20180322-132206-1.jpg,8,Negative,8,Negative,0.73732
+20180322-132245-1.jpg,8,Negative,8,Negative,0.72423
+20180322-132351-1.jpg,8,Negative,8,Negative,0.61039
+20180322-132456-1.jpg,8,Negative,8,Negative,0.72873
+20180322-132648-1.jpg,8,Negative,8,Negative,0.74006
+20180322-132707-1.jpg,8,Negative,8,Negative,0.7315
+20180322-132913-1.jpg,8,Negative,8,Negative,0.6985
+20180322-133029-1.jpg,8,Negative,8,Negative,0.69902
+20180322-133149-1.jpg,8,Negative,8,Negative,0.71847
+20180322-133614-1.jpg,8,Negative,8,Negative,0.70144
+20180322-133710-1.jpg,8,Negative,8,Negative,0.75015
+20180322-133743-1.jpg,8,Negative,8,Negative,0.72169
+20180322-133752-1.jpg,8,Negative,8,Negative,0.69206
+20180322-133802-1.jpg,8,Negative,8,Negative,0.71627

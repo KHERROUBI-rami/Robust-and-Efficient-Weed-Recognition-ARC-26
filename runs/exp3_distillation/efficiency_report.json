@@ -1,0 +1,13 @@
+{
+  "onnx_model": "runs/exp3_distillation/model_int8_static.onnx",
+  "test_clean_macro_f1": 95.205,
+  "test_corrupted_macro_f1": 88.458,
+  "test_robust_macro_f1": 91.832,
+  "efficiency": {
+    "model_size_mb": 8.73,
+    "median_latency_ms": 68.336,
+    "p95_latency_ms": 138.105,
+    "mean_latency_ms": 83.293,
+    "peak_python_ram_mb": 2.251
+  }
+}
