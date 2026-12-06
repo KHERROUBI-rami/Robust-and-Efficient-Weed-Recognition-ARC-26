@@ -68,3 +68,11 @@ python export_static_int8.py \
   --calib-samples 120 \
   --num-threads 2
 ```
+
+## Track B Submission & Efficiency Report Generation
+
+To generate the official Track B submission CSV (`runs/exp3_distillation/submission_track_b.csv`) and standalone efficiency report (`runs/exp3_distillation/efficiency_report.pdf`) from `model_int8_static.onnx`:
+
+```bash
+python3 generate_submission_and_pdf.py
+```
