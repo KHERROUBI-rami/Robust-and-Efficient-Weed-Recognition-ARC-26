@@ -6,15 +6,14 @@
   "efficiency": {
     "num_threads": 2,
     "model_size_mb": 8.73,
-    "median_latency_ms": 22.414,
-    "median_fps": 44.62,
-    "mean_latency_ms": 32.149,
-    "mean_fps": 31.11,
-    "min_latency_ms": 21.811,
-    "max_latency_ms": 71.947,
-    "p95_latency_ms": 66.284,
-    "p99_latency_ms": 71.494,
-    "process_rss_delta_mb": 0.062,
-    "peak_python_ram_mb": 2.253
+    "median_latency_ms": 6.996,
+    "median_fps": 142.94,
+    "mean_latency_ms": 7.072,
+    "mean_fps": 141.4,
+    "min_latency_ms": 6.721,
+    "max_latency_ms": 7.877,
+    "p95_latency_ms": 7.564,
+    "p99_latency_ms": 7.804,
+    "peak_rss_mb": 100.059
   }
 }

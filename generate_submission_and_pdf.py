@@ -28,7 +28,7 @@ def preprocess_image(path: str, img_size: int = 256) -> np.ndarray:
     arr = (arr - MEAN) / STD
     return np.transpose(arr, (2, 0, 1))
 
-# 1) Create ONNX Runtime CPU session (no PyTorch dependency)
+# 1) Create ONNX Runtime CPU session
 opts = ort.SessionOptions()
 opts.intra_op_num_threads = 2
 opts.inter_op_num_threads = 1
@@ -36,7 +36,7 @@ opts.graph_optimization_level = ort.GraphOptimizationLevel.ORT_ENABLE_ALL
 sess = ort.InferenceSession(onnx_path, sess_options=opts, providers=["CPUExecutionProvider"])
 input_name = sess.get_inputs()[0].name
 
-# 2) Generate official Track B submission CSV
+# 2) Generate and verify official Track B submission CSV
 test_df = pd.read_csv(test_csv)
 filenames = [str(x).strip() for x in test_df["Filename"]]
 
@@ -73,20 +73,23 @@ assert (p_mat >= 0).all() and (p_mat <= 1).all(), "Probabilities out of [0,1]!"
 assert np.allclose(p_mat.sum(axis=1), 1.0, atol=1e-4), "Row sums != 1!"
 print(f"[OK] {sub_csv} -> {len(df)} rows verified.")
 
-# 3) Generate standalone Efficiency Report PDF
+# 3) Generate standalone Efficiency Report PDF strictly from rep["efficiency"]
 with open(eff_json) as f:
     rep = json.load(f)
 
-size_mb = rep.get("model_size_mb", 8.730)
-peak_mem = rep.get("peak_tracemalloc_mb", rep.get("peak_memory_mb", 2.253))
-rss_delta = rep.get("rss_delta_mb", 0.062)
-p50_ms = rep.get("latency_p50_ms", 22.414)
-mean_ms = rep.get("latency_mean_ms", 22.710)
-p95_ms = rep.get("latency_p95_ms", 24.180)
-fps = rep.get("fps", round(1000.0 / p50_ms, 2))
-rob_f1 = rep.get("test_robust_macro_f1", 91.832)
-cln_f1 = rep.get("test_clean_macro_f1", 95.205)
-cor_f1 = rep.get("test_corrupted_macro_f1", 88.458)
+eff = rep["efficiency"]
+size_mb = eff["model_size_mb"]
+peak_rss_mb = eff["peak_rss_mb"]
+p50_ms = eff["median_latency_ms"]
+mean_ms = eff["mean_latency_ms"]
+p95_ms = eff["p95_latency_ms"]
+p99_ms = eff["p99_latency_ms"]
+fps = eff["median_fps"]
+mean_fps = eff["mean_fps"]
+num_threads = eff["num_threads"]
+rob_f1 = rep["test_robust_macro_f1"]
+cln_f1 = rep["test_clean_macro_f1"]
+cor_f1 = rep["test_corrupted_macro_f1"]
 
 with PdfPages(eff_pdf) as pdf:
     fig = plt.figure(figsize=(8.27, 11.69))
@@ -103,16 +106,16 @@ with PdfPages(eff_pdf) as pdf:
     table_data = [
         ["Metric", "Measured Value", "Notes / Conditions"],
         ["Model Weights Size", f"{size_mb} MB", "Static INT8 ONNX (QDQ), 9,153,821 bytes"],
-        ["Peak Memory Consumption", f"{peak_mem} MB (RSS delta: {rss_delta} MB)", "Measured during CPU inference session"],
-        ["Median CPU Latency (P50)", f"{p50_ms} ms", "Batch size = 1, 256x256 RGB, 2 CPU threads"],
-        ["Mean / P95 CPU Latency", f"{mean_ms} ms / {p95_ms} ms", "100 timed runs after 20 warmup runs"],
-        ["Throughput (Real-Time FPS)", f"{fps} FPS", "Exceeds 30 FPS real-time edge threshold"],
+        ["Peak Process Memory (RSS)", f"{peak_rss_mb} MB", "OS ru_maxrss (Python + ONNX Runtime C++ + model)"],
+        ["Median CPU Latency (P50)", f"{p50_ms} ms", f"Batch=1, 256x256 RGB, {num_threads} CPU threads"],
+        ["Mean / P95 / P99 Latency", f"{mean_ms} ms / {p95_ms} ms / {p99_ms} ms", "100 timed runs after 20 warmup runs"],
+        ["Throughput (Median / Mean)", f"{fps} FPS / {mean_fps} FPS", "Exceeds 30 FPS real-time edge threshold"],
         ["Robust Macro F1 (INT8)", f"{rob_f1}%", f"Clean: {cln_f1}% | Corrupted: {cor_f1}%"],
     ]
 
     tbl = ax.table(cellText=table_data[1:], colLabels=table_data[0], loc="center", bbox=[0.08, 0.56, 0.84, 0.26], cellLoc="left")
     tbl.auto_set_font_size(False)
-    tbl.set_fontsize(9.5)
+    tbl.set_fontsize(9.0)
     for (r, c), cell in tbl.get_celld().items():
         cell.set_edgecolor("#cbd5e1")
         if r == 0:
@@ -128,11 +131,11 @@ with PdfPages(eff_pdf) as pdf:
         "• Quantization Strategy: Selective Post-Training Static INT8 (ONNX QDQ format) calibrated with\n"
         "  Zero-Leakage Percentile (99.99%) on training data only; Squeeze-and-Excitation (SE) blocks and\n"
         "  final classifier head retained in FP32 to preserve robustness under field corruptions.\n"
-        "• Execution Runtime: ONNX Runtime CPUExecutionProvider (intra_op_num_threads=2, inter_op=1)."
+        f"• Execution Runtime: ONNX Runtime CPUExecutionProvider (intra_op_num_threads={num_threads}, inter_op=1)."
     )
     ax.text(0.08, 0.37, notes, fontsize=10, color="#334155", linespacing=1.6)
 
     pdf.savefig(fig)
     plt.close(fig)
 
-print(f"[OK] {eff_pdf} generated successfully.")
+print(f"[OK] {eff_pdf} generated -> RSS={peak_rss_mb} MB, P50={p50_ms} ms, Mean={mean_ms} ms, P95={p95_ms} ms")

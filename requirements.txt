@@ -1,15 +1,15 @@
-# Core
-torch>=2.0
-torchvision>=0.15
-numpy>=1.23
-tifffile>=2023.1.1
-scikit-learn>=1.2
-matplotlib>=3.6
+# Training & Knowledge Distillation
+torch>=2.0.0
+torchvision>=0.15.0
+timm>=0.9.0
 
-# Notebook (optional)
-jupyter>=1.0
-ipykernel>=6.0
+# Quantization & CPU Inference
+onnx>=1.14.0
+onnxruntime>=1.16.0
 
-# Optional: only needed if you want to read/inspect GeoTIFF georeferencing metadata.
-# The pipeline itself reads tiles with tifffile and does not import rasterio.
-# rasterio>=1.3
+# Data Processing, Evaluation & Reporting
+numpy>=1.24.0
+pandas>=2.0.0
+Pillow>=10.0.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0

@@ -236,8 +236,10 @@ def benchmark_cpu(
     warmup: int = 20,
     runs: int = 100,
 ) -> Dict[str, float]:
+    import resource
+    import sys
+
     size_mb = round(os.path.getsize(onnx_path) / (1024.0 * 1024.0), 3)
-    tracemalloc.start()
     sess = create_cpu_session(onnx_path, num_threads=num_threads)
     input_name = sess.get_inputs()[0].name
     x = np.random.randn(1, 3, img_size, img_size).astype(np.float32)
@@ -251,16 +253,24 @@ def benchmark_cpu(
         sess.run(None, {input_name: x})
         latencies_ms.append((time.perf_counter() - t0) * 1000.0)
 
-    _, peak_bytes = tracemalloc.get_traced_memory()
-    tracemalloc.stop()
+    max_rss = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+    peak_rss_mb = round(float(max_rss) / (1024.0 * 1024.0 if sys.platform == "darwin" else 1024.0), 3)
 
     arr = np.array(latencies_ms, dtype=np.float64)
+    med_ms = float(np.median(arr))
+    mean_ms = float(np.mean(arr))
     return {
+        "num_threads": num_threads,
         "model_size_mb": size_mb,
-        "median_latency_ms": round(float(np.median(arr)), 3),
+        "median_latency_ms": round(med_ms, 3),
+        "median_fps": round(1000.0 / med_ms, 2),
+        "mean_latency_ms": round(mean_ms, 3),
+        "mean_fps": round(1000.0 / mean_ms, 2),
+        "min_latency_ms": round(float(np.min(arr)), 3),
+        "max_latency_ms": round(float(np.max(arr)), 3),
         "p95_latency_ms": round(float(np.percentile(arr, 95)), 3),
-        "mean_latency_ms": round(float(np.mean(arr)), 3),
-        "peak_python_ram_mb": round(float(peak_bytes) / (1024.0 * 1024.0), 3),
+        "p99_latency_ms": round(float(np.percentile(arr, 99)), 3),
+        "peak_rss_mb": peak_rss_mb,
     }
 
 
