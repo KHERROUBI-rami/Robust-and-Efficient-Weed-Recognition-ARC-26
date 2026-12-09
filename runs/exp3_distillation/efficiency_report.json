@@ -15,5 +15,30 @@
     "p95_latency_ms": 7.564,
     "p99_latency_ms": 7.804,
     "peak_rss_mb": 100.059
+  },
+  "raspberry_pi_4": {
+    "device": "Raspberry Pi 4",
+    "cpu": "Cortex-A72",
+    "architecture": "ARM64",
+    "model_precision": "INT8 A8W8",
+    "model_size_mb": 8.73,
+    "test_images": 3507,
+    "class_count": 9,
+    "conditions": {
+      "clean": {"accuracy": 96.86, "macro_f1": 96.11},
+      "brightness_contrast": {"accuracy": 95.78, "macro_f1": 94.67},
+      "blur": {"accuracy": 95.35, "macro_f1": 94.23},
+      "jpeg": {"accuracy": 96.24, "macro_f1": 95.08},
+      "noise": {"accuracy": 96.46, "macro_f1": 95.42},
+      "scale_crop": {"accuracy": 96.55, "macro_f1": 95.68},
+      "compound_4way_our_settings": {"accuracy": 90.39, "macro_f1": 88.11},
+      "compound_4way_v2_settings": {"accuracy": 87.45, "macro_f1": 85.07}
+    },
+    "six_condition_mean_accuracy": 96.208,
+    "six_condition_mean_macro_f1": 95.197,
+    "six_condition_aggregate_status": "provisional",
+    "evaluation_order_note": "CSV-order prefix; not a representative random sample",
+    "six_condition_worst_macro_f1": 94.23,
+    "mean_inference_latency_ms_across_8_conditions": 151.810
   }
 }

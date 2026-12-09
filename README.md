@@ -56,7 +56,7 @@ track_b_solution/
     ├── model_int8_static.onnx            # Final Track B Static INT8 model
     ├── submission_track_b.csv            # Official Track B submission (3,507 rows)
     ├── predictions_track_b.csv           # Test predictions & confidence scores
-    ├── efficiency_report.json            # Accuracy, size, latency & peak RSS
+    ├── efficiency_report.json            # Accuracy and host/Pi benchmark results
     ├── efficiency_report.pdf             # Efficiency report
     ├── metrics.json                      # Training & validation history
     ├── cm_clean_fp32.png                 # FP32 confusion matrix (clean)
@@ -98,25 +98,26 @@ python3 generate_technical_report.py
 
 ---
 
-## 5.1 Raspberry Pi 4 Benchmark (Friend INT8, A8W8)
+## 5.1 Raspberry Pi 4 Benchmark (Our INT8 A8W8 Model)
 
-Full run on the official test set (`n = 3,507`, all 9 classes, all 8 conditions). Hardware: Raspberry Pi 4 (Cortex-A72, ARM64). Model size: 8.73 MB.
+Full run of our quantized model on the official test set (`n = 3,507`, all 9 classes, all 8 conditions). Hardware: Raspberry Pi 4 (Cortex-A72, ARM64). Model size: 8.73 MB.
 
-| Condition | Macro F1 |
-| :--- | :---: |
-| Clean | 96.11% |
-| Brightness/contrast | 94.67% |
-| Blur | 94.23% |
-| JPEG | 95.08% |
-| Noise | 95.42% |
-| Scale/crop | 95.68% |
-| **Mean Macro F1, six individual conditions (primary)** | **95.197%** |
-| **Worst-case Macro F1, six individual conditions** | **94.23%** (blur) |
-| Accuracy, six individual conditions | 96.208% |
-| Compound (4-way stack) | 88.11% |
-| Mean inference latency, eight conditions | 151.810 ms |
+| Condition | Accuracy | Macro F1 |
+| :--- | :---: | :---: |
+| Clean | 96.86% | 96.11% |
+| Brightness/contrast | 95.78% | 94.67% |
+| Blur | 95.35% | 94.23% |
+| JPEG | 96.24% | 95.08% |
+| Noise | 96.46% | 95.42% |
+| Scale/crop | 96.55% | 95.68% |
+| Compound (4-way stack, our settings) | 90.39% | 88.11% |
+| Compound (4-way stack, V2 settings) | 87.45% | 85.07% |
+| **Provisional mean, six individual conditions (primary)** | **96.208%** | **95.197%** |
+| **Worst-case, six individual conditions** | N/A | **94.23% (blur)** |
+
+Mean inference latency across all eight conditions was **151.810 ms**. The captured run marks the six-condition aggregate provisional and notes that the evaluation used CSV order, not a representative random sample. The six-condition average and the compound-condition scores are separate metrics; neither should be substituted for the Ryzen benchmark's clean/corrupted aggregate.
 
 ## 6. Notes on Comparability
 
-* The latency above was measured on a Ryzen 7 PRO 5850U. Latency numbers from other machines are not directly comparable.
-* Benchmarks on other devices (for example, edge boards) should use the same test subset, the same Batch=1 protocol, and the same thread count, and should report the file hashes of the model and the test images.
+* The Ryzen 7 PRO 5850U measurements are reported in **Local CPU Efficiency**; the Raspberry Pi 4 measurements above are from the same model on ARM64 hardware. Latency is hardware- and runtime-dependent and should not be compared as if measured on the same machine.
+* The available Pi result reports mean latency across eight conditions; it does not include timing percentiles or thread-count details. For future device comparisons, record the model and test-image hashes, runtime, thread count, batch size, warmups, and timed-run count.

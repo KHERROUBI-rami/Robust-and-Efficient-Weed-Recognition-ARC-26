@@ -38,6 +38,7 @@ def main():
         report = json.load(f)
 
     eff = report["efficiency"]
+    pi = report["raspberry_pi_4"]
     clean_f1 = report["test_clean_macro_f1"]
     corrupted_f1 = report["test_corrupted_macro_f1"]
     robust_f1 = report["test_robust_macro_f1"]
@@ -232,13 +233,13 @@ def main():
 
     story.append(Paragraph("6. CPU Deployment Benchmarks", heading_style))
     story.append(Paragraph(
-        "<b>Host platform:</b> PC with an AMD Ryzen 7 PRO 5850U running x86_64 Linux "
-        "(not Raspberry Pi 4). The benchmark used ONNX Runtime CPUExecutionProvider, "
+        "<b>Host platform:</b> PC with an AMD Ryzen 7 PRO 5850U running x86_64 Linux. "
+        "The benchmark used ONNX Runtime CPUExecutionProvider, "
         "graph optimization enabled, two intra-operation threads, batch size 1, and "
         "256 x 256 input. Values below come directly from "
-        "runs/exp3_distillation/efficiency_report.json. Raspberry Pi 4 results in the "
-        "README are a separate benchmark of a different INT8 model and should not be "
-        "compared as if measured on the same platform or artifact.",
+        "runs/exp3_distillation/efficiency_report.json. The Raspberry Pi 4 results "
+        "below are measurements of the same model on ARM64 hardware; latency is "
+        "hardware-dependent and should not be compared as if measured on the same platform.",
         body_style,
     ))
     benchmark = [
@@ -262,6 +263,47 @@ def main():
         ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
         ("TOPPADDING", (0, 0), (-1, -1), 5),
         ("BOTTOMPADDING", (0, 0), (-1, -1), 5),
+    ]))
+    story.append(table)
+
+    story.append(Spacer(1, 4 * mm))
+    story.append(Paragraph(
+        f"<b>Raspberry Pi 4:</b> {pi['device']} ({pi['cpu']}, {pi['architecture']}), "
+        f"same model ({pi['model_precision']}), {pi['test_images']:,} test images "
+        f"across {pi['class_count']} classes. The reported mean inference latency "
+        f"across eight conditions is "
+        f"{pi['mean_inference_latency_ms_across_8_conditions']:.3f} ms. "
+        f"The six-condition mean is {pi['six_condition_aggregate_status']}; "
+        f"the captured run notes: {pi['evaluation_order_note']}. "
+        "Per-run timing percentiles and thread-count details were not included in "
+        "the available Pi benchmark output.",
+        body_style,
+    ))
+    pi_conditions = pi["conditions"]
+    pi_benchmark = [
+        ["Condition", "Accuracy", "Macro F1"],
+        ["Clean", f"{pi_conditions['clean']['accuracy']:.2f}%", f"{pi_conditions['clean']['macro_f1']:.2f}%"],
+        ["Brightness/contrast", f"{pi_conditions['brightness_contrast']['accuracy']:.2f}%", f"{pi_conditions['brightness_contrast']['macro_f1']:.2f}%"],
+        ["Blur", f"{pi_conditions['blur']['accuracy']:.2f}%", f"{pi_conditions['blur']['macro_f1']:.2f}%"],
+        ["JPEG", f"{pi_conditions['jpeg']['accuracy']:.2f}%", f"{pi_conditions['jpeg']['macro_f1']:.2f}%"],
+        ["Noise", f"{pi_conditions['noise']['accuracy']:.2f}%", f"{pi_conditions['noise']['macro_f1']:.2f}%"],
+        ["Scale/crop", f"{pi_conditions['scale_crop']['accuracy']:.2f}%", f"{pi_conditions['scale_crop']['macro_f1']:.2f}%"],
+        ["Compound (our settings)", f"{pi_conditions['compound_4way_our_settings']['accuracy']:.2f}%", f"{pi_conditions['compound_4way_our_settings']['macro_f1']:.2f}%"],
+        ["Compound (V2 settings)", f"{pi_conditions['compound_4way_v2_settings']['accuracy']:.2f}%", f"{pi_conditions['compound_4way_v2_settings']['macro_f1']:.2f}%"],
+        ["Provisional mean, six individual conditions", f"{pi['six_condition_mean_accuracy']:.3f}%", f"{pi['six_condition_mean_macro_f1']:.3f}%"],
+        ["Worst case, six individual conditions", "N/A", f"{pi['six_condition_worst_macro_f1']:.2f}% (blur)"],
+    ]
+    table = Table(pi_benchmark, colWidths=[75 * mm, 37.5 * mm, 37.5 * mm])
+    table.setStyle(TableStyle([
+        ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#0f766e")),
+        ("TEXTCOLOR", (0, 0), (-1, 0), colors.white),
+        ("FONTNAME", (0, 0), (-1, 0), "Helvetica-Bold"),
+        ("GRID", (0, 0), (-1, -1), 0.5, colors.HexColor("#cbd5e1")),
+        ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, colors.HexColor("#f8fafc")]),
+        ("FONTSIZE", (0, 0), (-1, -1), 8),
+        ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
+        ("TOPPADDING", (0, 0), (-1, -1), 4),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 4),
     ]))
     story.append(table)
 
