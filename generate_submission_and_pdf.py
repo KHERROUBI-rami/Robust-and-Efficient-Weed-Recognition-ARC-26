@@ -110,7 +110,7 @@ with PdfPages(eff_pdf) as pdf:
         ["Median CPU Latency (P50)", f"{p50_ms} ms", f"Batch=1, 256x256 RGB, {num_threads} CPU threads"],
         ["Mean / P95 / P99 Latency", f"{mean_ms} ms / {p95_ms} ms / {p99_ms} ms", "100 timed runs after 20 warmup runs"],
         ["Throughput (Median / Mean)", f"{fps} FPS / {mean_fps} FPS", "Exceeds 30 FPS real-time edge threshold"],
-        ["Robust Macro F1 (INT8)", f"{rob_f1}%", f"Clean: {cln_f1}% | Corrupted: {cor_f1}%"],
+        ["Robust Macro F1 (internal: 0.5 x (Clean+Corrupted))", f"{rob_f1}%", f"Clean: {cln_f1}% | Corrupted: {cor_f1}%"],
     ]
 
     tbl = ax.table(cellText=table_data[1:], colLabels=table_data[0], loc="center", bbox=[0.08, 0.56, 0.84, 0.26], cellLoc="left")
