@@ -90,6 +90,12 @@ Creates `submission_track_b.csv` and `efficiency_report.pdf` from `model_int8_st
 python3 generate_submission_and_pdf.py
 ```
 
+To regenerate the full technical report from `efficiency_report.json`:
+
+```bash
+python3 generate_technical_report.py
+```
+
 ---
 
 ## 5.1 Raspberry Pi 4 Benchmark (Friend INT8, A8W8)
