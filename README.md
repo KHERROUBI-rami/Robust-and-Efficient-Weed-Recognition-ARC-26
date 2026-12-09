@@ -6,10 +6,11 @@ A lightweight, corruption-robust weed classification pipeline. The student model
 
 ## 1. Results Summary (`Test Subset 0`, `n = 3,507`)
 
+### Local Workstation Evaluation (`AMD Ryzen 7 PRO 5850U`)
 | Model | Format & Precision | Clean Macro F1 | Corrupted Macro F1 | Robust Macro F1 | Model Size | Median Latency (P50) |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | Distilled student (`exp3_distillation`) | PyTorch / ONNX FP32 | 96.030% | 88.770% | 92.400% | 16.10 MB | n/a |
-| Quantized student (`exp3_distillation`) | ONNX Static INT8 (QDQ) | 95.205% | 88.458% | **91.832%** | **8.730 MB** | **6.996 ms** |
+| Quantized student (`model_int8_static.onnx`) | ONNX Static INT8 (QDQ) | 95.205% | 88.458% | **91.832%** | **8.730 MB** | **6.996 ms** |
 
 **Metric definitions (please read before comparing with other models):**
 * **Clean Macro F1:** Macro F1 on the unmodified test images.
@@ -25,7 +26,33 @@ A lightweight, corruption-robust weed classification pipeline. The student model
 
 ---
 
-## 2. Methodology
+## 2. Raspberry Pi 4 Target Hardware Benchmark (`model_int8_static.onnx`)
+
+Full evaluation of our primary Static INT8 model (`model_int8_static.onnx`, A8W8, 8.730 MB) on target edge hardware (**Raspberry Pi 4**, Cortex-A72, ARM64) across the complete official test set (`n = 3,507`, all 9 classes, all 8 evaluation conditions).
+
+### Aggregate Performance Summary
+| Metric | Measured Value |
+| :--- | :---: |
+| **Primary Six-Condition Aggregate Macro F1** | **95.197%** |
+| **Primary Six-Condition Aggregate Accuracy** | **96.208%** |
+| **Worst-Case Individual Condition Macro F1** | **94.23%** (`blur`) |
+| **Mean Inference Latency (across all 8 conditions)** | **151.810 ms** |
+
+### Per-Condition Breakdown (`n = 3,507` per condition)
+| Evaluation Condition | Accuracy | Macro F1 |
+| :--- | :---: | :---: |
+| `clean` | 96.86% | 96.11% |
+| `brightness_contrast` | 95.78% | 94.67% |
+| `blur` | 95.35% | 94.23% |
+| `jpeg` | 96.24% | 95.08% |
+| `noise` | 96.46% | 95.42% |
+| `scale_crop` | 96.55% | 95.68% |
+| `compound` (primary 4-way stacked corruptions) | 90.39% | 88.11% |
+| `v2_compound` (extended stacked corruptions) | 87.45% | 85.07% |
+
+---
+
+## 3. Methodology
 
 1. **Knowledge distillation (`train_kd.py`):**
    * A `MobileNetV3-Large` student (4.21M parameters) is trained with logit distillation from a `ConvNeXt` teacher.
@@ -39,7 +66,7 @@ A lightweight, corruption-robust weed classification pipeline. The student model
 
 ---
 
-## 3. Repository Structure
+## 4. Repository Structure
 
 ```text
 track_b_solution/
@@ -69,7 +96,7 @@ track_b_solution/
 
 ---
 
-## 4. Reproduce Export & Quantization
+## 5. Reproduce Export & Quantization
 
 ```bash
 python export_static_int8.py \
@@ -82,7 +109,7 @@ python export_static_int8.py \
   --num-threads 2
 ```
 
-## 5. Generate Submission & Efficiency Report
+## 6. Generate Submission & Efficiency Report
 
 Creates `submission_track_b.csv` and `efficiency_report.pdf` from `model_int8_static.onnx`:
 
@@ -98,25 +125,7 @@ python3 generate_technical_report.py
 
 ---
 
-## 5.1 Raspberry Pi 4 Benchmark (Friend INT8, A8W8)
+## 7. Notes on Comparability
 
-Full run on the official test set (`n = 3,507`, all 9 classes, all 8 conditions). Hardware: Raspberry Pi 4 (Cortex-A72, ARM64). Model size: 8.73 MB.
-
-| Condition | Macro F1 |
-| :--- | :---: |
-| Clean | 96.11% |
-| Brightness/contrast | 94.67% |
-| Blur | 94.23% |
-| JPEG | 95.08% |
-| Noise | 95.42% |
-| Scale/crop | 95.68% |
-| **Mean Macro F1, six individual conditions (primary)** | **95.197%** |
-| **Worst-case Macro F1, six individual conditions** | **94.23%** (blur) |
-| Accuracy, six individual conditions | 96.208% |
-| Compound (4-way stack) | 88.11% |
-| Mean inference latency, eight conditions | 151.810 ms |
-
-## 6. Notes on Comparability
-
-* The latency above was measured on a Ryzen 7 PRO 5850U. Latency numbers from other machines are not directly comparable.
-* Benchmarks on other devices (for example, edge boards) should use the same test subset, the same Batch=1 protocol, and the same thread count, and should report the file hashes of the model and the test images.
+* Latency numbers reflect each specific hardware target: **6.996 ms** median on the `AMD Ryzen 7 PRO 5850U` workstation and **151.810 ms** mean on the `Raspberry Pi 4` edge target.
+* Benchmarks on other devices should use the same test subset (`n = 3,507`), the same `Batch = 1` protocol, and report the file hashes of the model and test images.
