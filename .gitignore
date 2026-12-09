@@ -1,8 +1,2 @@
 __pycache__/
-*.py[cod]
-runs/*
-!runs/exp3_distillation/
-*.pth
-*.onnx
-*.csv
-.venv/
+*.pyc
