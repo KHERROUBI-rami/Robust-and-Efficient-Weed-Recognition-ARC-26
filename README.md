@@ -109,23 +109,9 @@ python export_static_int8.py \
   --num-threads 2
 ```
 
-## 6. Generate Submission & Efficiency Report
-
-Creates `submission_track_b.csv` and `efficiency_report.pdf` from `model_int8_static.onnx`:
-
-```bash
-python3 generate_submission_and_pdf.py
-```
-
-To regenerate the full technical report from `efficiency_report.json`:
-
-```bash
-python3 generate_technical_report.py
-```
-
 ---
 
-## 7. Notes on Comparability
+## 6. Notes on Comparability
 
 * Latency numbers reflect each specific hardware target: **6.996 ms** median on the `AMD Ryzen 7 PRO 5850U` workstation and **151.810 ms** mean on the `Raspberry Pi 4` edge target.
 * Benchmarks on other devices should use the same test subset (`n = 3,507`), the same `Batch = 1` protocol, and report the file hashes of the model and test images.
